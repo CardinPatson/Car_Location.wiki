@@ -10,6 +10,10 @@
 
 [Explication de la manière dont vous avez utilisé l'outil Git : Workflow, outils utilisés, bilan, ...]
 
+## Gestionnaire de tâches
+
+[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous avez changé en cours de route, expliquez pourquoi]
+
 ## Autres outils
 
 [Quels autres outils ont été utilisés?  Pourquoi?]
