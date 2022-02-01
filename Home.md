@@ -2,10 +2,10 @@
 
 ## Membres du groupe
 
-* [Etudiant 1]
-* [Etudiant 2]
-* [Etudiant 3]
-* [Etudiant 4]
+* [Etudiant 1 + pseudo github]
+* [Etudiant 2 + pseudo github]
+* [Etudiant 3 + pseudo github]
+* [Etudiant 4 + pseudo github]
 
 ## Description
 
