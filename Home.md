@@ -1,5 +1,12 @@
 # Dev Web - Groupe [XX] - Projet [nom_projet]
 
+## Membres du groupe
+
+* [Etudiant 1]
+* [Etudiant 2]
+* [Etudiant 3]
+* [Etudiant 4]
+
 ## Description
 
 [Description succincte du projet : Besoin, client]
@@ -10,12 +17,17 @@
 * Frontend : 
 * ... 
 
-## Liens
+## Site du projet
+
+[Accès au site du projet](https://url_to_fill)
+
+### Accès utilisateurs
+
+## Liens divers
 
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
-* [Accès au site du projet](https://url_to_fill)
-
-... 
+* [Vidéo de présentation du projet final](https://url_to_fill)
+* ... 
 
 
