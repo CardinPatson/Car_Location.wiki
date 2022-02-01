@@ -6,7 +6,7 @@
 
 # Backend : [Technologie choisie]
 
-[Justification du choix.  Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
+1. Justification du choix [Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
 
 
 Exemples de ce qu'il ne faut pas faire : 
@@ -15,27 +15,29 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
 
-[Diagramme de classes]
+2. Diagramme de classes UML
 
+[Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-
-# Base de données : [Technologie choisie]
-
-[Justification du choix ]
-
-[Schémas EA / Relationnel de la DB]
-
-[Texte expliquant les diagrammes et justifiant les choix de conception]
-
-# API
+3. API
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, ...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
+# Base de données : [Technologie choisie]
+
+1. Justification du choix 
+
+2. Diagrammes
+
+[Schémas EA / Relationnel de la DB]
+[Texte expliquant les diagrammes et justifiant les choix de conception]
+
+
 # Frontend : [Technologie(s) choisie(s)] 
 
-[Justification du choix des technologies (Frameworks JS, CSS, ...)]
+1. Justification du choix des technologies (Frameworks JS, CSS, ...)
 
-[Présentation des principes de conception UX et du choix du design]
+2. Présentation des principes de conception UX et du choix du design]
