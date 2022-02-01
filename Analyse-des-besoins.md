@@ -1,3 +1,21 @@
+# Contacts avec le client (si client réel)
+
+1. Présentation du client
+
+2. Organisation des interactions
+
+3. Compte-rendu des contacts avec le client
+
+
+| Date         | Eléments discutés     | Feedback du client |
+|--------------|-----------------------|--------------------|
+|              |                       |                    |
+|              |                       |                    |
+|              |                       |                    |
+
+
+
+
 # Liste des utilisateurs
 
 * Administrateur : [Explication du métier]
