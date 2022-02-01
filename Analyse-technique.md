@@ -1,0 +1,41 @@
+# Architecture 
+
+[Schéma représentant l'architecture de l'application Web]
+
+[Explication textuelle du schéma]
+
+# Backend : [Technologie choisie]
+
+[Justification du choix.  Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
+
+
+Exemples de ce qu'il ne faut pas faire : 
+"Nous avons choisi Django" 
+- "parce que nous avons fait du Python en Q1 "
+- "parce que nous avions envie d'apprendre cette technologique "
+- "parce que c'est une technologie très utilisée sur Internet ]
+
+[Diagramme de classes]
+
+[Explication textuelle du diagramme de classes]
+
+
+# Base de données : [Technologie choisie]
+
+[Justification du choix ]
+
+[Schémas EA / Relationnel de la DB]
+
+[Texte expliquant les diagrammes et justifiant les choix de conception]
+
+# API
+
+[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, ...]
+
+[Lien vers la liste des endpoints documentés](https://to-be-done)
+
+# Frontend : [Technologie(s) choisie(s)] 
+
+[Justification du choix des technologies (Frameworks JS, CSS, ...)]
+
+[Présentation des principes de conception UX et du choix du design]
