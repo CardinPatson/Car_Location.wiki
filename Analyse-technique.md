@@ -32,7 +32,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, ...]
 
-[Lien vers la liste des endpoints documentés](https://to-be-done)
+[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Frontend : [Technologie(s) choisie(s)] 
 
