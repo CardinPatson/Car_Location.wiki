@@ -21,9 +21,11 @@
 
 [Accès au site du projet](https://url_to_fill)
 
-### Accès utilisateurs
+## Points fort du projet
 
-## Liens divers
+[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
+
+## Liens vers les outils
 
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
