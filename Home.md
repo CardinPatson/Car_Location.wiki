@@ -2,10 +2,13 @@
 
 ## Membres du groupe
 
-* [Etudiant 1 + pseudo github]
-* [Etudiant 2 + pseudo github]
-* [Etudiant 3 + pseudo github]
-* [Etudiant 4 + pseudo github]
+Nom | Pseudo Github | US décrite | US implémentée | Bilan implémentation
+--- | ------------- | ---------- | -------------- | --------------------
+[nom étud 1] | [pseudo] | [Lien US] | [Lien US] | [Lien bilan]
+[nom étud 2] | [pseudo] | [Lien US] | [Lien US] | [Lien bilan]
+[nom étud 3] | [pseudo] | [Lien US] | [Lien US] | [Lien bilan]
+[nom étud 4] | [pseudo] | [Lien US] | [Lien US] | [Lien bilan]
+
 
 ## Description
 
