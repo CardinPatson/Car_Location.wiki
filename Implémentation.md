@@ -2,7 +2,7 @@
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
-# Bilan de la réalisation
+# Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
@@ -16,5 +16,14 @@
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
 
+# Bilan des implémentations individuelles d'US
 
+## Bilan [nom étud. 1]
 
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan [nom étud. 2]
+
+... 
