@@ -20,7 +20,7 @@ Exemples de ce qu'il ne faut pas faire :
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-3. API
+# API
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, ...]
 
