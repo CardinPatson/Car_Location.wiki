@@ -1,4 +1,4 @@
-# Présentations générale des tests
+# Présentation générale des tests
 
 [Liste des types de test, et pour chacun, quelle technologie de test a été utilisée]
 
