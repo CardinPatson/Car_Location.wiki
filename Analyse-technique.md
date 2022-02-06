@@ -15,10 +15,17 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
 
-2. Diagramme de classes UML
+2. Organisation des fichiers
+
+[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+
+
+3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
+
+
 
 # API
 
