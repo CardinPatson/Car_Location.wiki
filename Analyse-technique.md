@@ -4,7 +4,9 @@
 
 [Explication textuelle du schéma]
 
-# Backend : [Technologie choisie]
+# Backend
+
+=> [Technologie choisie]
 
 1. Justification du choix [Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
 
