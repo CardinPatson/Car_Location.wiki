@@ -30,7 +30,7 @@ Classez ces menaces en fonction du risque.]
 
 # Cadre légal
 
-##Contraintes légales
+## Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
 
