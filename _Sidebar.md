@@ -2,9 +2,12 @@
 
 1. [Accueil / infos générales](https://github.com/EphecLLN/Dev-Web-2022/wiki)
 2. [Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
+   - [Description](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#description-générale-du-projet)
+   - [Contacts client](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#contacts-avec-le-client)
    - [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+   - [Conception UI](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#conception-de-lui)
 3. [Analyse technique](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique)
-   - [Backend](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique#backend)
+   - [Backend (+ API et DB)](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique#backend) 
    - [Frontend](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique#frontend)
 4. [Implémentation](https://github.com/EphecLLN/Dev-Web-2022/wiki/Implémentation)
 5. [Tests de l'application](https://github.com/EphecLLN/Dev-Web-2022/wiki/Tests-de-l'application)
