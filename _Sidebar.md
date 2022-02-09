@@ -1,7 +1,8 @@
 # Table des matières
 
 1. [Accueil / infos générales](https://github.com/EphecLLN/Dev-Web-2022/wiki)
-2. [Analyse des besoins et backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
+2. [Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
+   - [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 3. [Analyse technique](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique)
    - [Backend](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique#backend)
    - [Frontend](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-technique#frontend)
