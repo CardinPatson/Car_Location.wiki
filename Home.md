@@ -33,7 +33,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
-# Collaboration
+# Organisation du groupe
 
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
 
