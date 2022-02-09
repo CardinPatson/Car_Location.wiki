@@ -1,8 +1,16 @@
-# Contacts avec le client (si client réel)
+# Description générale du projet
 
-1. Présentation du client
+1. Contexte
+2. Présentation du client et de son domaine d'activité
+3. Description du besoin
+4. Objectif / valeur ajoutée du projet pour le client
+5. Contraintes
 
-2. Organisation des interactions
+# Contacts avec le client
+
+1. Organisation des interactions
+
+2. Compte-rendu des contacts avec le client
 
 3. Compte-rendu des contacts avec le client
 
@@ -15,20 +23,16 @@
 
 
 
+# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 
-# Liste des utilisateurs
+# Conception de l'UI
 
-* Administrateur : [Explication du métier]
+1. Présentation des principes de conception UI/UX 
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+2. Design 
 
-# Backlog [User Stories triées par priorité]
-
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 
