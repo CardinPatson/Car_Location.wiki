@@ -45,7 +45,9 @@ Exemples de ce qu'il ne faut pas faire :
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
-# Frontend : [Technologie(s) choisie(s)] 
+# Frontend 
+
+**[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS
 
