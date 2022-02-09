@@ -26,3 +26,6 @@
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 
+# Bilans individuels
+
+Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
