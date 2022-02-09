@@ -31,7 +31,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 # API
 
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, ...]
+[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
