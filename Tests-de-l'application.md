@@ -1,8 +1,7 @@
-# Présentation générale des tests
+# Présentation globale des tests
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-# Détails des tests
 ## Tests unitaires : Bilan
 
 [A indiquer : 
@@ -22,6 +21,15 @@
 
 [Idem] 
 
-# Bilan des tests
+## Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
+
+# Tests individuels
+
+## Etudiant 1
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le code de test produit par l'étudiant]
+[Tableau de valeurs input/output utilisés pour chaque test]
+
