@@ -1,9 +1,13 @@
 # Description générale du projet
 
 1. Contexte
+
 2. Présentation du client et de son domaine d'activité
+
 3. Description du besoin
+
 4. Objectif / valeur ajoutée du projet pour le client
+
 5. Contraintes
 
 # Contacts avec le client
