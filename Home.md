@@ -24,9 +24,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 [Accès au site du projet](https://url_to_fill)
 
-## Points fort du projet
 
-[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
 
 ## Liens vers les outils
 
@@ -35,4 +33,21 @@ Nom | Pseudo Github | US décrite | US implémentée
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
+# Collaboration
 
+[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+
+
+# Outils utilisés
+
+## Git 
+
+[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+
+## Gestionnaire de tâches
+
+[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+
+## Autres outils
+
+[Quels autres outils ont été utilisés?  Pourquoi?]
