@@ -59,3 +59,11 @@ Par exemple :
 
 [Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
 
+# Découpage en tâches
+
+- Tâche 1
+- Tâche 2
+... 
+
++ Estimation du temps de réalisation
+
