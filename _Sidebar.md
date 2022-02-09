@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Accueil / infos générales](https://github.com/EphecLLN/Dev-Web-2022/wiki)
+1. [Accueil / infos sur le groupe](https://github.com/EphecLLN/Dev-Web-2022/wiki)
 2. [Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
    - [Description](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#description-générale-du-projet)
    - [Contacts client](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#contacts-avec-le-client)
