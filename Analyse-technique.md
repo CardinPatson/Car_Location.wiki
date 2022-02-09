@@ -6,10 +6,9 @@
 
 # Backend
 
-=> [Technologie choisie]
+**[Technologie choisie]**
 
 1. Justification du choix [Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
-
 
 Exemples de ce qu'il ne faut pas faire : 
 "Nous avons choisi Django" 
@@ -21,13 +20,14 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
-
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
+4. Fonctionnement
 
+[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
 # API
 
@@ -54,3 +54,11 @@ Exemples de ce qu'il ne faut pas faire :
 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+
+4. Apparence
+
+[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+
+5.  Fonctionnement
+
+[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
