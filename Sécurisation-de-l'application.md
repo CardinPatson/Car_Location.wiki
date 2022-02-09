@@ -1,6 +1,9 @@
 # Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : Le code, la DB et le serveur. ]
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
+- Le code, 
+- la DB
+- et le serveur. ]
 
 # Risques
 
