@@ -17,7 +17,7 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
 
-2. Organisation des fichiers
+2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
@@ -47,6 +47,10 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Frontend : [Technologie(s) choisie(s)] 
 
-1. Justification du choix des technologies (Frameworks JS, CSS, ...)
+1. Justification du choix du framework JS
 
-2. Présentation des principes de conception UX et du choix du design]
+2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+
+3. Organisation du code
+
+[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
