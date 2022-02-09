@@ -10,9 +10,9 @@ Nom | Pseudo Github | US décrite | US implémentée
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
 
-## Description
+## Description du projet
 
-[Description succincte du projet : Besoin, client]
+[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
 
 ## Technologies choisies
 
