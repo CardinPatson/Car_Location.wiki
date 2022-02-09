@@ -1,6 +1,6 @@
 # Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité]
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : Le code, la DB et le serveur. ]
 
 # Risques
 
@@ -17,7 +17,7 @@ Classez ces menaces en fonction du risque.]
 
 # Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Qui s'en occuperait potentiellement]
+[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
 # Bilan
 
