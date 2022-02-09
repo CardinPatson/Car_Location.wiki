@@ -25,6 +25,11 @@
 # Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+## Bilan de l'organisation du groupe
+
+## Bilan de l'utilisation de Git
+
+## Bilan de l'utilisation du gestionnaire de tâches
 
 # Bilans individuels
 
