@@ -28,6 +28,16 @@ Classez ces menaces en fonction du risque.]
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
 
+# Cadre légal
+
+##Contraintes légales
+
+[Présentation des contraintes légales s'appliquant à votre application]
+
+## Mise en oeuvre de ces contraintes
+
+[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+
 # Bilan
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
