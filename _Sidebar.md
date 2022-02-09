@@ -29,7 +29,7 @@
    - [Bilan](https://github.com/EphecLLN/Dev-Web-2022/wiki/Sécurisation-de-l'application#bilan)
 8. [Bilan du projet](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet)
    - [Bilan de la réalisation](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet#bilan-de-la-web-app-réalisée)
-   - [Temps consacré au projet](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet#temps-consacré-au-projet)
    - [Bilan de la collaboration](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet#collaboration)
+   - [Temps consacré au projet](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet#temps-consacré-au-projet)
    - [Bilans individuels](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bilan-du-projet#bilans-individuels)
 9. [Bibliographie](https://github.com/EphecLLN/Dev-Web-2022/wiki/Bibliographie)
