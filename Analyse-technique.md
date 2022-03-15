@@ -2,9 +2,31 @@
 
 [Schéma représentant l'architecture de l'application Web]
 
-[Explication textuelle du schéma]
+![test](https://user-images.githubusercontent.com/71372371/158023979-8632bfe6-15a6-44cd-852f-5abd95db4e49.png)
 
-# Backend
+## Explication du schéma de l'application web.
+
+### 1. Le client intéragit avec le Frontend (point 1 et 2):
+
+> Les pages de l'application web permettent d'informer le client en fournissant la page web proprement dite (point 2) et également de récupérer des informations qu'il aura données comme pour la réservation d'une voiture par exemple (point 1).
+
+### 2. L'admin interragit avec le Frontend (point 9 et 10):
+
+> Les pages utilisateurs sont visibles à l'admin pour des raisons de maintenance mais également des pages administratives qui lui permettent de maintenir l'état du site à jour. L'administrateur peut donner des informations au frontend (point 10) comme pour l'ajout de voiture par example et aussi en reçevoir comme l'affichage des pages (point 9).
+
+### 3. Le frontend interragit avec l'API (point 3 et 4):
+
+> Le frontend peut , grâce à l'API,  interragir avec le Backend , via le biai de endpoint ou point de terminaison, pour permettre au frontend d'initier des appels de ressources et des envois de ressources vers la DB.
+
+### 4. L'API interragit avec le backend (point 5 et 6):
+
+> L'API peut rediriger les requêtes initiées par le frontend avec le endpoint (et donc par un utilisateur du site) , et les transformer en requête SQL proprement dites.
+
+### 5. Le backend interragit avec la DB (point 7 et 8):
+
+> Le backend peut, via des requêtes SQL insérer des données dans la DB (point 7) ou seulement en récupérer (point 8).
+
+# Backend : NodeJS-Express
 
 **[Technologie choisie]**
 
