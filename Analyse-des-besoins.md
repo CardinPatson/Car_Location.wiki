@@ -4,6 +4,11 @@
 
 2. Présentation du client et de son domaine d'activité
 
+M. Abdelhak CHAABI est mécanicien, il est représenté par la société EXPERT ASS et aussi un utilisateur non spécialiste de l'informatique.
+Le client souhaite une application Web de location de voiture. Il aimerait pouvoir mettre à la disposition de ses clients des voitures de location.
+Il veut bien évidemment permettre à ses clients de louer des voitures mais il souhaite aussi pouvoir en ajouter, en modifier ou en supprimer (panneau Administratif).
+Ce site à principalement pour but de faciliter les locations pour notre client.
+
 3. Description du besoin
 
 4. Objectif / valeur ajoutée du projet pour le client
@@ -12,17 +17,18 @@
 
 # Contacts avec le client
 
-1. Organisation des interactions
+<h2>2. Organisation des interactions</h2>
+
+Au cours des réunions avec le client, nous avons discuté des Users Stories les plus importantes, puis nous lui avons montré les premiers maquette à implémenter.
 
 2. Compte-rendu des contacts avec le client
 
-3. Compte-rendu des contacts avec le client
-
+<h2>3. Compte-rendu des contacts avec le client</h2>
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
+|    13/02     |     User Stories      |  Validation des US |
+|    27/02     | Demonstration maquettes  |          Validation          |
 |              |                       |                    |
 
 
