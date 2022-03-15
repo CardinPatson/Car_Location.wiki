@@ -1,30 +1,30 @@
 # Description générale du projet
 
-1. Contexte
+### 1. Contexte
 
-2. Présentation du client et de son domaine d'activité
+### 2. Présentation du client et de son domaine d'activité
 
 M. Abdelhak CHAABI est mécanicien, il est représenté par la société EXPERT ASS et aussi un utilisateur non spécialiste de l'informatique.
 
-3. Description du besoin
+### 3. Description du besoin
 
 Le client souhaite une application Web de location de voiture. Il aimerait pouvoir mettre à la disposition de ses clients des voitures de location. Il veut bien évidemment permettre à ses clients de louer des voitures mais il souhaite aussi pouvoir en ajouter, en modifier ou en supprimer (panneau Administratif).
 
-4. Objectif / valeur ajoutée du projet pour le client
+### 4. Objectif / valeur ajoutée du projet pour le client
 
 Ce site à principalement pour but de faciliter les locations pour notre client.
 
-5. Contraintes
+### 5. Contraintes
 
 # Contacts avec le client
 
-<h2>2. Organisation des interactions</h2>
+### 1. Organisation des interactions
+
+### 2. Organisation des interactions</h2>
 
 Au cours des réunions avec le client, nous avons discuté des Users Stories les plus importantes, puis nous lui avons montré les premiers maquette à implémenter.
 
-2. Compte-rendu des contacts avec le client
-
-<h2>3. Compte-rendu des contacts avec le client</h2>
+### 3. Compte-rendu des contacts avec le client
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
