@@ -8,9 +8,7 @@
 
 **[Technologie choisie]**
 
-1. Justification du choix 
-
-### 1. Justification du choix [Cette justification doit être argumentée avec indication des sources utilisées. Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial 
+### 1. Justification du choix 
 
 Express est un framework sortit en 2010, qui permet de construire des applications web basé sur nodeJS.
 Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, la création d'une API est simple et rapide.
@@ -23,7 +21,7 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
 - Il intègre un serveur
 - Un seul et même langage en Backend et en Frontend
 
-2. Organisation du code
+### 2. Organisation du code
 
 
 * `/backend` : accueillera tous les fichiers js et sql du backend de notre application
@@ -50,12 +48,12 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
         server.js
 ```
 
-3. Diagramme de classes UML
+### 3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-4. Fonctionnement
+### 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
