@@ -2,36 +2,39 @@
 
 ## Membres du groupe
 
+
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Abderrachid BELLAALI | @Rachiid007 | [Lien US](https://trello.com/c/sdIjrjLD/3-us02-afficher-les-voitures) | [Lien US] 
+Patson TIAKO | @CardinPatson | [Lien US](https://github.com/CardinPatson/Car_Location/issues/4) | [Lien US] 
+Aymar HAKIZIMANA | @HaAymar | [Lien US](https://github.com/CardinPatson/Car_Location/issues/12) | [Lien US] 
+Michaël POURBAIX | @Pourbaix | [Lien US](https://github.com/CardinPatson/Car_Location/issues/2) | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+L'objectif est de créer une application Web de location de voiture, avec un espace membre et un panneau administratif pour la gérer.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : NodeJS-Express
+* Frontend : React Redux
+* Base de données : PostgreSQL
+
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Notre projet](http://localhost)
 
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/5oWHkTrw/carrental)
+* [Gestionnaire de temps](https://clockify.me/projects?archived=ACTIVE&billable=NONE&containsClient=true&containsUser=true&page=1&limit=50&sortColumn=NAME&sortOrder=ASCENDING)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+* [Maquette du site](https://app.mockplus.com/team/invitation/QuOOEqvYn0R)
+* [Schéma de base de données](https://dbdiagram.io/d/62110b44485e433543e08953)
 
 # Organisation du groupe
 
