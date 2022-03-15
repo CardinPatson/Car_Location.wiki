@@ -5,13 +5,14 @@
 2. Présentation du client et de son domaine d'activité
 
 M. Abdelhak CHAABI est mécanicien, il est représenté par la société EXPERT ASS et aussi un utilisateur non spécialiste de l'informatique.
-Le client souhaite une application Web de location de voiture. Il aimerait pouvoir mettre à la disposition de ses clients des voitures de location.
-Il veut bien évidemment permettre à ses clients de louer des voitures mais il souhaite aussi pouvoir en ajouter, en modifier ou en supprimer (panneau Administratif).
-Ce site à principalement pour but de faciliter les locations pour notre client.
 
 3. Description du besoin
 
+Le client souhaite une application Web de location de voiture. Il aimerait pouvoir mettre à la disposition de ses clients des voitures de location. Il veut bien évidemment permettre à ses clients de louer des voitures mais il souhaite aussi pouvoir en ajouter, en modifier ou en supprimer (panneau Administratif).
+
 4. Objectif / valeur ajoutée du projet pour le client
+
+Ce site à principalement pour but de faciliter les locations pour notre client.
 
 5. Contraintes
 
@@ -33,7 +34,7 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/CardinPatson/Car_Location/wiki/Backlog)
 
 # Conception de l'UI
 
