@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe : G12 - Projet : Pro-Car Rental
 
 ## Membres du groupe
 
@@ -26,8 +26,6 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 
 [Notre projet](http://localhost)
 
-
-
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://trello.com/b/5oWHkTrw/carrental)
@@ -38,18 +36,36 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Nous organisons des réunions hebdomadaires via un serveur discord. Durant ces réunions nous discutons de l'avancement du projet, des prochaines tâches à réaliser et nous nous concertons sur certains sujets.
+Nous nous répartissons les tâches de manière équitable et nous faisons le point sur celles-ci lors des réunions.
 
 
 # Outils utilisés
 
+[Github Project](https://github.com/CardinPatson/Car_Location/projects/1)
+[Clockify](https://app.clockify.me/tracker)
+Discord
+
 ## Git 
 
+Nous utilisons git pour poster nos changement ou addition au code de manière classique c'est-à-dire avec des PUSH, ADD, COMMIT, etc.
+
+Pour chaque commit nous essayons de suivre la nomenclature:
+
+- [FIX] : Quand un bug ou un problème a été identifié et fixé dans la projet
+- [ADD] : Quand une fonctionnalité a été terminé ou un nouveau fichier a été ajouté 
+- [DEL] : Quand une fonctionnalité ou un fichier a été supprimer
+- [UPG] : Quand une fonctionnalité a été amélioré
+- [PEND] : Quand une fonctionnalité a été entamé mais est toujours en phase de réalisation
+- [REF] : Quand la structure du code ou d'une fonctionnalité a été modifié
+
+
+Pour le Workflow on essaiera plus tard d'utiliser le système de branche de git le client le plus utilisé pour l'instant est le Git bash, Pour l'instant, Lorsqu'un membre de l'équipe travaille sur une partie du projet il le mentionne dans le channel discord. Le système de branche par la suite nous permettra de de travailler simultanément sur une même partie du projet et par la suite de merger ou rebase les différentes branches sur la branche principale.
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Le gestionnaire de tâche utilisé est Github Project [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie inProgress, La partie Todo est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie Done. Pour les parties en test on les retrouvera dans testing.
 
 ## Autres outils
 
