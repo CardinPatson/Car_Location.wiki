@@ -24,7 +24,7 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 
 ## Site du projet
 
-[Notre projet](http://localhost)
+[Notre projet](http://localhost:3001/)
 
 ## Liens vers les outils
 
@@ -37,14 +37,15 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 # Organisation du groupe
 
 Nous organisons des réunions hebdomadaires via un serveur discord. Durant ces réunions nous discutons de l'avancement du projet, des prochaines tâches à réaliser et nous nous concertons sur certains sujets.
+
 Nous nous répartissons les tâches de manière équitable et nous faisons le point sur celles-ci lors des réunions.
 
 
 # Outils utilisés
 
-[Github Project](https://github.com/CardinPatson/Car_Location/projects/1)
-[Clockify](https://app.clockify.me/tracker)
-Discord
+* [Github Project](https://github.com/CardinPatson/Car_Location/projects/1)
+* [Clockify](https://app.clockify.me/tracker)
+* Discord
 
 ## Git 
 
@@ -60,12 +61,16 @@ Pour chaque commit nous essayons de suivre la nomenclature:
 - [REF] : Quand la structure du code ou d'une fonctionnalité a été modifié
 
 
-Pour le Workflow on essaiera plus tard d'utiliser le système de branche de git le client le plus utilisé pour l'instant est le Git bash, Pour l'instant, Lorsqu'un membre de l'équipe travaille sur une partie du projet il le mentionne dans le channel discord. Le système de branche par la suite nous permettra de de travailler simultanément sur une même partie du projet et par la suite de merger ou rebase les différentes branches sur la branche principale.
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Pour le Workflow le système de branche de git le client le plus utilisé pour l'instant est le Git bash, Pour l'instant, Lorsqu'un membre de l'équipe travaille sur une partie du projet il le mentionne dans le channel discord. 
+
+Le système de branche par la suite nous permettra de de travailler simultanément sur une même partie du projet et par la suite de merger ou rebase les différentes branches sur la branche principale.
+
 
 ## Gestionnaire de tâches
 
-Le gestionnaire de tâche utilisé est Github Project [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie inProgress, La partie Todo est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie Done. Pour les parties en test on les retrouvera dans testing.
+Le gestionnaire de tâche utilisé est Github Project [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). 
+
+Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie [inProgress](https://github.com/CardinPatson/Car_Location/projects/1), La partie [Todo](https://github.com/CardinPatson/Car_Location/projects/1) est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie [Done](https://github.com/CardinPatson/Car_Location/projects/1). Pour les parties en test on les retrouvera dans [Testing](https://github.com/CardinPatson/Car_Location/projects/1).
 
 ## Autres outils
 
