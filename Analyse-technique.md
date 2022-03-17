@@ -109,7 +109,7 @@ Get /api/cars
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars/getCars")
+Axios.get("https://localhost:3001/api/cars")
   .then((res)=>{
    console.log(res)
 }).catch((err)=>{
@@ -158,7 +158,7 @@ Get /api/cars-slot?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars/getSlotCars")
+Axios.get("https://localhost:3001/api/cars-slot")
   .then((res)=>{
    console.log(res)
 }).catch((err)=>{
@@ -234,7 +234,7 @@ L'insertion des voitures n'est effectué que par l'administrateur du site
 Le point de terminaison suivant déclenche une requête inserant une voiture dans la DB et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/cars/
+POST /api/car
 ```
 
 * ### Paramètres
@@ -261,7 +261,7 @@ POST /api/cars/
 **Frontend**
 
 ```js
-axios.post('/api/cars/addCars', data {
+axios.post('/api/car', data {
     headers : { '
     "Content-Type": 'Application/json'
     }
@@ -284,7 +284,27 @@ Status: 200 OK
 ```
 Status: 404 Not Found
 ```
-### 5. Mise à jour d'une voiture dans la base de données
+
+
+### 5. Ajouter des images de véhicule 
+
+* ### Description
+L'insertion des images de véhicules n'est effectué que par l'administrateur du site
+
+Le point de terminaison suivant déclenche une requête inserant des images de véhicules dans la table des images et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
+
+```
+POST /api/car-images/
+```
+
+* ### Paramètres
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête multipart/form-Data      |
+| `name`       |        string        |      query    |        Nom descriptif du véhicule        |
+
+### 6. Mise à jour d'une voiture dans la base de données
 
 ```
 POST /api/cars/updateCars
@@ -294,7 +314,7 @@ POST /api/cars/updateCars
 
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
-| `accept`      |        string        |      headers |   Precision sur le type de contenu qu'accepte la requête         |
+| `accept`      |        form        |      headers |   Precision sur le type de contenu qu'accepte la requête         |
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/_edit#exemple-de-code-2)
 
