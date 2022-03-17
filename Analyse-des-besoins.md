@@ -12,9 +12,11 @@ Le client souhaite une application Web de location de voiture. Il aimerait pouvo
 
 ### 4. Objectif / valeur ajoutée du projet pour le client
 
-Ce site à principalement pour but de faciliter les locations pour notre client.
+Actuellement, les clients louent des véhicules à travers ces comptes sur les réseaux sociaux (Facebook, Instagram, etc.). Il souhaite devenir plus professionnel et avoir son propre site pour paraître plus crédible auprès de ses clients.
 
 ### 5. Contraintes
+
+Le client souhaite que nous établissions un système de paiement en ligne, mais aucun de nous n'a encore mis en place un tel système.
 
 # Contacts avec le client
 
@@ -27,7 +29,7 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |    13/02     |     User Stories      |  Validation des US |
-|    27/02     | Demonstration maquettes  |          Validation          |
+|    27/02     | Demonstration maquettes  | Validation |
 |              |                       |                    |
 
 
