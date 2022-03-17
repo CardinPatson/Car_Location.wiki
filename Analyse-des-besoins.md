@@ -18,13 +18,11 @@ Ce site à principalement pour but de faciliter les locations pour notre client.
 
 # Contacts avec le client
 
-### 1. Organisation des interactions
-
-### 2. Organisation des interactions</h2>
+### 1. Organisation des interactions</h2>
 
 Au cours des réunions avec le client, nous avons discuté des Users Stories les plus importantes, puis nous lui avons montré les premiers maquette à implémenter.
 
-### 3. Compte-rendu des contacts avec le client
+### 2. Compte-rendu des contacts avec le client
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
