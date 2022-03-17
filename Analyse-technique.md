@@ -28,8 +28,6 @@
 
 # Backend : NodeJS-Express
 
-**[Technologie choisie]**
-
 ### 1. Justification du choix 
 
 Express est un framework sortit en 2010, qui permet de construire des applications web basé sur nodeJS.
@@ -336,16 +334,17 @@ Axios.post("https://localhost:3001/api/cars/updateCars").then((res)=>{
 
 1. Justification du choix
 
-
-Comme les informations que nous allons manipuler auront un format bien précis, il est plus intéressant d'utiliser une base de données relationnelle afin d'être plus strict sur les données à stocker. Il y aura également des relations entre les diverses tables et quelques validations du côté BDD.
+* DB Relationnelle : Puisque les données doivent être ordonnées et structurées et que des relations doivent exister entre les différentes données, il est essentiel d’utiliser une base de données SQL afin de garantir l’organisation de ces dernières.
 
 Ainsi nous avons dû choisir entre MySQL et PostgreSQL, ce sont les deux BDD relationnelles les plus utilisées, nous avons fini par choisir PostgreSQL pour les raisons suivantes:
 * Type de données avancé : PostgreSQL supporte les types MySQL et ajoute des types plus avancés tels que JSON, Array, ... Alors que pour avoir une relation 1-N, on devrait normalement créer une table supplémentaire.
 * Réplication : PostgreSQL permet d'avoir 2 ou plusieurs bases de données répliquées, pour avoir le Load-Balancing et la redondance.
 * Performance en concurrence: PostgreSQL est optimisée pour les requêtes parallèles, notamment la lecture par index. Étant donné que sur une application web on aurait des connexions simultanées pour chaque utilisateur, cette optimisation est nécessaire.
 * Légèreté & performance : une base de données légère convient plus à notre hébergement client et mutualisé. PostgreSQL est moins vorace que ses concurrents, tant pour la RAM que pour le CPU. Malgré sa faible consommation de RAM, il demeure très performant par rapport à MySQL.
-
 [Source](https://itnext.io/benchmark-databases-in-docker-mysql-postgresql-sql-server-7b129368eed7)
+* Odoo l'utilise ;)
+
+PostgreSQL jouit d’une solide réputation en matière de fiabilité, de robustesse des fonctionnalités et des performances.
 
 Schéma de notre base de données :
 ![](https://github.com/CardinPatson/Car_Location/blob/master/DB_schema.png)
@@ -356,18 +355,28 @@ Schéma de notre base de données :
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
-# Frontend 
+# Frontend : ReactJS
 
-**[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS
 
-ReactJS: 
+Permet de créer des interfaces utilisateur ou des composants d’interface utilisateur rapides et interactifs pour les utilisateurs d’applications web et mobiles.
+
+**DOM Virtuel** : générer le DOM ("Document Object Model", structure des éléments qui sont générés dans le navigateur web lors du chargement d’une page) de manière dynamique, ce qui nous permet de visualiser les changements de données sans devoir recharger/render à nouveau la page entière, mais seulement le composant qui a été mis à jour.
+
+**Grande communauté** : soutenu par une large communauté, ce qui nous permet d’avoir un grand nombre de libraires disponibles.
+
+**Composants réutilisables** : Elle est constituée de composants qui sont réutilisables, ce qui rend l’application plus évolutive et plus facile à maintenir car les erreurs se produisent dans la fonctionnalité du composant lui-même.
+
+Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors de la navigation dans l’application web, la rapidité du chargement des pages et facilitent la maintenance de l’application.
+
+
+
 - On travaille avec des composants indépendants
 - Programmation orienté composant 
 - Fortement utilisé en entreprise
 - Large communauté => [source](https://insights.stackoverflow.com/survey/2019#technology-_-most-loved-dreaded-and-wanted-web-frameworks)
-        
+
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
