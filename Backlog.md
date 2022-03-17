@@ -8,7 +8,7 @@
 
 # User Stories
 
-[A TRIER PAR PRIORITE]
+[TRIÉ PAR PRIORITÉ]
 
 
 1. [En tant que visiteur, j'aimerais pouvoir voir les voitures disponibles à la location et un résumé de leur caractéristique technique/prix afin de savoir d'un coup d'œil qu’elle voiture est la plus pertinente pour moi.](https://github.com/CardinPatson/Car_Location/issues/1) - Abderrachid
