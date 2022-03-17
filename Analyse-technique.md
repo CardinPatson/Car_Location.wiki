@@ -94,7 +94,7 @@ Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toute
 Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
 
 ```
-Get /api/cars/getCars
+Get /api/cars
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
@@ -153,7 +153,7 @@ Tous les utilisateurs inscris ou non inscris pourront filter les voitures sur ba
 Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
 
 ```
-Get /api/cars/getSlotCars
+Get /api/cars-slot?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"
 ```
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
@@ -179,7 +179,7 @@ Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur b
 Le point de terminaison suivant déclenche une requête allant filtrer les voitures dans la DB sur base des critères reçus il sera utilisé lors dans la page /cars lorsque seul la marque et le modèle ont été ajuster par l'utilisateur au niveau du pannel des filtres dans la page /cars.
 
 ```
-Get /api/cars/getBrandCars
+Get /api/cars-brand?brand="mercedes"&model="classe 1"
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
@@ -206,7 +206,7 @@ Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur b
 Le point de terminaison suivant déclenche une requête filtrant les voitures dans la DB sur base des critères entré par l'utilisateur il sera utilisé lors du clique sur le bouton de filtre dans la page /cars (L'utilisateur ayant ajusté la marque, le modèle et la plage de location).
 
 ```
-Get /api/cars/getSlotBrandCars
+Get /api/cars-slot-brand?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"&brand="mercedes"&model="classe 1"
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
@@ -234,7 +234,7 @@ L'insertion des voitures n'est effectué que par l'administrateur du site
 Le point de terminaison suivant déclenche une requête inserant une voiture dans la DB et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/cars/addCars
+POST /api/cars/
 ```
 
 * ### Paramètres
