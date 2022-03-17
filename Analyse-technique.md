@@ -332,9 +332,10 @@ Axios.post("https://localhost:3001/api/cars/updateCars").then((res)=>{
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : PostgreSQL
 
 1. Justification du choix
+
 
 Comme les informations que nous allons manipuler auront un format bien précis, il est plus intéressant d'utiliser une base de données relationnelle afin d'être plus strict sur les données à stocker. Il y aura également des relations entre les diverses tables et quelques validations du côté BDD.
 
