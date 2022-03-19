@@ -28,18 +28,22 @@
 
 # Backend : NodeJS-Express
 
-### 1. Justification du choix 
+## 1. Justification du choix 
 
-Express est un framework sortit en 2010, qui permet de construire des applications web basé sur nodeJS.
+Express est un framework sortit en 2010, qui permet de construire des applications web basées sur nodeJS.
 Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, la création d'une API est simple et rapide.
 
-- NodsJs-Express travaille en asynchrone se qui lui permet de continuer son exécution et de ne pas devoir attendre qu'un module ai fini. 
-- Cette caractéristique lui procure une vitesse d'exécution et des performances plus importante que PHP.
-- Il est fort utilisé dans les grandes entreprises.
-- Il possède une communauté très active de développeurs.
-- Il peut prendre en charge plusieurs requêtes du à sa caractéristique asynchrone.
-- Il intègre un serveur
-- Un seul et même langage en Backend et en Frontend
+## Comparaison avec PHP:
+
+
+
+- NodsJs-Express travaille en asynchrone ce qui lui permet de continuer son exécution et de ne pas devoir attendre qu'un module ai fini, 
+- Cette caractéristique lui procure une vitesse d'exécution et des performances plus importante que PHP, 
+- Il est fort utilisé dans les grandes entreprises, 
+- Il possède une communauté très active de développeurs, 
+- Il peut prendre en charge plusieurs requêtes du à sa caractéristique asynchrone, 
+- Il intègre un serveur, 
+- Un seul et même langage en Backend et en Frontend.
 
 ### 2. Organisation du code
 
