@@ -440,9 +440,8 @@ Nous avons opté pour le css la bibliothèque [style-components](https://styled-
 ### Page d'affichage des voitures
 ![Screenshot_20220319_125932](https://user-images.githubusercontent.com/74672498/159120226-ee5b8f18-ec28-46da-9576-641a416e40dd.png)
 
-
 ### Page d'accueil du site
-![Screenshot_20220319_125932](https://user-images.githubusercontent.com/74672498/159120254-c5c5057b-4dee-47fa-9c1b-207d551cf585.png)
+![Screenshot_20220319_130119](https://user-images.githubusercontent.com/74672498/159120506-ac4a6337-f66b-4b31-a39d-fc567decb844.png)
 
 ### Page d'ajout des voitures
 ![Screenshot_20220319_130217](https://user-images.githubusercontent.com/74672498/159120311-ad1a57ee-da95-4916-a8e8-cff2c6b73cbe.png)
@@ -454,3 +453,15 @@ Nous avons opté pour le css la bibliothèque [style-components](https://styled-
 ## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+
+Dans la partie [Ajouter des voitures](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#page-dajout-des-voitures) L'administrateur peut rajouter des voitures via le formulaire mis à sa disposition. Lorsqu'il clique sur le bouton envoyer, dans le cas où
+
+* Tous les champs obligatoires ne sont pas complété: un message d'erreur adéquat est affiché à l'écrans
+* Tous les champs obligatoires ont été complété:  
+1. Toutes les informations du formulaire sont mises dans un objet qui est tramis via un `dispatch(addCarsProperty(property))` dans le fichier [addCars.js](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/components/admin/addCars.js) à l'action asynchrone [`addCarsProperty`](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/action/carAction.js#L21)
+
+2. L'action [`addCarsProperty`](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/action/carAction.js#L21) déclenche une requête asynchrone vers le backend sur le endpoint [`POST api/car`](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#4-ajouter-une-voiture) qui va permettre l'insertion de la voiture
+
+3. La requête est transmise au controllers [addCars](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L43), qui transmet une requête sql vers la base de pour insérer les information de la voiture.
+
+4. Une fois les infos   
