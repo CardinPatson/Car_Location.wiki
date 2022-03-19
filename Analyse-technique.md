@@ -44,6 +44,7 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
 - Il peut prendre en charge plusieurs requêtes du à sa caractéristique asynchrone, 
 - Il intègre un serveur, 
 - Un seul et même langage en Backend et en Frontend.
+[source](https://www.simform.com/blog/nodejs-vs-php/)
 
 ### 2. Organisation du code
 
@@ -91,7 +92,7 @@ Les Points de terminaison suivant déclenchent des requêtes vers la base de don
 ### 1. Recupérer toutes les voitures
 
 * ### Description
-Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toutes les voitures disponible dans la base de données. 
+Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toutes les voitures disponibles dans la base de données. 
 
 Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
 
@@ -103,7 +104,7 @@ Get /api/cars
 
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
-
+|            |                    |                  |             |
 
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Exemple-de-code-1)
@@ -362,7 +363,7 @@ Schéma de notre base de données :
 # Frontend : ReactJS
 
 
-1. Justification du choix du framework JS
+## 1. Justification du choix du framework JS
 
 Permet de créer des interfaces utilisateur ou des composants d’interface utilisateur rapides et interactifs pour les utilisateurs d’applications web et mobiles.
 
@@ -382,16 +383,74 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 - Large communauté => [source](https://insights.stackoverflow.com/survey/2019#technology-_-most-loved-dreaded-and-wanted-web-frameworks)
 
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-3. Organisation du code
+Nous avons opté pour le css la bibliothèque [style-components](https://styled-components.com/) qui se rapproche plus du preprocesseur [scss](https://sass-lang.com/) et nous permet d'écrire en même temps du css dans du javascript et inversement du javascript dans du css afin de faciliter la mise en oeuvre de certains styles complexe.
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+### Comporaison par rapport à [react-bootstrap](https://react-bootstrap.github.io/)
 
-4. Apparence
+* Meilleur contrôle sur le style de nos composants.Avec [styled-component](https://styled-components.com/) nous ne dépendont pas de style externe comme avec [react-bootstrap](https://react-bootstrap.github.io/).
+* Plus grande croissance. Styled components dispose d'une communauté 2 fois plus croissance que react-bootstrap
+**Inconvénient**
+* Plus de code à écrire. Contrairement à bootstrap qui nous simplifi le code, [styled-component](https://styled-components.com/) demande une meilleur maitrise du css et du javascript
+
+
+[source](https://www.libhunt.com/compare-styled-components-vs-react-bootstrap?ref=compare)
+
+### Comparaison par rapport au [scss](https://sass-lang.com/)
+
+* 
+
+## 3. Organisation du code
+
+* `/frontend` : accueillera tous les dossiers et fichiers js du frontend de notre application
+* `/frontend/public` : acceuillera tous les dossiers et fichiers utilisé par toute l'application
+* `/frontend/public/images` : accueillera toutes les images et icônes qui seront utilisées sur l'interface de l'application
+* `/frontend/src` : acceuillera tous les dossiers et fichiers js qui vont contenir le code source de notre application
+* `/frontend/src/action` : acceuillera tous les fichiers js qui vont non seulement définir nos actions pour effectuer des requêtes sur le backend mais aussi contenir le code pour effectuer des requêtes vers le backend. 
+* `/frontend/src/app` : Contient le code qui va contenir la logique [redux](https://redux-toolkit.js.org/) pour conserver l'état de nos composants react. 
+* `/frontend/src/components` :  Contient tous les composants [react]() de notre application : les composants administrateurs et clients
+* `/frontend/src/reducer` : Contient les fichiers ([reducteurs](https://redux-toolkit.js.org/api/createReducer)) qui vont nous permettre de modifier l'état de nos composants react à chaque nouvelles actions ex : lors du clique sur un bouton incrémenter, c'est dans ce dossier que l'état de la valeur va être modifié. 
+```
+    /frontend
+        /public
+            car.js
+        /src
+            /action
+                actionTypes.js
+                carAction.js
+            /app
+                store.js
+            /components
+                /admin
+                    ...
+                ...
+            /reducer
+                carReducer.js
+                index.js
+                userReducer
+        App.js
+        index.js
+        index.css
+```
+## 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-5.  Fonctionnement
+### Page d'affichage des voitures
+![Screenshot_20220319_125932](https://user-images.githubusercontent.com/74672498/159120226-ee5b8f18-ec28-46da-9576-641a416e40dd.png)
+
+
+### Page d'accueil du site
+![Screenshot_20220319_125932](https://user-images.githubusercontent.com/74672498/159120254-c5c5057b-4dee-47fa-9c1b-207d551cf585.png)
+
+### Page d'ajout des voitures
+![Screenshot_20220319_130217](https://user-images.githubusercontent.com/74672498/159120311-ad1a57ee-da95-4916-a8e8-cff2c6b73cbe.png)
+
+### Page de réservation
+![Screenshot_20220319_130457](https://user-images.githubusercontent.com/74672498/159120368-43b3df93-b5c4-4f0d-84e6-bbeb699d8ffc.png)
+
+
+## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
