@@ -464,4 +464,10 @@ Dans la partie [Ajouter des voitures](https://github.com/CardinPatson/Car_Locati
 
 3. La requête est transmise au controllers [addCars](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L43), qui transmet une requête sql vers la base de pour insérer les information de la voiture.
 
-4. Une fois les infos   
+4. Une fois les infos du formulaire bien insérer une deuxieme [requête](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L138) est enclenché cette fois si pour insérer les images de la voiture si dans le formulaire d'insertion l'administrateur a uploadé des images du véhicule.
+
+5. Une fois toutes les infos du véhicules bien inseré, celà déclenche le rafraichissement de la page [cars](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#page-daffichage-des-voitures) qui fait une requete vers la db allant chercher toutes les nouvelles voitures dans la db.
+
+6. Cette requête est enclenchée via le [`dispatch(getCarsProperty())`](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/components/cars.js#L305) dans le fichier `/frontend/src/components/cars.js`  qui exécute la fonction asynchrone [getCarsProperty](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/action/carAction.js#L66)
+
+7. Dans la fonction getCarsProperty on fait de nouveau une requête vers la db sur le endpoint [`GET api/cars`](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#1-recup%C3%A9rer-toutes-les-voitures) qui va exécuter le controller [getCars](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L7)
