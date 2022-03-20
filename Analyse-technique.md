@@ -401,6 +401,15 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 - Fortement utilisé en entreprise
 - Large communauté => [source](https://insights.stackoverflow.com/survey/2019#technology-_-most-loved-dreaded-and-wanted-web-frameworks)
 
+### React vs Vue
+
+
+### React vs Angular
+
+### Sources
+
+- [React vs Vue](https://www.codica.com/blog/react-vs-vue/)
+- [React vs Angular](https://www.simform.com/blog/angular-vs-react/#:~:text=Angular%20is%20a%20Javascript%20framework,app%20with%20frequently%20variable%20data.)
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
