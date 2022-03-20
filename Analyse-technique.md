@@ -33,18 +33,36 @@
 Express est un framework sortit en 2010, qui permet de construire des applications web basées sur nodeJS.
 Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, la création d'une API est simple et rapide.
 
-## Comparaison avec PHP:
-
-
+## Avantages de **NodeJS-Express**:
 
 - NodsJs-Express travaille en asynchrone ce qui lui permet de continuer son exécution et de ne pas devoir attendre qu'un module ai fini, 
-- Cette caractéristique lui procure une vitesse d'exécution et des performances plus importante que PHP, 
 - Il est fort utilisé dans les grandes entreprises, 
 - Il possède une communauté très active de développeurs, 
 - Il peut prendre en charge plusieurs requêtes du à sa caractéristique asynchrone, 
-- Il intègre un serveur, 
-- Un seul et même langage en Backend et en Frontend.
-[source](https://www.simform.com/blog/nodejs-vs-php/)
+- Il intègre un serveur.
+
+
+### Comparaison avec **PHP** (symfony):
+
+- La caractéristique asynchrone d'Express lui procure une vitesse d'exécution et des performances plus importantes que PHP, 
+- La courbe d'apprentissage de Symphony est extrêmement rude, en effet ce framework est connu pour être assez dur à comprendre,
+- L'initialisation d'un projet avec Express est extrêmement simple et par extension plus simple qu'avec symfony,
+- L'asynchronicité d'Express permet également une meilleur gestion des requêtes qu'avec Symphony.
+
+
+### Comparaison avec **Django**:
+
+- NodeJs offre la possibilité de travailler en asynchrone contrairement à Django,
+- Cette caractéristique rend Express beaucoup plus rapide que Django,
+- Express est plus adapté à des petits projets de développement contrairementà Django qui est plus utile et utilisé dans les grands pojets web,
+- Beaucoup de module fonctionnant avec Django sont assez ancien et provoque parfois des problèmes compatibilité avec des modules plus récent. Ce problème est moins présent avec express.
+- Express n'impose pas d'architecture spécifique pour les websApps, le développeur est libre de choisir (avec django on travaille avec le model MVT).
+
+
+### Sources:
+
+- [PHP vs NODEJS](https://www.simform.com/blog/nodejs-vs-php/)
+- [NODEJS Express vs DJANGO](https://www.simform.com/blog/express-vs-django/)
 
 ### 2. Organisation du code
 
