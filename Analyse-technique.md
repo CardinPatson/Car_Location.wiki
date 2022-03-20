@@ -65,7 +65,7 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
 - [NODEJS Express vs DJANGO](https://www.simform.com/blog/express-vs-django/)
 - [Symfony vs Express](https://www.diva-portal.org/smash/get/diva2:1327290/FULLTEXT01.pdf)
 
-### 2. Organisation du code
+## 2. Organisation du code
 
 
 * `/backend` : accueillera tous les fichiers js et sql du backend de notre application
@@ -92,12 +92,12 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
         server.js
 ```
 
-### 3. Diagramme de classes UML
+## 3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-### 4. Fonctionnement
+## 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
