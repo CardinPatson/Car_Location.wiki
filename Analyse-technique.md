@@ -402,15 +402,21 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 - Large communauté => [source](https://insights.stackoverflow.com/survey/2019#technology-_-most-loved-dreaded-and-wanted-web-frameworks)
 
 ### React vs Vue
-
+- React est une bibliothèque or Vue est un framework
+- React permet une manipulation du DOM, D'architecturer ses composants et de manager leurs états ce qui permet plus de liberté aux developeurs
+- Vue évolue de plus en plus rapidement et est presque au même niveau que react grâce à sa communauté et ses nombreuses bibliothèques tierces.
+- React à un style de programmation fonctionnelle : l'état des composants reste immuable or dans vue la mutation de l'objet d'état est possible et déclenche à chaque fois un nouveau rendu de l'interface.
 
 ### React vs Angular
 
-- React bénéficie d'une communauté de plus en plus grandissante 
+- React est une bibliothèque javascript construit à l'aide du JSX or Angular est un framework javascript construit à l'aide de typescript
 - Angular est connu pour son ancienneté donc il a une version bien plus stable comparé à réact sortie tout récemment
-- 
-### Sources
+- React est une bibliothèque or Angular est un framework 
 
+
+
+### Sources
+- [React vs Vue](https://mentormate.com/blog/react-vs-vue-the-core- differences/#:~:text=Let's%20begin%20with%20the%20most,of%20freedom%20for%20the%20developers.)
 - [React vs Vue](https://www.codica.com/blog/react-vs-vue/)
 - [React vs Angular](https://www.simform.com/blog/angular-vs-react/#:~:text=Angular%20is%20a%20Javascript%20framework,app%20with%20frequently%20variable%20data.)
 
