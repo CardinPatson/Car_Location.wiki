@@ -406,6 +406,9 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 
 ### React vs Angular
 
+- React bénéficie d'une communauté de plus en plus grandissante 
+- Angular est connu pour son ancienneté donc il a une version bien plus stable comparé à réact sortie tout récemment
+- 
 ### Sources
 
 - [React vs Vue](https://www.codica.com/blog/react-vs-vue/)
@@ -427,7 +430,7 @@ Nous avons opté pour le css la bibliothèque [style-components](https://styled-
 
 ### Comparaison par rapport au [scss](https://sass-lang.com/)
 
-* 
+* styled component est inspiré très fortement du scss mais le fait qu'il peut être combiné avec du js lui procure une performance un peu plus élevé  
 
 ## 3. Organisation du code
 
