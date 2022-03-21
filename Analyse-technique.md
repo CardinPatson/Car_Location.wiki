@@ -61,9 +61,9 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
 
 ### Sources:
 
-- [PHP vs NODEJS](https://www.simform.com/blog/nodejs-vs-php/)
-- [NODEJS Express vs DJANGO](https://www.simform.com/blog/express-vs-django/)
-- [Symfony vs Express](https://www.diva-portal.org/smash/get/diva2:1327290/FULLTEXT01.pdf)
+- [Point n°1 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
+- [Point n°2 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
+- [Point n°3 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
 
 ## 2. Organisation du code
 
@@ -399,7 +399,7 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 - On travaille avec des composants indépendants
 - Programmation orienté composant 
 - Fortement utilisé en entreprise
-- Large communauté => [source](https://insights.stackoverflow.com/survey/2019#technology-_-most-loved-dreaded-and-wanted-web-frameworks)
+- Large communauté => source = [Point n°5 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
 
 ### React vs Vue
 - React est une bibliothèque or Vue est un framework
@@ -414,11 +414,11 @@ Ces avantages permettent d’améliorer l’expérience de l’utilisateur lors 
 - React est une bibliothèque or Angular est un framework 
 
 
-
 ### Sources
-- [React vs Vue](https://mentormate.com/blog/react-vs-vue-the-core- differences/#:~:text=Let's%20begin%20with%20the%20most,of%20freedom%20for%20the%20developers.)
-- [React vs Vue](https://www.codica.com/blog/react-vs-vue/)
-- [React vs Angular](https://www.simform.com/blog/angular-vs-react/#:~:text=Angular%20is%20a%20Javascript%20framework,app%20with%20frequently%20variable%20data.)
+- [Point n°6 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
+- [Point n°7 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
+- [Point n°8 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
+
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
@@ -432,7 +432,7 @@ Nous avons opté pour le css la bibliothèque [style-components](https://styled-
 * Plus de code à écrire. Contrairement à bootstrap qui nous simplifi le code, [styled-component](https://styled-components.com/) demande une meilleur maitrise du css et du javascript
 
 
-[source](https://www.libhunt.com/compare-styled-components-vs-react-bootstrap?ref=compare)
+Source => [Point n°9 de la bibliographie](https://github.com/CardinPatson/Car_Location/wiki/Bibliographie)
 
 ### Comparaison par rapport au [scss](https://sass-lang.com/)
 
