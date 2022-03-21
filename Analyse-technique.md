@@ -381,6 +381,9 @@ Schéma de notre base de données :
 
 # Frontend : ReactJS
 
+## Qu'est ce que REACT ?
+
+React est un framework NodeJS créé en mars 2013 pour faciliter la création de pages web dynamiques. Ca facilité d'utilisation et son dynamisme en on fait un framework très utilisé ses dernières années.
 
 ## 1. Justification du choix du framework JS
 
