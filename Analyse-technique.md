@@ -383,7 +383,7 @@ Schéma de notre base de données :
 
 ## Qu'est ce que REACT ?
 
-React est un framework NodeJS créé en mars 2013 pour faciliter la création de pages web dynamiques. Ca facilité d'utilisation et son dynamisme en on fait un framework très utilisé ses dernières années.
+React est une bibliothèque Javascript frontend open source créé par Facebook en 2013. L'objectif principal de cette librairie est de faciliter la création d'applications Web d'une seule page.
 
 ## 1. Justification du choix du framework JS
 
