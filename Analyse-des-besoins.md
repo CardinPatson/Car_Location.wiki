@@ -4,7 +4,7 @@
 
 ### 2. Présentation du client et de son domaine d'activité
 
-M. Abdelhak CHAABI est mécanicien, il est représenté par la société EXPERT ASS et aussi un utilisateur non spécialiste de l'informatique.
+M. Abdelhak CHAABI est un indépendant, il est représenté par la société EXPERT ASS SRL et aussi un utilisateur non spécialiste de l'informatique.
 
 ### 3. Description du besoin
 
