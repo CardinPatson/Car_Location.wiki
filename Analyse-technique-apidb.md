@@ -538,7 +538,8 @@ Ainsi nous avons dû choisir entre MySQL et PostgreSQL, ce sont les deux BDD rel
 PostgreSQL jouit d’une solide réputation en matière de fiabilité, de robustesse des fonctionnalités et des performances.
 
 Schéma de notre base de données :
-![](https://github.com/CardinPatson/Car_Location/blob/master/DB_schema.png)
+
+![](https://raw.githubusercontent.com/CardinPatson/Car_Location/master/docs/DB_schema.png)
 
 ## Descriptif des relations dans la base de données:
 
