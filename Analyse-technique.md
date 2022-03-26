@@ -8,16 +8,16 @@
 
 ### 1. Le client intéragit avec le Frontend (point 1 et 2):
 
-> Les pages de l'application web permettent d'informer le client en fournissant la page web proprement dite (point 2) et également de récupérer des informations qu'il aura données comme pour la réservation d'une voiture par exemple (point 1).
+> Les pages de l'application web permettent d'informer le client en fournissant la page web proprement dite (point 2) et également de récupérer des informations qu'il aura données comme pour la réservation d'une voiture par exemple (point 1). Le type données échangées sont des strings.
 
 ### 2. L'admin interragit avec le Frontend (point 9 et 10):
 
-> Les pages utilisateurs sont visibles à l'admin pour des raisons de maintenance mais également des pages administratives qui lui permettent de maintenir l'état du site à jour. L'administrateur peut donner des informations au frontend (point 10) comme pour l'ajout de voiture par example et aussi en reçevoir comme l'affichage des pages (point 9).
+> Les pages utilisateurs sont visibles à l'admin pour des raisons de maintenance mais également des pages administratives qui lui permettent de maintenir l'état du site à jour. L'administrateur peut donner des informations au frontend (point 10) comme pour l'ajout de voiture par example et aussi en reçevoir comme l'affichage des pages (point 9). Le type données échangées sont des strings.
 
 ### 3. Le frontend interragit avec l'API (point 3 et 4):
 
 > Le frontend peut , grâce à l'API,  interragir avec le Backend , via le biai de endpoint ou point de terminaison, pour permettre au frontend d'initier des appels de ressources et des envois de ressources vers la DB.
-Le frontend utilise le routage pour interragir avec l'API.
+Le frontend et l'API communique entre eux avec des objets.
 
 ### 4. L'API interragit avec le backend (point 5 et 6):
 
