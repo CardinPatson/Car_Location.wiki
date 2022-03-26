@@ -38,12 +38,26 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 
 # Conception de l'UI
 
-1. Présentation des principes de conception UI/UX 
+1. Présentation des principes de conception UI/UX
+
+Différence entre UI et UX :
+- UI = Interface utilisateur. Focus sur la conception graphique de l’interface.
+- UX = Expérience utilisateur. Focus sur le vécu de l’utilisateur lors de l’utilisation de l’interface.
+
+Notre UI : Nous avons conçu une application web très épurée, intuitive avec des informations sont bien disposées.
+Les formulaires sont aussi courts que possible car l'utilisateur n'a pas à y passer beaucoup de temps. Le volet navigation est clair, on comprend facilement comment se déplacer d'une page à l'autre. Notre page d'accueil offre une belle image agréable au regard qui donne à la clientèle le désir de louer et de voyager.
+
+Notre UX : Pour chaque page, notre UX à été optimisé :
+* Accueil : La navigation est simple et efficace, nous expliquons au client comment utiliser le site.
+* Voitures: Tout est groupé dans la même page (filtres et liste de voitures) afin de faciliter la recherche d'une voiture pour le client. Une vue d'ensemble des caractéristiques de chaque voiture est offerte au client, ce qui lui permet de comparer chaque voiture sans avoir à les inspecter en détail.
+* Ajouter voitures : Dans un formulaire unique, l'administrateur a la capacité d'ajouter toutes les informations et images liées à la nouvelle voiture. Lorsque l'ajout d'une voiture est réussi, l'administrateur est averti qu'elle a été ajouté à la BDD, dans le cas échéant un message d'erreur serait affichée.
 
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
-2. Design 
+2. Design
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Le client désire une application en ligne interactive, ergonomique et efficace.
 
+Il souhaite également avoir cette couleur : ![#00a9ff](https://via.placeholder.com/20/00a9ff/000000?text=+) `#00a9ff`.
 
+[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]
