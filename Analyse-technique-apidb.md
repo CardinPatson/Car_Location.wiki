@@ -36,8 +36,7 @@ Axios.get("http://localhost:3001/api/cars")
 })
 ```
 ```shell
- curl \
-  -X GET \
+   curl \
   http://localhost:3001/api/cars/ \
 ```
 
@@ -94,9 +93,14 @@ Get /api/cars-slot
 
 ```js
 Axios.get("https://localhost:3001/api/cars-slot",
-         {startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20"},
  {
-    headers : { '
+  startDate : "2022-04-12", 
+  startHours : "11:15", 
+  endDate : "2022-04-13", 
+  endHours : "12:20"
+ },
+ {
+    headers : {
     "Content-Type": 'Application/json'
     }
 }).then((res)=>{
@@ -107,10 +111,57 @@ Axios.get("https://localhost:3001/api/cars-slot",
 ```
 ```shell
  curl \
-  -X GET \
   -H "Accept: application/json" \
   http://localhost:3001/api/cars-slot/ \
   -d '{startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20"}'
+```
+
+**Réponse**
+```
+Status: 200 OK
+```
+```json
+[
+    {
+        "id": 1,
+        "name": "test",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+    {
+        "id": 2,
+        "name": "badass",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+]
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
 ```
 
 ### 3. Recupérer des voitures sur base de la marque et du modèle
@@ -136,9 +187,12 @@ Get /api/cars-brand
 
 ```js
 Axios.get("http://localhost:3001/api/cars-brand",
-           {brand : "Mercedes" , model : "Classe A"},
  {
-    headers : { '
+   brand : "Mercedes", 
+   model : "Classe A"
+ },
+ {
+    headers : {
     "Content-Type": 'Application/json'
     }
 }).then((res)=>{
@@ -155,6 +209,54 @@ Axios.get("http://localhost:3001/api/cars-brand",
   http://localhost:3001/api/cars-brand/ \
   -d '{brand : "Mercedes" , model: "Classe A"}'
 ```
+**Réponse**
+```
+Status: 200 OK
+```
+```json
+[
+    {
+        "id": 1,
+        "name": "test",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+    {
+        "id": 2,
+        "name": "badass",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+]
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
+```
+
 ### 4. Recupérer des voitures sur base de la plage horaire, de la marque et du modèle
 
 * ### Description
@@ -182,11 +284,16 @@ Get /api/cars-slot-brand
 
 ```js
 Axios.get("http://localhost:3001/api/cars/getSlotBrandCars" , 
- {startDate : "2022-04-12" , startHours : "11:15",
-  endDate : "2022-04-13" , endHours : "12:20" ,
-  brand : "Mercedes" , model: "Classe A"},
  {
-    headers : { '
+  startDate : "2022-04-12", 
+  startHours : "11:15",
+  endDate : "2022-04-13", 
+  endHours : "12:20",
+  brand : "Mercedes", 
+  model: "Classe A"
+},
+{
+    headers : {
     "Content-Type": 'Application/json'
     }
 }).then((res)=>{
@@ -202,6 +309,56 @@ Axios.get("http://localhost:3001/api/cars/getSlotBrandCars" ,
   http://localhost:3001/api/cars-brand/ \
   -d '{startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20" ,brand : "Mercedes" , model: "Classe A"}'
 ```
+
+
+**Réponse**
+```
+Status: 200 OK
+```
+```json
+[
+    {
+        "id": 1,
+        "name": "test",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+    {
+        "id": 2,
+        "name": "badass",
+        "price": 5,
+        "id_brand": 1,
+        "color": "Rouge",
+        "doors": 5,
+        "boot_size": 5,
+        "type": "SUV",
+        "energy": "Essence",
+        "is_automatic": true,
+        "passengers": 5,
+        "air_conditioning": true,
+        "description": "5",
+        "brand": "Mercedes",
+        "model": "Classe A"
+    },
+]
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
+```
+
 ### 4. Ajouter une voiture 
 
 * ### Description
@@ -238,7 +395,7 @@ POST /api/car
 
 ```js
 axios.post('http://localhost/api/car', data, {
-    headers : { '
+    headers : {
     "Content-Type": multipart/form-data'
     }
   })
@@ -260,6 +417,11 @@ axios.post('http://localhost/api/car', data, {
 **Réponse**
 ```
 Status: 200 OK
+```
+```json
+{
+    "id" : 5
+}
 ```
 
 **Ressource introuvable**
@@ -292,24 +454,27 @@ POST /api/car-images/
 **Frontend**
 
 ```js
-axios.post('/api/car-images', {id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}, {
-    headers : { '
+axios.post('/api/car-images', 
+{
+  id :4 , 
+  name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]
+}, 
+{
+    headers : {
     "Content-Type":'application/json'
     }
-  })
-  .then((response)=> {
+}).then((response)=> {
     console.log(response);
-  })
-  .catch((error)=> {
+}).catch((error)=> {
     console.log(error);
-  });
+});
 ```
 ```shell
  curl \
   -X POST \
   -H "Accept: application/json" \
   https://localhost:3001/api/car-images/ \
-  -d  {id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}
+  -d  '{id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}'
 ```
 
 **Réponse**
@@ -344,6 +509,12 @@ Axios.put("https://localhost:3001/api/cars").then((res)=>{
 }).catch((err)=>{
   console.err(err)
 })
+```
+```shell
+ curl \
+  -X PUT \
+  -H "Accept: application/json" \
+  https://localhost:3001/api/cars/ \
 ```
 
 **Réponse**
