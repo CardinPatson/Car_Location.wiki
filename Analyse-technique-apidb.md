@@ -270,6 +270,28 @@ PostgreSQL jouit d’une solide réputation en matière de fiabilité, de robust
 Schéma de notre base de données :
 ![](https://github.com/CardinPatson/Car_Location/blob/master/DB_schema.png)
 
+## Descriptif des relations dans la base de données:
+
+### Relation Admin-Customers
+
+- Un administrateur est lié à un client, donc la relation admins-customers est de 1-1 car un administrateur DOIT posséder 1 et 1 seul id_client. 
+- Un client PEUT (n'est pas obligé) être administrateur donc la relation est de 0-1.
+
+### Relation Customers-Orders
+
+- Un client PEUT (n'est pas obligé) avoir plusieurs commandes à son id  donc la relation Customers-Orders est de 0-n.
+- Une commande ne correspond que a 1 et 1 seul client donc la relation Orders-Customers est de 1-1.
+
+### Relation Orders-Cars
+
+- Une commande correspond a 1 et 1 seule voiture donc la relation Orders-Cars est de 1-1.
+- Une voiture n'est pas obligée d'être commandée mais elle peut l'être plusieurs fois.
+
+### Relation Cars-Images
+
+- Une voiture DOIT avoir 1 et 1 seule liste d'images donc la relation Cars-Images est de 1-1.
+- 
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
