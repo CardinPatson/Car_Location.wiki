@@ -272,25 +272,30 @@ Schéma de notre base de données :
 
 ## Descriptif des relations dans la base de données:
 
-### Relation Admin-Customers
+### Relation admin-customers:
 
 - Un administrateur est lié à un client, donc la relation admins-customers est de 1-1 car un administrateur DOIT posséder 1 et 1 seul id_client. 
 - Un client PEUT (n'est pas obligé) être administrateur donc la relation est de 0-1.
 
-### Relation Customers-Orders
+### Relation customers-orders:
 
 - Un client PEUT (n'est pas obligé) avoir plusieurs commandes à son id  donc la relation Customers-Orders est de 0-n.
 - Une commande ne correspond que a 1 et 1 seul client donc la relation Orders-Customers est de 1-1.
 
-### Relation Orders-Cars
+### Relation orders-cars:
 
-- Une commande correspond a 1 et 1 seule voiture donc la relation Orders-Cars est de 1-1.
-- Une voiture n'est pas obligée d'être commandée mais elle peut l'être plusieurs fois.
+- Une commande correspond a 1 et 1 seule voiture donc la relation orders-cars est de 1-1.
+- Une voiture n'est pas obligée d'être commandée mais elle peut l'être plusieurs fois, la relation cars-orders est donc de 0-n.
 
-### Relation Cars-Images
+### Relation cars-images:
 
-- Une voiture DOIT avoir 1 et 1 seule liste d'images donc la relation Cars-Images est de 1-1.
-- 
+- Une voiture DOIT avoir 1 et 1 seule tableau d'images donc la relation Cars-Images est de 1-1.
+- Un tableau de pathname (contient les chemins vers les images) correspond à 1 et 1 seule voiture donc la relation Images-Cars est de 1-1.
+
+### Relation cars-cars_brands:
+
+- Une voiture DOIT posséder une et une seule marque, la relation cars-cars_brands est donc de 1-1.
+- Une marque n'est pas obligée d'être attribuéemais elle peut l'être plusieurs fois, la relation cars_brands-cars est donc de 0-n.
 
 2. Diagrammes
 
