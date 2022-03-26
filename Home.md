@@ -3,11 +3,11 @@
 ## Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
---- | ------------- | ---------- | -------------- 
-Abderrachid BELLAALI | [@Rachiid007](https://github.com/Rachiid007) | [Lien US](https://trello.com/c/sdIjrjLD/3-us02-afficher-les-voitures) | [Lien US] 
-Patson TIAKO | [@CardinPatson ](https://github.com/CardinPatson)| [Lien US](https://github.com/CardinPatson/Car_Location/issues/4) | [Lien US] 
-Aymar HAKIZIMANA | [@HaAymar](https://github.com/HaAymar) | [Lien US](https://github.com/CardinPatson/Car_Location/issues/12) | [Lien US] 
-Michaël POURBAIX | [@Pourbaix](https://github.com/Pourbaix) | [Lien US](https://github.com/CardinPatson/Car_Location/issues/2) | [Lien US] 
+:-: | :-: | :-: | :-: 
+Abderrachid BELLAALI | [@Rachiid007](https://github.com/Rachiid007) | [Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1) | [Lien US]
+Patson TIAKO | [@CardinPatson ](https://github.com/CardinPatson)| [Choisir la plage horaire de location](https://github.com/CardinPatson/Car_Location/issues/4) | [Lien US] 
+Aymar HAKIZIMANA | [@HaAymar](https://github.com/HaAymar) | [Choisir la marque de la voiture](https://github.com/CardinPatson/Car_Location/issues/12) | [Lien US] 
+Michaël POURBAIX | [@Pourbaix](https://github.com/Pourbaix) | [Ajouter des voitures](https://github.com/CardinPatson/Car_Location/issues/2) | [Lien US] 
 
 
 ## Description du projet
