@@ -102,3 +102,10 @@ Grâce aux méthodes utilitaires http et de middleware qui sont à disposition, 
 ## 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Prenons le cas où l'utilisateur arrive sur la page [cars](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique-frontend#page-daffichage-des-voitures) du site et souhaite afficher toutes les voitures disponible. Au chargement de cette page, une requête vers la route `GET /cars`.
+
+La requête transmise arrive dans le fichier app.js et est transmise à la route [cars](https://github.com/CardinPatson/Car_Location/blob/master/backend/routes/car.js#L9)
+
+La route cars à son tour la transmet au controlleur [getCars](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L7) qui va effectuer la requête vers la base de données
+
+Une fois les données récupérées de la DB, elles sont directement transmises vers le frontend sous format json via la [réponse](https://github.com/CardinPatson/Car_Location/blob/master/backend/controllers/car.js#L15) 
