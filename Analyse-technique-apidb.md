@@ -28,12 +28,17 @@ Get /api/cars
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars")
+Axios.get("http://localhost:3001/api/cars")
   .then((res)=>{
    console.log(res)
 }).catch((err)=>{
    console.err(err)
 })
+```
+```shell
+ curl \
+  -X GET \
+  http://localhost:3001/api/cars/ \
 ```
 
 **Réponse**
@@ -64,7 +69,7 @@ Status: 200 OK
 Status: 404 Not Found
 ```
 
-### 2. Recupérer des voitures sur base de la plage horaire
+### 2. Récupérer des voitures sur base de la plage horaire
 
 * ### Description
 Tous les utilisateurs inscris ou non inscris pourront filter les voitures sur base de la plage horaire de location. 
@@ -72,23 +77,41 @@ Tous les utilisateurs inscris ou non inscris pourront filter les voitures sur ba
 Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
 
 ```
-Get /api/cars-slot?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"
+Get /api/cars-slot
 ```
+
+* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
+
+| Name          |                    Type        |        Dans      |   Description |
+|---------------|:------------------------------:|:----------------:|:--------------|
+| `accept`      |        application/json        |      headers     |               |
+| `startDate`   |            date              |      body        | date de début de réservation |
+| `startHours`  |            date              |      body        | Heure de début de réservation |
+| `endDate`     |            date              |      body        | date de fin de réservation  |
+| `endHours`    |            date              |      body        | Heure de fin de réservation |
+
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars-slot")
-  .then((res)=>{
+Axios.get("https://localhost:3001/api/cars-slot",
+         {startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20"},
+ {
+    headers : { '
+    "Content-Type": 'Application/json'
+    }
+}).then((res)=>{
    console.log(res)
 }).catch((err)=>{
    console.err(err)
 })
 ```
-* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
-
-| Name          |     Type        |      Dans   |   Description |
-|------------|:------------------:|:----------------:|:------------|
-| `accept`      |        string        |      headers |            |
+```shell
+ curl \
+  -X GET \
+  -H "Accept: application/json" \
+  http://localhost:3001/api/cars-slot/ \
+  -d '{startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20"}'
+```
 
 ### 3. Recupérer des voitures sur base de la marque et du modèle
 
@@ -98,24 +121,39 @@ Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur b
 Le point de terminaison suivant déclenche une requête allant filtrer les voitures dans la DB sur base des critères reçus il sera utilisé lors dans la page /cars lorsque seul la marque et le modèle ont été ajuster par l'utilisateur au niveau du pannel des filtres dans la page /cars.
 
 ```
-Get /api/cars-brand?brand="mercedes"&model="classe 1"
+Get /api/cars-brand
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
 
-| Name          |     Type        |      Dans   |   Description |
-|------------|:------------------:|:----------------:|:------------|
-| `accept`      |        string        |      headers |            |
+| Name           |     Type                       |       Dans       |   Description |
+|----------------|:------------------------------:|:----------------:|:------------|
+| `accept`       |        application/json        |      headers     |            |
+| `brand`        |           string               |      body        |  Marque entré pas le user |
+| `model`        |           string               |      body        |  Modèle en fonction de la marque |
 
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars/getBrandCars")
-  .then((res)=>{
+Axios.get("http://localhost:3001/api/cars-brand",
+           {brand : "Mercedes" , model : "Classe A"},
+ {
+    headers : { '
+    "Content-Type": 'Application/json'
+    }
+}).then((res)=>{
    console.log(res)
 }).catch((err)=>{
    console.err(err)
 })
+```
+
+```shell
+ curl \
+  -X GET \
+  -H "Accept: application/json" \
+  http://localhost:3001/api/cars-brand/ \
+  -d '{brand : "Mercedes" , model: "Classe A"}'
 ```
 ### 4. Recupérer des voitures sur base de la plage horaire, de la marque et du modèle
 
@@ -125,26 +163,45 @@ Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur b
 Le point de terminaison suivant déclenche une requête filtrant les voitures dans la DB sur base des critères entré par l'utilisateur il sera utilisé lors du clique sur le bouton de filtre dans la page /cars (L'utilisateur ayant ajusté la marque, le modèle et la plage de location).
 
 ```
-Get /api/cars-slot-brand?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"&brand="mercedes"&model="classe 1"
+Get /api/cars-slot-brand
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
 
-| Name          |     Type        |      Dans   |   Description |
-|------------|:------------------:|:----------------:|:------------|
-| `accept`      |        string        |      headers |            |
+| Name          |             Type             |      Dans        |   Description |
+|---------------|:----------------------------:|:----------------:|:------------|
+| `accept`      |        application/json      |      headers     |            |
+| `startDate`   |            date              |      body        | date de début de réservation |
+| `startHours`  |            date              |      body        | Heure de début de réservation |
+| `endDate`     |            date              |      body        | date de fin de réservation  |
+| `endHours`    |            date              |      body        | Heure de fin de réservation |
+| `brand`       |           string             |      body        |  Marque entré pas le user |
+| `model`       |           string             |      body        |  Modèle en fonction de la marque |
 
 **Frontend ([@Axios](https://github.com/axios/axios#example))**
 
 ```js
-Axios.get("https://localhost:3001/api/cars/getSlotBrandCars")
-  .then((res)=>{
+Axios.get("http://localhost:3001/api/cars/getSlotBrandCars" , 
+ {startDate : "2022-04-12" , startHours : "11:15",
+  endDate : "2022-04-13" , endHours : "12:20" ,
+  brand : "Mercedes" , model: "Classe A"},
+ {
+    headers : { '
+    "Content-Type": 'Application/json'
+    }
+}).then((res)=>{
    console.log(res)
 }).catch((err)=>{
    console.err(err)
 })
 ```
-
+```shell
+ curl \
+  -X GET \
+  -H "Accept: application/json" \
+  http://localhost:3001/api/cars-brand/ \
+  -d '{startDate : "2022-04-12" , startHours : "11:15", endDate : "2022-04-13" , endHours : "12:20" ,brand : "Mercedes" , model: "Classe A"}'
+```
 ### 4. Ajouter une voiture 
 
 * ### Description
@@ -180,9 +237,9 @@ POST /api/car
 **Frontend**
 
 ```js
-axios.post('/api/car', data {
+axios.post('http://localhost/api/car', data, {
     headers : { '
-    "Content-Type": 'Application/json'
+    "Content-Type": multipart/form-data'
     }
   })
   .then((response)=> {
@@ -192,7 +249,13 @@ axios.post('/api/car', data {
     console.log(error);
   });
 ```
-
+```shell
+ curl \
+  -X POST \
+  -H "Accept: multipart/form-data" \
+  http://localhost:3001/api/car/ \
+  -d data
+```
 
 **Réponse**
 ```
@@ -221,29 +284,65 @@ POST /api/car-images/
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
 | `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête multipart/form-Data      |
-| `name`       |        string        |      query    |        Nom descriptif du véhicule        |
+| `name`       |        array        |      query    |        Nom descriptif du véhicule        |
+| `id`         |        number        |      query    |        Identifiant le la voiture    | 
+
+* ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/#exemple-de-code-2)
+
+**Frontend**
+
+```js
+axios.post('/api/car-images', {id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}, {
+    headers : { '
+    "Content-Type":'application/json'
+    }
+  })
+  .then((response)=> {
+    console.log(response);
+  })
+  .catch((error)=> {
+    console.log(error);
+  });
+```
+```shell
+ curl \
+  -X POST \
+  -H "Accept: application/json" \
+  https://localhost:3001/api/car-images/ \
+  -d  {id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}
+```
+
+**Réponse**
+```
+Status: 200 OK
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
+```
 
 ### 6. Mise à jour d'une voiture dans la base de données
 
 ```
-POST /api/cars/updateCars
+PUT /api/cars/
 ```
 
 * ### Paramètres
 
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
-| `accept`      |        form        |      headers |   Precision sur le type de contenu qu'accepte la requête         |
+| `accept`      |        application/json        |      headers |          |
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/_edit#exemple-de-code-2)
 
 **Frontend**
 
 ```js
-Axios.post("https://localhost:3001/api/cars/updateCars").then((res)=>{
-  //console.log(res) 
+Axios.put("https://localhost:3001/api/cars").then((res)=>{
+  console.log(res) 
 }).catch((err)=>{
-  //console.err(err)
+  console.err(err)
 })
 ```
 
