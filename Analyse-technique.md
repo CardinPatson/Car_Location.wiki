@@ -17,10 +17,12 @@
 ### 3. Le frontend interragit avec l'API (point 3 et 4):
 
 > Le frontend peut , grâce à l'API,  interragir avec le Backend , via le biai de endpoint ou point de terminaison, pour permettre au frontend d'initier des appels de ressources et des envois de ressources vers la DB.
+Le frontend utilise le routage pour interragir avec l'API.
 
 ### 4. L'API interragit avec le backend (point 5 et 6):
 
 > L'API peut rediriger les requêtes initiées par le frontend avec le endpoint (et donc par un utilisateur du site) , et les transformer en requête SQL proprement dites.
+L'API utilise des requêtes HTPP (methodes POST, GET, etc) pour interragir avec le backend.
 
 ### 5. Le backend interragit avec la DB (point 7 et 8):
 
