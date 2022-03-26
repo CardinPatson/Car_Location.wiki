@@ -1,0 +1,277 @@
+# API
+
+L'API contient des points de terminaisons pour les utilisateurs et les voitures
+Les Points de terminaison suivant déclenchent des requêtes vers la base de données. Dans le cas d'un problème, L'API renvoie une erreur 400. Ci-dessus les différents points de terminaison 
+
+## Point de terminaison pour les voitures
+
+### 1. Recupérer toutes les voitures
+
+* ### Description
+Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toutes les voitures disponibles dans la base de données. 
+
+Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
+
+```
+Get /api/cars
+```
+
+* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+|            |                    |                  |             |
+
+
+* ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Exemple-de-code-1)
+
+**Frontend ([@Axios](https://github.com/axios/axios#example))**
+
+```js
+Axios.get("https://localhost:3001/api/cars")
+  .then((res)=>{
+   console.log(res)
+}).catch((err)=>{
+   console.err(err)
+})
+```
+
+**Réponse**
+```
+Status: 200 OK
+```
+
+```json
+{
+    "name" : "Audi RS3",
+    "price" : 500,
+    "brand": "Mercedes",
+    "model": "Class A",
+    "color": "Gray",
+    "doors": 4,
+    "boot_size": 150,
+    "type": "suv",
+    "energy": "essence",
+    "is_automatic": true,
+    "passengers": 5,
+    "air_conditioning" : true,
+    "description" : "exemple de description de voiture"
+}
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
+```
+
+### 2. Recupérer des voitures sur base de la plage horaire
+
+* ### Description
+Tous les utilisateurs inscris ou non inscris pourront filter les voitures sur base de la plage horaire de location. 
+
+Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
+
+```
+Get /api/cars-slot?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"
+```
+**Frontend ([@Axios](https://github.com/axios/axios#example))**
+
+```js
+Axios.get("https://localhost:3001/api/cars-slot")
+  .then((res)=>{
+   console.log(res)
+}).catch((err)=>{
+   console.err(err)
+})
+```
+* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |            |
+
+### 3. Recupérer des voitures sur base de la marque et du modèle
+
+* ### Description
+Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur base de la marque et du modèle de la voiture. 
+
+Le point de terminaison suivant déclenche une requête allant filtrer les voitures dans la DB sur base des critères reçus il sera utilisé lors dans la page /cars lorsque seul la marque et le modèle ont été ajuster par l'utilisateur au niveau du pannel des filtres dans la page /cars.
+
+```
+Get /api/cars-brand?brand="mercedes"&model="classe 1"
+```
+
+* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |            |
+
+**Frontend ([@Axios](https://github.com/axios/axios#example))**
+
+```js
+Axios.get("https://localhost:3001/api/cars/getBrandCars")
+  .then((res)=>{
+   console.log(res)
+}).catch((err)=>{
+   console.err(err)
+})
+```
+### 4. Recupérer des voitures sur base de la plage horaire, de la marque et du modèle
+
+* ### Description
+Tous les utilisateurs inscris ou non inscris pourront filtrer les voitures sur base de la plage horaire de location en plus de la marque et du modèle. 
+
+Le point de terminaison suivant déclenche une requête filtrant les voitures dans la DB sur base des critères entré par l'utilisateur il sera utilisé lors du clique sur le bouton de filtre dans la page /cars (L'utilisateur ayant ajusté la marque, le modèle et la plage de location).
+
+```
+Get /api/cars-slot-brand?startDate="2022-04-12"&startHours="11:15"&endDate="2022-04-13"&endHours="12:20"&brand="mercedes"&model="classe 1"
+```
+
+* ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |            |
+
+**Frontend ([@Axios](https://github.com/axios/axios#example))**
+
+```js
+Axios.get("https://localhost:3001/api/cars/getSlotBrandCars")
+  .then((res)=>{
+   console.log(res)
+}).catch((err)=>{
+   console.err(err)
+})
+```
+
+### 4. Ajouter une voiture 
+
+* ### Description
+L'insertion des voitures n'est effectué que par l'administrateur du site
+
+Le point de terminaison suivant déclenche une requête inserant une voiture dans la DB et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
+
+```
+POST /api/car
+```
+
+* ### Paramètres
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête Application/json      |
+| `name`       |        string        |      query    |        Nom descriptif du véhicule        |
+| `price`       |        float        |      query    |        **obligatoire**   Prix de location par jour     |
+| `brand`       |        string        |      query    |     **obligatoire**      Marque du véhicule      |
+| `model`       |        string        |      query    |         **obligatoire**   Modèle du véhicule     |
+| `color`       |        string        |      query    |           **obligatoire**  Coloration du véhicule    |
+| `doors`       |        integer        |      query    |        **obligatoire**    Nombre de porte du véhicule     |
+| `boot_size`       |        integer        |      query    |     **obligatoire**  La taille du coffre de la voiture en kg          |
+| `type`       |        string        |      query    |         **obligatoire** Ex : SUV, Electrique , etc..       |
+| `energy`       |        string        |      query    |        **obligatoire**   Le type d'energie que consomme le vehicule (Essence, diesel, ...)      |
+| `is_automatic`       |        boolean        |      query    |     **obligatoire**  Permet de spécifier si la voiture est automatique ou manuel          |
+| `passengers`       |        integer        |      query   |           **obligatoire**   Nombre de passager que peut supporter le véhicule   |
+| `air_conditionning`       |        boolean        |      query    |       **obligatoire**   Spécifie si le véhicule est doté d'une air conditionné       |
+| `description`       |        string        |      query    |      Texte permettant de décrire brievement le véhicule a rajouter          |
+
+* ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/#exemple-de-code-2)
+
+**Frontend**
+
+```js
+axios.post('/api/car', data {
+    headers : { '
+    "Content-Type": 'Application/json'
+    }
+  })
+  .then((response)=> {
+    console.log(response);
+  })
+  .catch((error)=> {
+    console.log(error);
+  });
+```
+
+
+**Réponse**
+```
+Status: 200 OK
+```
+
+**Ressource introuvable**
+```
+Status: 404 Not Found
+```
+
+
+### 5. Ajouter des images de véhicule 
+
+* ### Description
+L'insertion des images de véhicules n'est effectué que par l'administrateur du site
+
+Le point de terminaison suivant déclenche une requête inserant des images de véhicules dans la table des images et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
+
+```
+POST /api/car-images/
+```
+
+* ### Paramètres
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête multipart/form-Data      |
+| `name`       |        string        |      query    |        Nom descriptif du véhicule        |
+
+### 6. Mise à jour d'une voiture dans la base de données
+
+```
+POST /api/cars/updateCars
+```
+
+* ### Paramètres
+
+| Name          |     Type        |      Dans   |   Description |
+|------------|:------------------:|:----------------:|:------------|
+| `accept`      |        form        |      headers |   Precision sur le type de contenu qu'accepte la requête         |
+
+* ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/_edit#exemple-de-code-2)
+
+**Frontend**
+
+```js
+Axios.post("https://localhost:3001/api/cars/updateCars").then((res)=>{
+  //console.log(res) 
+}).catch((err)=>{
+  //console.err(err)
+})
+```
+
+**Réponse**
+
+[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+
+# Base de données : PostgreSQL
+
+1. Justification du choix
+
+* DB Relationnelle : Puisque les données doivent être ordonnées et structurées et que des relations doivent exister entre les différentes données, il est essentiel d’utiliser une base de données SQL afin de garantir l’organisation de ces dernières.
+
+Ainsi nous avons dû choisir entre MySQL et PostgreSQL, ce sont les deux BDD relationnelles les plus utilisées, nous avons fini par choisir PostgreSQL pour les raisons suivantes:
+* Type de données avancé : PostgreSQL supporte les types MySQL et ajoute des types plus avancés tels que JSON, Array, ... Alors que pour avoir une relation 1-N, on devrait normalement créer une table supplémentaire.
+* Réplication : PostgreSQL permet d'avoir 2 ou plusieurs bases de données répliquées, pour avoir le Load-Balancing et la redondance.
+* Performance en concurrence: PostgreSQL est optimisée pour les requêtes parallèles, notamment la lecture par index. Étant donné que sur une application web on aurait des connexions simultanées pour chaque utilisateur, cette optimisation est nécessaire.
+* Légèreté & performance : une base de données légère convient plus à notre hébergement client et mutualisé. PostgreSQL est moins vorace que ses concurrents, tant pour la RAM que pour le CPU. Malgré sa faible consommation de RAM, il demeure très performant par rapport à MySQL.
+[Source](https://itnext.io/benchmark-databases-in-docker-mysql-postgresql-sql-server-7b129368eed7)
+* Odoo l'utilise ;)
+
+PostgreSQL jouit d’une solide réputation en matière de fiabilité, de robustesse des fonctionnalités et des performances.
+
+Schéma de notre base de données :
+![](https://github.com/CardinPatson/Car_Location/blob/master/DB_schema.png)
+
+2. Diagrammes
+
+[Schémas EA / Relationnel de la DB]
+[Texte expliquant les diagrammes et justifiant les choix de conception]
+
