@@ -7,9 +7,9 @@
 * Visiteur: Personne physique qui visite le site sans avoir fournis ses informations personnelles et qui ne peut donc pas louer de voiture. Cependant il a quand même accès à la liste et aux informations sur les différentes voitures.
 
 # User Stories
+Pour nous, une US est considérée terminée lorsqu'elle est valide ce qui est dans la description de celle-ci, lorsqu'elle est développée, fonctionnel, que les tests-unitaires passent.
 
 [TRIÉ PAR PRIORITÉ]
-
 
 1. [En tant que visiteur, j'aimerais pouvoir voir les voitures disponibles à la location et un résumé de leur caractéristique technique/prix afin de savoir d'un coup d'œil qu’elle voiture est la plus pertinente pour moi.](https://github.com/CardinPatson/Car_Location/issues/1) - Abderrachid
 
