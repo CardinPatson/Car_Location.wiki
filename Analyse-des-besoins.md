@@ -28,9 +28,9 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|    13/02     |     User Stories      |  Validation des US |
-|    27/02     | Demonstration maquettes  | Validation |
-|              |                       |                    |
+| 13/02 | User Stories et priorités |  Validation des US et triés selon la priorité du client|
+| 27/02 | Demonstration maquettes | Le client les a apprécié mais a demander quelques changements|
+| 26/03 | Demonstration de l'avancement | Le client est satisfait du résultat actuels mais souhaite que les vidéo soit pris en compte pour l'ajout d'une voiture |
 
 
 
