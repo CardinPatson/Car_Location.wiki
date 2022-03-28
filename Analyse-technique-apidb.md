@@ -107,7 +107,7 @@ Status: 200 OK
 Status: 404 Not Found
 ```
 
-### 4. Ajouter des voitures 
+### 2. Ajouter des voitures 
 
 * ### Description
 L'insertion des voitures n'est effectué que par l'administrateur du site
@@ -178,7 +178,7 @@ Status: 404 Not Found
 ```
 
 
-### 5. Ajouter des images de véhicule 
+### 3. Ajouter des images de véhicule 
 
 * ### Description
 L'insertion des images de véhicules n'est effectué que par l'administrateur du site
