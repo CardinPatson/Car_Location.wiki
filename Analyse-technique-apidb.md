@@ -20,13 +20,13 @@ Get /api/cars/
 
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
-| `accept`      |        application/json        |      headers     |               |
-| `startDate`   |            date              |      query        | date de début de réservation |
-| `startHours`  |            date              |      query        | Heure de début de réservation |
-| `endDate`     |            date              |      query        | date de fin de réservation  |
-| `endHours`    |            date              |      query        | Heure de fin de réservation |
-| `brand`        |           string               |      query        |  Marque entré pas le user |
-| `model`        |           string               |      query        |  Modèle en fonction de la marque |
+| `accept`      |          string      |      headers     |     application/json          |
+| `startDate`   |            date              |      query        | date de début de location d'une voiture, Permet à l'utilisateur de visualiser les véhicules disponible à partir de cette date|
+| `startHours`  |            date              |      query        | Heure de début de location d'une voiture. Permet à l'utilisateur de mentionner l'heure à partir de laquelle il souhaite réserver la voiture |
+| `endDate`     |            date              |      query        | date de fin de location d'une voiture. Permet à l'utilisateur de visualiser les véhicules disponible jusqu'à cette date  |
+| `endHours`    |            date              |      query        | Heure de fin de location d'une voiture; Permet à l'utilisateur de mentionner l'heure à partir de laquelle il souhaite rendre la voiture |
+| `brand`        |           string               |      query        |  Marque entré par l'utilisateur lors du filtre |
+| `model`        |           string               |      query        |  Modèle entré par l'utilisateur lors du filtre |
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Exemple-de-code-1)
 
