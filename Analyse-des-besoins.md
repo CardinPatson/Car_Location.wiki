@@ -51,6 +51,7 @@ Notre UX : Pour chaque page, notre UX à été optimisé :
 * Accueil : La navigation est simple et efficace, nous expliquons au client comment utiliser le site.
 * Voitures: Tout est groupé dans la même page (filtres et liste de voitures) afin de faciliter la recherche d'une voiture pour le client. Une vue d'ensemble des caractéristiques de chaque voiture est offerte au client, ce qui lui permet de comparer chaque voiture sans avoir à les inspecter en détail.
 * Ajouter voitures : Dans un formulaire unique, l'administrateur a la capacité d'ajouter toutes les informations et images liées à la nouvelle voiture. Lorsque l'ajout d'une voiture est réussi, l'administrateur est averti qu'elle a été ajouté à la BDD, dans le cas échéant un message d'erreur serait affichée.
+* Détails voiture : Elles présentent la description complète de la voiture, donc les images et les vidéos pour l'illustrer ainsi que l'ensemble de ses caractéristiques. Et un bouton pour mener à bien le commandement de celle-ci. Il permet à l'utilisateur d'accéder directement aux renseignements essentiels et de la louer facilement.
 
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
