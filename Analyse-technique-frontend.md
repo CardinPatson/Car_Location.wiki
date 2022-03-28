@@ -59,6 +59,11 @@ Source => [Point n°9 de la bibliographie](https://github.com/CardinPatson/Car_L
 ### Comparaison par rapport au [scss](https://sass-lang.com/)
 
 * styled component est inspiré très fortement du scss mais le fait qu'il peut être combiné avec du js lui procure une performance un peu plus élevé  
+* styled component peut être associé à de nombreuse autre bibliothèque de réact pour facilement modifier les styles
+* styled component est plus léger et rapide que le scss
+* l'ecriture du code avec du styled component est beaucoup plus lisible que le scss
+
+[source](https://thecodest.co/blog/why-should-you-use-scss-instead-of-styled-components)
 
 ## 3. Organisation du code
 
