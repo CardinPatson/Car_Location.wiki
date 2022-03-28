@@ -20,10 +20,10 @@ Get /api/cars/
 
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
-| `accept`      |          string      |      headers     |     application/json          |
-| `startDate`   |            date              |      query        | date de début de location d'une voiture, Permet à l'utilisateur de visualiser les véhicules disponible à partir de cette date|
+| `accept`      |          string      |      headers     |     Application/json          |
+| `startDate`   |            date              |      query        | Date de début de location d'une voiture, Permet à l'utilisateur de visualiser les véhicules disponible à partir de cette date|
 | `startHours`  |            date              |      query        | Heure de début de location d'une voiture. Permet à l'utilisateur de mentionner l'heure à partir de laquelle il souhaite réserver la voiture |
-| `endDate`     |            date              |      query        | date de fin de location d'une voiture. Permet à l'utilisateur de visualiser les véhicules disponible jusqu'à cette date  |
+| `endDate`     |            date              |      query        | Date de fin de location d'une voiture. Permet à l'utilisateur de visualiser les véhicules disponible jusqu'à cette date  |
 | `endHours`    |            date              |      query        | Heure de fin de location d'une voiture; Permet à l'utilisateur de mentionner l'heure à partir de laquelle il souhaite rendre la voiture |
 | `brand`        |           string               |      query        |  Marque entré par l'utilisateur lors du filtre |
 | `model`        |           string               |      query        |  Modèle entré par l'utilisateur lors du filtre |
