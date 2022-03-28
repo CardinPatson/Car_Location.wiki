@@ -5,7 +5,7 @@ Les Points de terminaison suivant déclenchent des requêtes vers la base de don
 
 ## Point de terminaison pour les voitures
 
-### 1. Recupérer toutes les voitures
+### 1. Recupérer des voitures
 
 * ### Description
 Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toutes les voitures disponibles dans la base de données. 
@@ -107,9 +107,7 @@ Status: 200 OK
 Status: 404 Not Found
 ```
 
-
-
-### 4. Ajouter une voiture 
+### 4. Ajouter des voitures 
 
 * ### Description
 L'insertion des voitures n'est effectué que par l'administrateur du site
@@ -117,7 +115,7 @@ L'insertion des voitures n'est effectué que par l'administrateur du site
 Le point de terminaison suivant déclenche une requête inserant une voiture dans la DB et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/car
+POST /api/cars
 ```
 
 * ### Paramètres
@@ -125,26 +123,26 @@ POST /api/car
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
 | `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête Application/json      |
-| `name`       |        string        |      query    |        Nom descriptif du véhicule        |
-| `price`       |        float        |      query    |        **obligatoire**   Prix de location par jour     |
-| `brand`       |        string        |      query    |     **obligatoire**      Marque du véhicule      |
-| `model`       |        string        |      query    |         **obligatoire**   Modèle du véhicule     |
-| `color`       |        string        |      query    |           **obligatoire**  Coloration du véhicule    |
-| `doors`       |        integer        |      query    |        **obligatoire**    Nombre de porte du véhicule     |
-| `boot_size`       |        integer        |      query    |     **obligatoire**  La taille du coffre de la voiture en kg          |
-| `type`       |        string        |      query    |         **obligatoire** Ex : SUV, Electrique , etc..       |
-| `energy`       |        string        |      query    |        **obligatoire**   Le type d'energie que consomme le vehicule (Essence, diesel, ...)      |
-| `is_automatic`       |        boolean        |      query    |     **obligatoire**  Permet de spécifier si la voiture est automatique ou manuel          |
-| `passengers`       |        integer        |      query   |           **obligatoire**   Nombre de passager que peut supporter le véhicule   |
-| `air_conditionning`       |        boolean        |      query    |       **obligatoire**   Spécifie si le véhicule est doté d'une air conditionné       |
-| `description`       |        string        |      query    |      Texte permettant de décrire brievement le véhicule a rajouter          |
+| `name`       |        string        |      body    |        Nom descriptif du véhicule        |
+| `price`       |        float        |      body    |        **obligatoire**   Prix de location par jour     |
+| `brand`       |        string        |     body    |     **obligatoire**      Marque du véhicule      |
+| `model`       |        string        |     body    |         **obligatoire**   Modèle du véhicule     |
+| `color`       |        string        |     body    |           **obligatoire**  Coloration du véhicule    |
+| `doors`       |        integer        |      body    |        **obligatoire**    Nombre de porte du véhicule     |
+| `boot_size`       |        integer        |      body    |     **obligatoire**  La taille du coffre de la voiture en kg          |
+| `type`       |        string        |      body    |         **obligatoire** Ex : SUV, Electrique , etc..       |
+| `energy`       |        string        |      body    |        **obligatoire**   Le type d'energie que consomme le vehicule (Essence, diesel, ...)      |
+| `is_automatic`       |        boolean        |      body    |     **obligatoire**  Permet de spécifier si la voiture est automatique ou manuel          |
+| `passengers`       |        integer        |      body   |           **obligatoire**   Nombre de passager que peut supporter le véhicule   |
+| `air_conditionning`       |        boolean        |      body    |       **obligatoire**   Spécifie si le véhicule est doté d'une air conditionné       |
+| `description`       |        string        |      body    |      Texte permettant de décrire brievement le véhicule a rajouter          |
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/#exemple-de-code-2)
 
 **Frontend**
 
 ```js
-axios.post('http://localhost/api/car', data, {
+axios.post('http://localhost/api/cars', data, {
     headers : {
     "Content-Type": multipart/form-data'
     }
@@ -160,7 +158,7 @@ axios.post('http://localhost/api/car', data, {
  curl \
   -X POST \
   -H "Accept: multipart/form-data" \
-  http://localhost:3001/api/car/ \
+  http://localhost:3001/api/cars/ \
   -d data
 ```
 
@@ -188,7 +186,7 @@ L'insertion des images de véhicules n'est effectué que par l'administrateur du
 Le point de terminaison suivant déclenche une requête inserant des images de véhicules dans la table des images et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/car-images/
+POST /api/images/
 ```
 
 * ### Paramètres
@@ -196,15 +194,15 @@ POST /api/car-images/
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
 | `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête multipart/form-Data      |
-| `name`       |        array        |      query    |        Nom descriptif du véhicule        |
-| `id`         |        number        |      query    |        Identifiant le la voiture    | 
+| `name`       |        array        |      body    |        Les différents images du véhicules sous forme de tableau        |
+| `id`         |        number        |      body    |        Identifiant de la voiture. Sert de référence pour les images de celle-ci    | 
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/#exemple-de-code-2)
 
 **Frontend**
 
 ```js
-axios.post('/api/car-images', 
+axios.post('/api/images', 
 {
   id :4 , 
   name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]
@@ -240,7 +238,7 @@ Status: 404 Not Found
 ### 6. Mise à jour d'une voiture dans la base de données
 
 ```
-PUT /api/cars/
+PUT /api/cars/:id
 ```
 
 * ### Paramètres
@@ -248,13 +246,14 @@ PUT /api/cars/
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
 | `accept`      |        application/json        |      headers |          |
+| `id`      |        number        |      params |   Identifiant de la voiture qui va subir les changements       |
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/_edit#exemple-de-code-2)
 
 **Frontend**
 
 ```js
-Axios.put("https://localhost:3001/api/cars").then((res)=>{
+Axios.put("https://localhost:3001/api/cars/3").then((res)=>{
   console.log(res) 
 }).catch((err)=>{
   console.err(err)
