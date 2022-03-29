@@ -271,6 +271,14 @@ Axios.put("https://localhost:3001/api/cars/3").then((res)=>{
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
+# Outils Utilisés pour les tests d'API
+[Thunder Client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) Extension vscode permettant d'effectuer des requêtes vers des endpoints et de visualiser la réponse
+[PostMan](https://car-rental-504589.postman.co/home) Pour l'écriture des test pour notre API
+
+## Exemple de test `GET /api/cars`
+
+![image](https://user-images.githubusercontent.com/74672498/160565022-b87cd060-65af-4364-b96f-cce6ed6bf168.png)
+ 
 # Base de données : PostgreSQL
 
 1. Justification du choix
