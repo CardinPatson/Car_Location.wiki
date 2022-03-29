@@ -186,7 +186,7 @@ L'insertion des images de véhicules n'est effectué que par l'administrateur du
 Le point de terminaison suivant déclenche une requête inserant des images de véhicules dans la table des images et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/images/
+POST /api/cars/images
 ```
 
 * ### Paramètres
@@ -202,7 +202,7 @@ POST /api/images/
 **Frontend**
 
 ```js
-axios.post('/api/images', 
+axios.post('/api/cars/images', 
 {
   id :4 , 
   name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]
