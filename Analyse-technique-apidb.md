@@ -206,7 +206,8 @@ POST /api/cars/{id}/images
 axios.post('/api/cars/images', 
 {
   id :4 , 
-  name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]
+  name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , 
+          "http://localhost:3001/images/logo.png1648302520855.png"]
 }, 
 {
     headers : {
