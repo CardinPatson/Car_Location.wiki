@@ -13,7 +13,7 @@ Tous les utilisateurs inscris ou non inscris pourra visualiser la liste de toute
 Le point de terminaison suivant déclenche une requête allant chercher toutes les voitures dans la DB et sera utilisé lors du chargement de la page /cars.
 
 ```
-Get /api/cars/
+Get /api/cars
 ```
 
 * ### [Paramètres](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique#Paramètres)
