@@ -3,6 +3,8 @@
 L'API contient des points de terminaisons pour les utilisateurs et les voitures
 Les Points de terminaison suivant déclenchent des requêtes vers la base de données. Dans le cas d'un problème, L'API renvoie une erreur 400. Ci-dessus les différents points de terminaison 
 
+Cette API se base sur les principes de nommage et les conventions décrit dans cette [article](https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage)
+
 ## Point de terminaison pour les voitures
 
 ### 1. Recupérer des voitures
