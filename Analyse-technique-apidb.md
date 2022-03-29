@@ -186,7 +186,7 @@ L'insertion des images de véhicules n'est effectué que par l'administrateur du
 Le point de terminaison suivant déclenche une requête inserant des images de véhicules dans la table des images et sera utilisé lors du clique sur le bouton de soumission du formulaire d'insertion dans la la page /addCars visible que par l'administrateur.
 
 ```
-POST /api/cars/images
+POST /api/cars/{id}/images
 ```
 
 * ### Paramètres
@@ -194,8 +194,9 @@ POST /api/cars/images
 | Name          |     Type        |      Dans   |   Description |
 |------------|:------------------:|:----------------:|:------------|
 | `accept`      |        string        |      headers |      Le type de contenu qu'accepte la requête multipart/form-Data      |
+| `id`         |        number        |      path    |        Identifiant de la voiture. Sert de référence pour les images de celle-ci    | 
 | `name`       |        array        |      body    |        Les différents images du véhicules sous forme de tableau        |
-| `id`         |        number        |      body    |        Identifiant de la voiture. Sert de référence pour les images de celle-ci    | 
+
 
 * ### [Exemple de code](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique/#exemple-de-code-2)
 
