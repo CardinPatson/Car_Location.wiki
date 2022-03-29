@@ -205,7 +205,6 @@ POST /api/cars/{id}/images
 ```js
 axios.post('/api/cars/images', 
 {
-  id :4 , 
   name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , 
           "http://localhost:3001/images/logo.png1648302520855.png"]
 }, 
@@ -223,8 +222,8 @@ axios.post('/api/cars/images',
  curl \
   -X POST \
   -H "Accept: application/json" \
-  https://localhost:3001/api/car-images/ \
-  -d  '{id :4 , name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}'
+  https://localhost:3001/api/cars/5/images \
+  -d  '{ name : ["http://localhost:3001/images/BMW.jpg1648290460097.jpg" , "http://localhost:3001/images/logo.png1648302520855.png"]}'
 ```
 
 **Réponse**
