@@ -277,7 +277,7 @@ Axios.put("https://localhost:3001/api/cars/3").then((res)=>{
 
 * [Thunder Client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) Extension vscode permettant d'effectuer des requêtes vers des endpoints et de visualiser la réponse
 
-* [PostMan](https://car-rental-504589.postman.co/home) Pour l'écriture des test pour notre API
+* [PostMan](https://car-rental-504589.postman.co/home) Pour l'écriture des tests pour notre API
 
 ## Exemple de test sur `GET /api/cars`
 
