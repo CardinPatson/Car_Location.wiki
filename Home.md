@@ -67,7 +67,7 @@ Le système de branche par la suite nous permettra de de travailler simultanéme
 
 ## Gestionnaire de tâches
 
-Le gestionnaire de tâche utilisé est Github Project [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). 
+Le gestionnaire de tâche utilisé est [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). 
 
 Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie [inProgress](https://github.com/CardinPatson/Car_Location/projects/1), La partie [Todo](https://github.com/CardinPatson/Car_Location/projects/1) est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie [Done](https://github.com/CardinPatson/Car_Location/projects/1). Pour les parties en test on les retrouvera dans [Testing](https://github.com/CardinPatson/Car_Location/projects/1).
 
