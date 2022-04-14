@@ -31,6 +31,8 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 | 13/02 | User Stories et priorités |  Validation des US et triés selon la priorité du client|
 | 27/02 | Demonstration maquettes | Le client les a apprécié mais a demander quelques changements|
 | 26/03 | Demonstration de l'avancement | Le client est satisfait du résultat actuels mais souhaite que les vidéo soit pris en compte pour l'ajout d'une voiture |
+| 04/04 | Reformulation page connexion | Le client n'est pas assez satisfait du visuel de notre page de connexion/inscription, il souhaite une refonte de celui-ci |
+| 13/04 | User Stories et priorités |  Validation des US et triés selon la priorité du client|
 
 
 
