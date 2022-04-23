@@ -65,7 +65,10 @@ Pour chaque commit nous essayons de suivre la nomenclature:
 
 Pour le Workflow le système de branche de git le client le plus utilisé pour l'instant est le Git bash, Pour l'instant, Lorsqu'un membre de l'équipe travaille sur une partie du projet il le mentionne dans le channel discord. 
 
-Le système de branche par la suite nous permettra de de travailler simultanément sur une même partie du projet et par la suite de merger ou rebase les différentes branches sur la branche principale.
+Le système de branche nous permettra par la suite de de travailler simultanément sur une même partie du projet et ensuite de merger ou de rebase les différentes branches sur la branche principale. Cependant cela inclu une quantité astronomique de conflits.
+De manière général deux cas existent:
+- Si deux personnes ou plus travaillent sur une même fonctionnalité, on crée alors une branche pour cette fonctionnalité.
+- Cependant, si une seule personne travaille sur la feature, il n'est pas nécessaire de créer une branche et les changements sont alors directement commit sur la branche master.
 
 
 ## Gestionnaire de tâches
