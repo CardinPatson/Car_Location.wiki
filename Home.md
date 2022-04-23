@@ -77,6 +77,11 @@ Le gestionnaire de tâche utilisé est [Github Project](https://github.com/Cardi
 
 Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie [inProgress](https://github.com/CardinPatson/Car_Location/projects/1), La partie [Todo](https://github.com/CardinPatson/Car_Location/projects/1) est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie [Done](https://github.com/CardinPatson/Car_Location/projects/1). Pour les parties en test on les retrouvera dans [Testing](https://github.com/CardinPatson/Car_Location/projects/1).
 
+### Différents tags:
+
+- Documentation: Utilisé pour préciser les us qui sont documentées.
+- TAG DE NOM: Utilisé pour préciser quel est le membre du groupe qui gère la US.
+
 ## Autres outils
 
 [Quels autres outils ont été utilisés?  Pourquoi?]
