@@ -36,6 +36,9 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 # Organisation du groupe
 
 Nous organisons des réunions hebdomadaires via un serveur discord. Durant ces réunions nous discutons de l'avancement du projet, des prochaines tâches à réaliser et nous nous concertons sur certains sujets.
+Ces réunions sont aussi un moment très opportun pour faire une auto-évaluation de notre travail et compléter les différents points présents dans le git.
+
+Une réunion dure en moyenne 4h00.
 
 Nous nous répartissons les tâches de manière équitable et nous faisons le point sur celles-ci lors des réunions.
 
