@@ -51,4 +51,31 @@ ajouter le nombre d'images qu'il souhaite pour cette voiture.'
 
 ## Bilan [nom étud. 2]
 
+----------------------------------------
+
+
+## Abderrachid BELLAALI:  [US01 - Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1)
+
+### État actuel de la us:
+
+À tester.
+
+### Description de l'état d'avancement de la US:
+
+L'affichage des voitures est implémenté et fonctionnel.
+La page Cars liste toutes les voitures disponibles.
+Celle-ci les affiches avec leur titre, caractéristique technique et les images correspondant à chacune.
+
+
+### Points forts:
+
+...
+
+
+### Pistes d'amélioration:
+
+- Quelques réglages CSS
+- Responsive
+
+## Bilan [nom étud. 2]
 ... 
