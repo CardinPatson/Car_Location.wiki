@@ -41,6 +41,7 @@ Ces réunions sont aussi un moment très opportun pour faire une auto-évaluatio
 Une réunion dure en moyenne 4h00.
 
 Nous nous répartissons les tâches de manière équitable et nous faisons le point sur celles-ci lors des réunions.
+Nous utilisons aussi un générateur de nombres aléatoires pour nous répartir les sections du wiki. 
 
 
 # Outils utilisés
