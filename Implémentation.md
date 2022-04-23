@@ -17,7 +17,7 @@
 
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
-## Bugs résiduels / dette technique (AYMAR) 
+## Bugs résiduels / dette technique (PAYMAR et PATSON) 
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
 
