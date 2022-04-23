@@ -22,7 +22,7 @@
 
 ### État actuel de la us:
 
-Á tester.
+À tester.
 
 ### Description de l'état d'avancement de la US:
 
