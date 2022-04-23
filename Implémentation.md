@@ -18,7 +18,7 @@
 
 # Bilan des implémentations individuelles d'US
 
-## POURBAIX Michaël: [US02  - Ajouter des véhicules](https://github.com/CardinPatson/Car_Location/issues/2)
+## POURBAIX Michaël:  [US02  - Ajouter des véhicules](https://github.com/CardinPatson/Car_Location/issues/2)
 
 ### État actuel de la us:
 
