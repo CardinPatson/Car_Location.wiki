@@ -18,11 +18,31 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## POURBAIX Michaël: (US02  - Ajouter des véhicules)[https://github.com/CardinPatson/Car_Location/issues/2]
 
-[Lien vers la description de l'US implémentée]
+### État actuel de la us:
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Á tester.
+
+### Description de l'état d'avancement de la US:
+
+L'ajout de voiture est implémenté et fonctionnel. 
+En effet la page add-cars permet à l'administrateur de préciser, 
+via un formulaire, toutes les caractéristiques de la nouvelle 
+voiture et de l'ajouter à la base de données. Il puet également 
+ajouter le nombre d'images qu'il souhaite pour cette voiture.'
+
+### Points forts:
+
+- La plupart des fonctionnalités demandées sont présentes
+- Ajout d'un pop-up afin d'informer l'administrateur que la voiture à bien été ajoutée
+- Possibilité d'ajouter plusieurs images pour la voiture et d'en retirer
+
+
+### Pistes d'amélioration:
+
+- Quelques réglages CSS avec le pop-up
+- Pas encore d'ajout de vidéo possible
 
 ## Bilan [nom étud. 2]
 
