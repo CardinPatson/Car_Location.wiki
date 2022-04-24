@@ -3,6 +3,81 @@
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 ## Convention de codage (MICHAEL):
 
+## Bonnes pratiques au niveau frontend (react)
+
+### Structure des dossiers de composant:
+
+Les fichiers de composant ou de page (JS) sont placé 
+dans des dossiers représentants leurs catégories.
+Par exemple il y a un dossier connection qui contient:
+- un fichier js qui est la page de connection/inscription (conreg.js),
+- deux fichiers de type "composant" qui sont le composant connection (connexion.js) 
+et le composant d'inscription (register.js).
+
+On vaillera donc à respecter cette convention lors de la création d'autres pages comme avec l'exemple suivant:
+
+Est-ce que la catégorie de la page que je vais créer est déjà représentée par un dossier ?
+
+=> Si oui, je créer mes fichier js dans ce dernier
+=> Si non, je créer un nouveau dossier représentant la catégorie de ma page et j'y place mes fichier js.
+
+### Structure des fichiers JS de composants:
+
+Les fichiers sont construit d'une manière très précise. En effet, vu que nous utilisons React et Styled Component, 
+l'allure du code est un peu spécifique. quand nous créons un fichier nous essayons de suivre la structure suivante:
+
+- 1: La déclaration de toutes les dépendances utilisé par le fichier,
+- 2: Les Hooks et tous autres constantes ou fonctions,
+- 3: Le return de la fonction du composant contenant la structure à proprement dite de la page,
+- 4: Le css de chaque balise de la strucutre du composant définit avec StyledComponent,
+- 5: Éventuellement, si le composant utilise Axios pour faire des requêtes backend, nous mettons les fonctions qui permettent de faire les liaisons avec les fichiers d'action (les "connetors"),
+- 6: Dernièrement, l'export de la fonction principale du composant.
+
+### Structure des fichiers JS d'actions:
+
+Les fichiers d'action sont nommés de manière claire pour que l'on puisse directement comprendre quel est leur utilisation.
+Par exemple, carAction.js, orderAction.js, userAction.js, etc (définition des noms en lowerCamelCase). 
+Ces fichiers contiennent donc des fonctions qui utilisent Axios pour faire différents types de requêtes vers le backend.
+carAction contiendra donc toutes les requêtes Axios concernant les voitures (ajout de voitures, récupération des voitures, etc).
+
+Il faut également vailler à définir chaque requête dans le fichier actionTypes.js.
+
+### Bonnes pratiques lors de l'utilisation de StyledComponent
+
+Dans notre projet, StyledComponent est utilisé pour facilité la création et l'utilisation du CSS pour chaque composant créé.
+Quand une nouvelle balise StyledComponent est créée il faut la nommer en CamelCase.
+
+StyledComponent doit être utilisé pour augmenter la compréhension du code, il n'est cependant pas recommendé de l'utiliser tous le temps.
+En effet, dans notre code, on peut observer des endroits avec des simples balises <p> ou des <input>, en effet, ces balises sont assez explicites et on a donc pas vraiment d'utilité à utiliser StyledComponent.
+Par contre, on peut remplacer les traditionnels imbrications de <div> par quelque chose de bcp plus compréhensible et lisible pour le développeur.
+
+## Bonnes pratiques au niveau backend (Express JS):
+
+### Structure des fichiers controllers:
+
+Les controllers sont des fichiers permettant d'effectuer des actions avec la base de données.
+Ces fichiers js suivent une convention de nommage simple mais efficace. Par exemple le fichier qui contient toutes les requêtes relatives au voitures est nommé "car.js".
+Chaque requête est donc placée dans le fichier qui correspond à sont utilisation (récupérer la liste des voitures => car.js, ajouter un user => user.js, etc).
+
+Lors de la rédaction de requêtes dans un fichier controller il faut veiller à:
+
+- Bien nommer sa requête, c'est à dire que sont nom soit cohérent avec sont utilisation,
+- Utiliser les "try" et les "catch (error) {}" pour définir la réaction lorsqu'une requête ne passe pas, 
+- Toujours return quelque chose pour chaque fontion.
+
+
+## Ou placer les images ?
+
+Des images peuvent être trouvées à deux endroits différents dans notre projet:
+
+- Dans le dossier "backend/images",
+- Dans le dossier "frontend/public/images".
+
+Dans le fichier "backend/images", nous viendrons mettre toutes les images des voitures, des cartes d'identitées, etc. 
+En bref toutes les images qui sont "éphémères" et donc suceptibles d'être supprimées lors de la suppression d'une voiture par exemple. Ces images sont donc automatiquement créées par le code.
+
+Ensuite, dans le fichier "frontend/public/images", il faut placer toutes les images utilisées par le code comme les images de background ou les logos. 
+Ces images ne doivent pas être supprimées car elle sont indispensable à l'aspect visuel du site. Contrairement aux images du bakcend, elles sont créées par le développeur lors de la création d'une page.
 
 ## Assurer la qualité du code (PATSON): 
 
