@@ -99,11 +99,8 @@ In progress.
 ### Description de l'état d'avancement de la US:
 
 * Une système de calendrier à déjà été mise en place au niveau de la page d'acceuil et de la barre des filtres dans la page d'affichage de voiture.
-
 * L'utilisateur peut déjà choisir un plage horaire de location
-
 * Cette sélection récupère bien les voitures disponibles à cet intervalle précis
-
 * L'affichage des voitures filtrées est en cours de réalisation.
 
 ### Points forts:
