@@ -54,7 +54,7 @@ Par contre, on peut remplacer les traditionnels imbrications de ```<div>``` par 
 
 Exemple:
 
-Ce code 
+Ce code,
 ``` 
 		<div className="container">
 			<Header/>
@@ -66,7 +66,7 @@ Ce code
 		</div>
 ``` 
 
-Deviens ceci avec StyledComponent:
+devient ceci avec StyledComponent:
 ``` 
 		<Container>
 			<Header />
