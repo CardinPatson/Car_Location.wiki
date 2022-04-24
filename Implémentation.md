@@ -66,10 +66,6 @@ ajouter le nombre d'images qu'il souhaite pour cette voiture.'
 - Quelques réglages CSS avec le pop-up
 - Pas encore d'ajout de vidéo possible
 
-## Bilan [nom étud. 2]
-
-----------------------------------------
-
 
 ## Abderrachid BELLAALI:  [US01 - Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1)
 
@@ -94,5 +90,30 @@ Celle-ci les affiches avec leur titre, caractéristique technique et les images 
 - Quelques réglages CSS
 - Responsive
 
-## Bilan [nom étud. 2]
-... 
+## CARDIN Patson:  [US05  - Choisir la plage horaire de location](https://github.com/CardinPatson/Car_Location/issues/4)
+
+### État actuel de la us:
+
+In progress.
+
+### Description de l'état d'avancement de la US:
+
+* Une système de calendrier à déjà été mise en place au niveau de la page d'acceuil et de la barre des filtres dans la page d'affichage de voiture.
+
+* L'utilisateur peut déjà choisir un plage horaire de location
+
+* Cette sélection récupère bien les voitures disponibles à cet intervalle précis
+
+* L'affichage des voitures filtrées est en cours de réalisation.
+
+### Points forts:
+
+* Mettre en place le style et les conditions nécessaire au bon fonctionnement du calendrier effectué avec [react-date](https://github.com/react-dates/react-dates)
+* La logique à mettre en place pour filtrer les voitures diponibles dans l'intervalle choisis par le visiteur/utilisateur
+* L'adaptation du fuseau horaire selon votre localisation. Mise en place grâce à la librairie [moment js](https://momentjs.com/)
+ 
+### Pistes d'amélioration:
+
+* Les conditions de validation de la plage horaire sont à implémenter au niveau du backend.
+
+
