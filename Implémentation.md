@@ -6,6 +6,23 @@
 
 ## Assurer la qualité du code (PATSON): 
 
+### Nommage des variables  
+
+Le camelCase est principalement utilisé pour les variables niveau frontend et backend car le language utilisé est le javascript.[source](https://jeremiechazelle.dev/comment-ecrire-du-javascript-convention-de-nommage/) . A certains endroit on peut retrouver du snace_case qui sont les noms des colonnes de la base de donnée.
+
+Nous essayons pour d'attribuer à chaque variable un nom qui la décrit au mieux comme dans cette [exemple](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/components/cars/cars.js#L20) où `startDate` représente la date de début de location d'une voiture
+
+### Documentation du code
+
+Afin de faciliter la compréhension du code des commentaires sont aussi mis en place pour chaque bout de code qui nécessite un peu de réflexion mais aussi des commentaires qui décrivent ce que fait chaque fonction dans le code
+
+### Lisibilité du code
+
+Nous essayons de respecter des conventions déjà établies en scindant le code dans des dossiers qui décrivent au mieux les tâches éffectuées.
+
+Une aérationnous permet de nous retrouver facilement dans les 02 parties du projet `frontend` et `backend` et permet une meilleur lisibilité du code du code. 
+
+Un niveau d'imbrication de 4 espaces configuré grâce à l'extension [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) nous permet d'accroître énormement la lisibilité
 
 # Bilan global de la réalisation
 
