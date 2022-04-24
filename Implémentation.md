@@ -14,11 +14,12 @@ Par exemple il y a un dossier connection qui contient:
 - deux fichiers de type "composant" qui sont le composant connection (connexion.js) 
 et le composant d'inscription (register.js).
 
-On vaillera donc à respecter cette convention lors de la création d'autres pages comme avec l'exemple suivant:
+On vaillera donc à respecter cette convention lors de la création d'autres pages comme dans l'exemple suivant:
 
-Est-ce que la catégorie de la page que je vais créer est déjà représentée par un dossier ?
+**_Est-ce que la catégorie de la page que je vais créer est déjà représentée par un dossier ?_**
 
 => Si oui, je créer mes fichier js dans ce dernier
+
 => Si non, je créer un nouveau dossier représentant la catégorie de ma page et j'y place mes fichier js.
 
 ### Structure des fichiers JS de composants:
