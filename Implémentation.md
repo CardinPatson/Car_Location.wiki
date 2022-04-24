@@ -136,6 +136,11 @@ Un niveau d'imbrication de 4 espaces configuré grâce à l'extension [prettier]
 
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
+Du côté backend, depuis le début nous somme basé sur le modèle Contrôleurs-Route-Middleware et le frontend se charge de contacter notre API est de faire le rendue. Un certain moment nous avons dû effectuer quelque vérification cote serveur, ceci nous a amenés à rajouter le dossier Validation qui contient les différents schémas des données reçu du front avant de les traités du côté back.
+Par la suite ont a décidé de travailler avec un ORM (Object–relational mapping) même celui-ci réduit les performances mais il a pas mal d'avantage (sécurité et bonne gestion des données).
+Actuellement voici l'architecture coté backend : Controller-database-images-middleware-routes-validations.
+
+
 ## Bugs résiduels / dette technique (PAYMAR et PATSON) 
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
@@ -183,8 +188,7 @@ Celle-ci les affiches avec leur titre, caractéristique technique et les images 
 
 
 ### Points forts:
-
-...
+- Sur la même page le client a un résumé de toutes les voitures qui corresponde à ce qui lui intéresse, il pourrait savoir directement si celle-ci luit plaît ou non sans à cliquer sur chacune et y passer du temps.
 
 
 ### Pistes d'amélioration:
