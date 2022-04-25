@@ -231,8 +231,8 @@ Un système qui permet à l'utilisateur de choisir la marque et modèle a été 
 
 ### Points forts:
 
--Faire une requête qui récupère les voitures de même marque et modelé 
--Lancer une requête qui récupère les voitures disponible correspondent au modèle de la marque demander par l'utilisateur
+* Faire une requête qui récupère les voitures de même marque et modelé 
+* Lancer une requête qui récupère les voitures disponible correspondent au modèle de la marque demander par l'utilisateur
 
 ### Pistes d'amélioration:
  
