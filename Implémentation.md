@@ -227,6 +227,10 @@ In progress.
 
 ### Description de l'état d'avancement de la US:
 
+Un système qui permet à l'utilisateur de choisir la marque et modèle a été mise en place dans le frontend, ce système sélection son choix et va lui envoyer la marque et modèle qui ont été sélectionné  
+
 ### Points forts:
+
+Sur la page voitures la recuperation dans la base
 
 ### Pistes d'amélioration:
