@@ -143,8 +143,18 @@ Actuellement voici l'architecture coté backend : Controller-database-images-mid
 
 ## Bugs résiduels / dette technique (PAYMAR et PATSON) 
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
-Actuellement il y a quelques bugs au niveau de la connexion et inscription.
+* Stockage des voitures au niveau du frontend
+
+Au niveau de [l'issue 1](https://github.com/CardinPatson/Car_Location/issues/1), lors de l'affichage des voitures au niveau du frontend, il est nécessaire de stocker les voitures dans un objet javascript mais avec le framework [redux](https://redux.js.org/), le stockage de l'état ne doit pas être sous forme de tableau car celà augmente les disfonctionnements au niveau de l'état des composants réact.
+
+* Connexion et inscription via google
+
+Le système d'inscription et connexion simple fonctionne correctement mais l'implémentation via oauth n'est pas encore correctement terminé. La récupération des informations personnelles des utilisateurs via google s'effectue correctement mais Le stockage de ces informations dans la DB n'est pas encore au point mais.
+
+* Réservation de voiture
+
+Au niveau de [l'issue 5](https://github.com/CardinPatson/Car_Location/issues/5), la réservation d'une voiture passe par une sélection de la plage horaire mais lors de l'insertion d'une plage horaire dans la base de données la conversion en en UTC implique un décalage de 2heures ce qui provoque l'insertion d'une date incorrecte dans la DB.
+
 
 # Bilan des implémentations individuelles d'US
 
