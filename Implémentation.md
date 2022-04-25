@@ -231,6 +231,11 @@ Un système qui permet à l'utilisateur de choisir la marque et modèle a été 
 
 ### Points forts:
 
-Sur la page voitures la recuperation dans la base
+-Faire une requête qui récupère les voitures de même marque et modelé 
+-Lancer une requête qui récupère les voitures disponible correspondent au modèle de la marque demander par l'utilisateur
 
 ### Pistes d'amélioration:
+ 
+* L'affichage dans la liste des voitures 
+* Le message de retour après validation
+* Le message de retour si la marque ou modèle demander n'est pas disponible 
