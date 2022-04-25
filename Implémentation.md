@@ -144,6 +144,7 @@ Actuellement voici l'architecture coté backend : Controller-database-images-mid
 ## Bugs résiduels / dette technique (PAYMAR et PATSON) 
 
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+Actuellement il y a quelques bugs au niveau de la connexion et inscription.
 
 # Bilan des implémentations individuelles d'US
 
