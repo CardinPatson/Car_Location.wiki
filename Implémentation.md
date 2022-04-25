@@ -219,4 +219,14 @@ In progress.
 
 * Les conditions de validation de la plage horaire sont à implémenter au niveau du backend.
 
+## HAKIZIMANA Aymar Davy:  [US06  - Choisir la marque et modèle de la voiture](https://github.com/CardinPatson/Car_Location/issues/12)
 
+### État actuel de la us:
+
+In progress.
+
+### Description de l'état d'avancement de la US:
+
+### Points forts:
+
+### Pistes d'amélioration:
