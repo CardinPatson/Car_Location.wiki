@@ -101,5 +101,9 @@ Test de la route GET ```http://localhost:3001/api/cars```:
 
 ### Tests effectués
 
+Test de la route GET ```http://localhost:3001/api/orders```
+
+[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-2d65ad73-1f9a-42a6-9d94-1052c141c9ec)
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
