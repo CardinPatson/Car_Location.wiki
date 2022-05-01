@@ -35,7 +35,40 @@ Pour chaque route, nous pouvons effectuer un type de requête (POST, GET, etc) e
 
 # Tests individuels
 
-## Etudiant 1
+## Michaël - US Ajouter des voitures
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+
+Pour l'API et ses routes, nous avons utilisé Postman pour les tester.
+
+Test de la route POST http://localhost:3001/api/cars:
+
+https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-e9022720-6a6b-40c7-bc42-d339dd61aaf2
+
+Test de la route POST http://localhost:3001/api/car/1/images:
+
+https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-782ed901-e256-4576-8e90-52a75550abed
+
+Tests effectués:
+
+![image](https://user-images.githubusercontent.com/71372371/166144469-0d7e8f2c-7b9d-469a-a936-7c36139ee1f3.png)
+
+[Lien vers le code de test produit par l'étudiant]
+[Tableau de valeurs input/output utilisés pour chaque test]
+
+## Rachid
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le code de test produit par l'étudiant]
+[Tableau de valeurs input/output utilisés pour chaque test]
+
+## Aymar
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le code de test produit par l'étudiant]
+[Tableau de valeurs input/output utilisés pour chaque test]
+
+## Patson
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
