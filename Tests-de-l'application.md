@@ -14,6 +14,14 @@
 
 ## Tests d'intégration : Bilan 
 
+[A indiquer : 
+- le nombre de test, 
+- la méthodologie pour le choix des valeurs d'input, 
+- les tableaux input/output utilisés pour construire les tests 
+- si possible la couverture des tests concernés.  
+- Le lien vers le code des tests en question
+]
+
 Premièrement nous utilisons Postman pour effectuer des tests d'intégration sur les routes du Backend. 
 
 Voici l'interface Postman avec les routes que nous testons:
@@ -22,12 +30,16 @@ Voici l'interface Postman avec les routes que nous testons:
 
 Pour chaque route, nous pouvons effectuer un type de requête (POST, GET, etc) et écrire du code pour tester la route et les données qu'elle retourne.
 
-![image](https://user-images.githubusercontent.com/71372371/166101847-bd8cc84b-5566-4787-8c7f-f357047502fa.png)
-
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+[A indiquer : 
+- le nombre de test, 
+- la méthodologie pour le choix des valeurs d'input, 
+- les tableaux input/output utilisés pour construire les tests 
+- si possible la couverture des tests concernés.  
+- Le lien vers le code des tests en question
+]
 
 ## Bilan général des tests
 
@@ -35,42 +47,59 @@ Pour chaque route, nous pouvons effectuer un type de requête (POST, GET, etc) e
 
 # Tests individuels
 
-## Michaël - US Ajouter des voitures
+## Michaël - US02 Ajouter des voitures
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 
-Pour l'API et ses routes, nous avons utilisé Postman pour les tester.
-
-Test de la route POST http://localhost:3001/api/cars:
-
-https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-e9022720-6a6b-40c7-bc42-d339dd61aaf2
-
-Test de la route POST http://localhost:3001/api/car/1/images:
-
-https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-782ed901-e256-4576-8e90-52a75550abed
-
-Tests effectués:
-
-![image](https://user-images.githubusercontent.com/71372371/166144469-0d7e8f2c-7b9d-469a-a936-7c36139ee1f3.png)
+Pour l'API et ses routes, nous avons utilisé Postman pour les tester. 
+En testant les différentes routes, j'essaye de couvrir le plus de cas possible.
+La route http://localhost:3001/api/cars présente un cas plus particulier car il faut aussi vérifier les données quelle renvoie.
 
 [Lien vers le code de test produit par l'étudiant]
+
+### Tests effectués
+
+Test de la route POST ```http://localhost:3001/api/cars```:
+
+[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-e9022720-6a6b-40c7-bc42-d339dd61aaf2)
+
+Test de la route POST ```http://localhost:3001/api/car/1/images```:
+
+[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-782ed901-e256-4576-8e90-52a75550abed)
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
-## Rachid
+| Valeur d'input| Valeur d'output |
+|-------|-------|
+
+## Rachid US01 Afficher les voitures
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
+
+### Tests effectués
+
+Test de la route GET ```http://localhost:3001/api/cars```:
+
+[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
-## Aymar
+## Aymar US06 Choisir la marque de la voiture
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
+
+### Tests effectués
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
-## Patson
+## Patson US05 Choisir la plage horaire de location
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
+
+### Tests effectués
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
