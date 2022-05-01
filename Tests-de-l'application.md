@@ -53,7 +53,7 @@ Pour chaque route, nous pouvons effectuer un type de requête (POST, GET, etc) e
 
 Pour l'API et ses routes, nous avons utilisé Postman pour les tester. 
 En testant les différentes routes, j'essaye de couvrir le plus de cas possible.
-La route http://localhost:3001/api/cars présente un cas plus particulier car il faut aussi vérifier les données quelle renvoie.
+La route ```http://localhost:3001/api/cars``` présente un cas plus particulier car il faut aussi vérifier les données quelle renvoie.
 
 [Lien vers le code de test produit par l'étudiant]
 
