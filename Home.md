@@ -12,6 +12,11 @@ Michaël POURBAIX | [@Pourbaix](https://github.com/Pourbaix) | [Ajouter des voit
 
 ## Description du projet
 
+Le projet consiste en la création d'une application web permettant à des utilisateur de louer des voitures d'un particulier. L'application possèdera deux interfaces. une interface réservée au visiteur/utilisateur(visiteur inscris sur la plateform) et une autre administrateur.
+
+En ce qui concerne l'interface administrateur, il un vue globale sur l'ensemble du site avec la possibilité de rajouter des voitures destinées à être loué par les utilisateur, de gérer les location des utilisateur mais aussi de rajouter des administrateurs.
+
+Pour ce qui est de l'interface client le visiteur aura la possibilité de consulter les voitures destinées à être loué et l'utilisateur inscris aura en plus la possibilité de louer un voiture. 
 L'objectif est de créer une application Web de location de voiture, avec un espace membre et un panneau administratif pour la gérer.
 
 ## Technologies choisies
