@@ -27,7 +27,7 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://trello.com/b/5oWHkTrw/carrental)
+* [Gestionnaire de tâches](https://github.com/CardinPatson/Car_Location/projects/1)
 * [Gestionnaire de temps](https://clockify.me/projects?archived=ACTIVE&billable=NONE&containsClient=true&containsUser=true&page=1&limit=50&sortColumn=NAME&sortOrder=ASCENDING)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * [Maquette du site](https://app.mockplus.com/team/invitation/QuOOEqvYn0R)
@@ -62,7 +62,7 @@ Afin de faciliter la collaboration dans le projet nous avon mis en place quelque
 
 * [Github Project](https://github.com/CardinPatson/Car_Location/projects/1) 
 
-Décrit dans cette [partie]()
+La façon dont on utilise Github Project est repris dans cette [partie](https://github.com/CardinPatson/Car_Location/wiki#gestionnaire-de-t%C3%A2ches--github-project) du wiki
 
 * [Clockify](https://app.clockify.me/tracker)
 
