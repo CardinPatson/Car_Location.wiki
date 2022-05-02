@@ -150,5 +150,5 @@ Test de la route GET `http://localhost:3001/api/orders`
 [Tableau de valeurs input/output utilisés pour chaque test]
 | Input data | Output status | Output data |
 |:--|:--:|:--|
-| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 | const shouldAddCars = { <br> name: "okooo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; |
+| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> name: "okooo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; |
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
