@@ -104,8 +104,11 @@ Test de la route POST `http://localhost:3001/api/car/1/images`:
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
-| Valeur d'input | Valeur d'output |
-| -------------- | --------------- |
+[Tableau de valeurs input/output utilisés pour chaque test]
+
+| Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
+| `{ "brand": "Renault", "model": "Clio", "year": "2015", "price": "12000", "description": "Coupe", "color": "Blanc", "seats": "5", "doors": "5", "transmission": "Manuelle", "fuel": "Essence", "mileage": "100", "available": "true", "location": "Paris", "images": [ "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg", "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg" ] }` |      201      | `{ "id": 20 }` |
 
 ## Rachid US-01 Afficher les voitures
 
