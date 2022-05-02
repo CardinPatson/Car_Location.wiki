@@ -40,70 +40,82 @@ Ces réunions sont aussi un moment très opportun pour faire une auto-évaluatio
 
 Une réunion dure en moyenne 4h00 mais bien évidemment nous allons bien au delà de sa celà nous permet d'être beaucoup plus productif . Durant ces réunions, nous répartissons les tâches de manière équitable. Durant ces réunions nous faisons aussi le point sur celles-ci qui sont déjà terminé et celle qui nécessite un travail collaboratif.
 
-### Utilisation du workflow git
+## Utilisation du workflow Git
 
-- Branche Github
+### Branche Github
 
 La création d'une branche github se fait lorsque plusieurs personnes on besoin de travail differente partie du code ex: pour une fonctionnalité qui vient d'être implémenté mais qui n'est pas completement fonctionnelle mais la personne a besoin de sauvegarder son avancement dans la fonctionnalité et une autre personne qui à besoin du code completement fonctionnelle pour avancer sur une autre partie du code. 
 
 La personne dont la fonctionnalité n'est pas complètement fonctionnelle créera une branche afin de rendre sa fonctionnalité fonctionnelle, Bien évidement si cette fonctionnalité nécessite un travail collaboratif tout le groupe n'hésite pas à se déplacer sur la nouvelle branche afin de terminer la fonctionnalité
 
-- Pull Request
+### Pull Request
 
 Lorsqu'une fonctionnalité est terminé sur une nouvelle branche le créateur de la branche effectu une pull request afin de merger sa fonctionnalité dans la branche principale `master`. Si la pull request nécessite une resolution de conflit ou review du code le créateur de la branche peut désigner un reviewer qui va se charger de relire le code avec le créateur de la branche et de l'aider à résoudres les conflits
 
-- GitHub Action:
+### Astuce
 
-Dans le [GitHub Action](https://github.com/CardinPatson/Car_Location/projects/1) On a 6 parties:
+Afin de faciliter la collaboration dans le projet nous avon mis en place quelques astuces qui nous permet de mieux répartir le travail entre nous 
 
-1. Backlog : qui contient toutes les users stories du projet avec un lien vers les issues correspondantes
-
-2. To do 
-
-3. In Progress 
-
-4. To Test
-
-5. Testing
-
-6. Done
-
-Nous utilisons aussi un générateur de nombres aléatoires pour nous répartir les sections du wiki. 
-
+- Un générateur de nombres aléatoires pour répartir parfois la complétion de certaines parties du wiki
 
 # Outils utilisés
 
-* [Github Project](https://github.com/CardinPatson/Car_Location/projects/1)
+* [Github Project](https://github.com/CardinPatson/Car_Location/projects/1) 
+
+Décrit dans cette [partie]()
+
 * [Clockify](https://app.clockify.me/tracker)
+
+Qui nous permet de renseigner le temps de travail que chaque membre du groupe à effectuer durant la semaine ainsi que des différentes réunion hebdomadaire que nous effectuer. 
+
 * Discord
+
+Utilisé afin de planifier les différentes réunions hebdomadaires, il nous sert d'outil d'échange entre les membres du groupe. Nous utilisons aussi Discord beaucoup plus pour partager les différents liens de formation, tutoriels qui nous permettent de réaliser une ou plusieurs fonctionnalités
+
+Il nous permet aussi de nous entretenir sur la résolution de bug dans le code, de mentionner des éventuelles crash du serveur ou de l'interface de l'application dans le cas où ne saurais sois même résoudre le problème. 
 
 ## Git 
 
-Nous utilisons git pour poster nos changement ou addition au code de manière classique c'est-à-dire avec des PUSH, ADD, COMMIT, etc.
-
-Pour chaque commit nous essayons de suivre la nomenclature:
+Nous utilisons git pour poster l'implémentation de notre code comme mentionner dans cette [section](). Afin de faciliter la résolution de code ou encore de conflit lors des différents pull request on essaie au mieux de suivre une convention élaboré par l'ensemble du groupe pour les différents messages de commits.
 
 - [FIX] : Quand un bug ou un problème a été identifié et fixé dans la projet
 - [ADD] : Quand une fonctionnalité a été terminé ou un nouveau fichier a été ajouté 
-- [DEL] : Quand une fonctionnalité ou un fichier a été supprimer
+- [DEL] : Quand une fonctionnalité ou un fichier a été supprimé
 - [UPG] : Quand une fonctionnalité a été amélioré
 - [PEND] : Quand une fonctionnalité a été entamé mais est toujours en phase de réalisation
 - [REF] : Quand la structure du code ou d'une fonctionnalité a été modifié
+- [UPD] : Quand une fonctionnalité fonctionnelle a été optimisé 
+- [TEST] : Quand une fonctionnalité fonctionnelle est en cours de test 
 
-
-Pour le Workflow le système de branche de git le client le plus utilisé pour l'instant est le Git bash, Pour l'instant, Lorsqu'un membre de l'équipe travaille sur une partie du projet il le mentionne dans le channel discord. 
-
-Le système de branche nous permettra par la suite de de travailler simultanément sur une même partie du projet et ensuite de merger ou de rebase les différentes branches sur la branche principale. Cependant cela inclu une quantité astronomique de conflits.
-De manière général deux cas existent:
-- Si deux personnes ou plus travaillent sur une même fonctionnalité, on crée alors une branche pour cette fonctionnalité.
-- Cependant, si une seule personne travaille sur la feature, il n'est pas nécessaire de créer une branche et les changements sont alors directement commit sur la branche master.
-
-
-## Gestionnaire de tâches
+## Gestionnaire de tâches : GitHub Project
 
 Le gestionnaire de tâche utilisé est [Github Project](https://github.com/CardinPatson/Car_Location/projects/1). 
 
-Il nous permet de planifier les tâches à réaliser dans la semaine, lorsqu'un membre de l'équipe entamé une nouvelle tâche, elle est déplacé dans la partie [inProgress](https://github.com/CardinPatson/Car_Location/projects/1), La partie [Todo](https://github.com/CardinPatson/Car_Location/projects/1) est réservé aux tâches en attente qui doivent être faites en priorité mais pas encore entamé. Lorsqu'une tâche est terminé elle est automatiquement déplacé dans la partie [Done](https://github.com/CardinPatson/Car_Location/projects/1). Pour les parties en test on les retrouvera dans [Testing](https://github.com/CardinPatson/Car_Location/projects/1).
+Afin de séparer au mieux les étapes du projet on utilise comme gestionnaire de projet [GitHub Action](https://github.com/CardinPatson/Car_Location/projects/1) qui nous permet de diviser l'implémentation de fonctionnalité en 6 parties décrite ci-dessous:
+
+* [Backlog](https://github.com/CardinPatson/Car_Location/projects/1#column-17805832) : 
+
+Contient toutes les users stories du projet avec un lien vers les issues correspondantes c'est dans cette partie que l'on mettra toutes les fonctionnalités qui seront destinées à être prise en main ainsi que ce
+
+* [To do](https://github.com/CardinPatson/Car_Location/projects/1#column-17712863) : 
+
+Contient toutes les fonctionnalités qui seront destinées à être implémenté le plus vite possible et classé par ordre d'importance. 
+
+* [In Progress](https://github.com/CardinPatson/Car_Location/projects/1#column-17712864) 
+
+Contient toutes les fonctionnalités qui sont en cours d'implémentation
+
+* [To Test](https://github.com/CardinPatson/Car_Location/projects/1#column-17712865)
+
+Contient toutes les fonctionnalités terminées mais qui nécessitent des test qui n'ont pas encore été mis en place. Dans cette liste ont place en attente les US afin de corriger soit un autre bug soit d'aider un membre du groupe dans l'implémentation d'une autre fonctionnalité.
+
+* [Testing](https://github.com/CardinPatson/Car_Location/projects/1#column-17805847)
+
+Contient toutes les fonctionnalités dont les tests sont en cours d'implémentation. Si un membre du groupe place une fonctionnalité dans cette partie s'il travaille hâtivement sur celle ci.
+
+* [Done](https://github.com/CardinPatson/Car_Location/projects/1#column-18318199)
+
+Lorsqu'une fonctionnalité à été completement implémenté et ne necessite plus que des mises à jour ou une maintenance du code et que les tous les tests implémentés à l'étape précédente passent correctement, elle est placé dans cette partie. 
 
 ### Différents tags:
 
