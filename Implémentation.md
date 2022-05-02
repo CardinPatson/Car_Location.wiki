@@ -131,6 +131,17 @@ Un niveau d'imbrication de 4 espaces configuré grâce à l'extension [prettier]
 ## Historique des fonctionnalités (AYMAR)
 
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+### Affichage voitures
+
+Dans notre onglet "Accueil" l'utilisateur ou visiteur de notre site peut voir tout les informations concernant notre site ainsi que son utilisation
+
+### Ajouter les voitures 
+
+La fonctionnalité ajouter les voitures vise normalement l'administrateur qui sera à lui d'ajouter la voiture dans sa base de donnée. La fonctionnalité a déjà été implémenter sous forme où l'administrateur peut ajouter une voiture avec sa marque et son modèle
+
+### Enlever les voitures 
+
+    
 
 ## Historique de conception (RACHID)
 
