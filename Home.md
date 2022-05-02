@@ -38,9 +38,36 @@ L'objectif est de créer une application Web de location de voiture, avec un esp
 Nous organisons des réunions hebdomadaires via un serveur discord. Durant ces réunions nous discutons de l'avancement du projet, des prochaines tâches à réaliser et nous nous concertons sur certains sujets.
 Ces réunions sont aussi un moment très opportun pour faire une auto-évaluation de notre travail et compléter les différents points présents dans le git.
 
-Une réunion dure en moyenne 4h00.
+Une réunion dure en moyenne 4h00 mais bien évidemment nous allons bien au delà de sa celà nous permet d'être beaucoup plus productif . Durant ces réunions, nous répartissons les tâches de manière équitable. Durant ces réunions nous faisons aussi le point sur celles-ci qui sont déjà terminé et celle qui nécessite un travail collaboratif.
 
-Nous nous répartissons les tâches de manière équitable et nous faisons le point sur celles-ci lors des réunions.
+### Utilisation du workflow git
+
+- Branche Github
+
+La création d'une branche github se fait lorsque plusieurs personnes on besoin de travail differente partie du code ex: pour une fonctionnalité qui vient d'être implémenté mais qui n'est pas completement fonctionnelle mais la personne a besoin de sauvegarder son avancement dans la fonctionnalité et une autre personne qui à besoin du code completement fonctionnelle pour avancer sur une autre partie du code. 
+
+La personne dont la fonctionnalité n'est pas complètement fonctionnelle créera une branche afin de rendre sa fonctionnalité fonctionnelle, Bien évidement si cette fonctionnalité nécessite un travail collaboratif tout le groupe n'hésite pas à se déplacer sur la nouvelle branche afin de terminer la fonctionnalité
+
+- Pull Request
+
+Lorsqu'une fonctionnalité est terminé sur une nouvelle branche le créateur de la branche effectu une pull request afin de merger sa fonctionnalité dans la branche principale `master`. Si la pull request nécessite une resolution de conflit ou review du code le créateur de la branche peut désigner un reviewer qui va se charger de relire le code avec le créateur de la branche et de l'aider à résoudres les conflits
+
+- GitHub Action:
+
+Dans le [GitHub Action](https://github.com/CardinPatson/Car_Location/projects/1) On a 6 parties:
+
+1. Backlog : qui contient toutes les users stories du projet avec un lien vers les issues correspondantes
+
+2. To do 
+
+3. In Progress 
+
+4. To Test
+
+5. Testing
+
+6. Done
+
 Nous utilisons aussi un générateur de nombres aléatoires pour nous répartir les sections du wiki. 
 
 
