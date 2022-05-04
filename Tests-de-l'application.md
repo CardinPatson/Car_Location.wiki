@@ -31,8 +31,6 @@ Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction
 
 Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
 
-### Nombre de test
-
 ### Choix des valeur d'input
 
 ### Tableaux input/oput utilisés pour la construction des tests
@@ -42,14 +40,132 @@ Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction
 ### Lien vers le code des tests en question
 
 --->
+### Nombre de test
 
+Nous disposons pour l'instant de 22 tests d'intégration pour les différentes routes en backend : `/api/users`, `/api/orders` , `/api/cars`. Les tests sont répertoriés dans le dossier [test](https://github.com/CardinPatson/Car_Location/tree/master/backend/test) qui se trouve dans le dossier backend. 
+
+Les tests s'effectue de la façon suivante:
+
+1. Nous rédigeons tout d'abord les tests a l'aide des modules [Mochajs](https://mochajs.org/), [chai](https://www.chaijs.com/) et [supertest](https://www.npmjs.com/package/supertest). 
+
+Cette [article](https://medium.com/nowports-tech/expressjs-and-sequelize-application-tested-with-mocha-chai-supertest-migrations-and-seeds-d306a8ee4add) de Sebastián Pérez Etchandy nous a servi de base pour la mise en place de ceux-ci.
+
+2. Dans un fichier .yml nous créons un base de données de test à chaque fois que l'on lance la commande `npm run test`, 
+
+Grâce au [seeders](https://github.com/CardinPatson/Car_Location/tree/master/backend/database/seeders/test) on insère des données temporaires à l'intérieur de celle-ci. ces données seront utilisés pour effectuer certains tests qui nécessitent des données au préalale.
+<!---
 Premièrement nous utilisons Postman pour effectuer des tests d'intégration sur les routes du Backend.
 
 Voici l'interface Postman avec les routes que nous testons:
 
 ![image](https://user-images.githubusercontent.com/71372371/166101993-6b455c8a-b9e7-4800-8192-7efca7aa5456.png)
 
-Pour chaque route, nous pouvons effectuer un type de requête (POST, GET, etc) et écrire du code pour tester la route et les données qu'elle retourne.
+--->
+
+### Choix des valeurs d'input
+
+Comme repris tout en haut la base de données de test est popularisé bien avant le lancement donc:
+
+1. Nous vérifions les requêtes GET sur base des données que contient déjà la base de données de test mais aussi des données que l'on insère lors des tests
+
+- Exemple : Pour une requête sur la route `GET /api/cars`
+
+On va s'assurer que notre reponse contient bien l'objet shouldGetCars qui est déjà au préalable dans le db de test
+```js
+const shouldGetCars = {
+	id: 3,
+	name: "okooo",
+	price: 500,
+	brand_id: 2,
+	color: "okooo",
+	doors: 5,
+	boot_size: 140,
+	type: "okooo",
+	energy: "okooo",
+	is_automatic: true,
+	air_conditioning: true,
+	is_available: true,
+	passengers: 5,
+	description: "okooo",
+	number_plate: null,
+	year: null,
+	mileage: null,
+	cars_brands: { id: 2, brand: "mercedes", model: "1996" },
+};
+
+describe("GET /api/cars/images", async () => {
+	it("Should return all cars images", async () => {
+		const response = await request(server).get(`/api/cars/images`);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include(shouldGetCarsImages);
+	});
+});
+```
+
+2. pour une requête GET qui nécessite des paramètres on s'assure que les paramètres qu'on passe correspond bien à ce que doit recevoir le controlleur qui effectue la requête dans le code.
+
+- Exemple : Un requête de filtre vers la route /api/orders ou la on à choisis des valeurs d'input en fonction de ce que contient déjà la base de données
+
+```js
+describe("GET /api/orders", async () => {
+       it("Should return orders filter on date", async () => {
+		//Try to insert parameters
+		const shouldFilterOrders = {
+			startDate: "2022-04-30",
+			startTime: "12:00",
+			endDate: "2022-05-10",
+			endTime: "08:00",
+		};
+		const response = await request(server)
+			.get("/api/orders/")
+			.query(shouldFilterOrders);
+		expect(response.status).to.equal(200);
+		expect(response.body.orders).to.deep.include(shouldGetOrders1);
+	});
+});
+```
+
+3. Nous vérifions des requêtes POST en envoyant dans le corps de la requête les éléments dont chaque controlleurs à besoin soit pour bien effectué une insertion soit pour retourner une erreur bien précise
+
+- Exemple : Une requête pour insérer un administrateur dans la base de données sur la route `/api/admins` cette route nécessite non seulement la présence d'un admin dans la db de test mais aussi que l'utilisateur en question soit dans la table des utilisateurs
+
+```js
+describe("POST /api/admins", async () => {
+	it("Should add admin", async () => {
+		const response = await request(server)
+			.post("/api/admins")
+			.send({
+				emailAdmin: "test.toto@gmail.com",
+				emailUser: "test.titi@gmail.com",
+				passwordAdmin: "Toto1234",
+			})
+			.set(
+				"Authorization",
+				`Bearer ${jwt.sign(
+					{ user: "test.toto@gmail.com" },
+					"SHORT_HASH_PHRASE",
+					{
+						expiresIn: "24h",
+					}
+				)}`
+			);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include({
+			result: "Le nouvel administrateur à bien été enregistré",
+		});
+	});
+});
+```
+
+### les tableaux input/output utilisés pour construire les tests
+
+1. GET /api/cars
+
+| Input data | Output status | Output data |
+|:--|:--:|:--|
+| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1,<br> car_id: 1,<br> user_id: 1,<br> date_order: "2022-04-30T12:00:00.000Z",<br> departure_date: "2022-05-05T13:00:00.000Z",<br> return_date: "2022-05-10T08:00:00.000Z",<br> total_price: 800<br> }; |
+| startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
+
 
 ## Tests end-to-end : Bilan
 
