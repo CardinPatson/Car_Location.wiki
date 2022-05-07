@@ -123,7 +123,7 @@ https://www.numerama.com/politique/329191-rgpd-tout-savoir-sur-le-reglement-sur-
 
 ### Autres contraintes relatives aux sites web dans le monde:
 
-- Un site web représentant une entreprise doit obligatoirement préciser:
+Un site web représentant une entreprise doit obligatoirement préciser:
 
 1. Son nom 
 2. Son adresse géographique
