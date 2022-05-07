@@ -6,10 +6,10 @@
 
 Nous avons découpé notre site en 4 composantes principales:
 
-1. La base de données
-2. Le backend
-3. Le frontend
-4. Le serveur web
+1. La base de données qui fournis les données et c'est ce qui rend notre site dynamique.
+2. Le backend qui, grâce à l'api , effectue les requêtes vers la base de données.
+3. Le frontend qui offre un visuel au client et permet de récupérer les informations qu'il fournit.
+4. Le serveur web qui va héberger le site web à proprement dis (back et front).
 
 ## Risques
 
