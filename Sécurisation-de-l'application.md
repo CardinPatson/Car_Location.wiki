@@ -56,6 +56,18 @@ C'est une information qui peut identifier une personne de deux manière:
 
 Certaines données sont sensibles car elles peuvent amener à des préjugés (religion, opinion politique, etc) et c'est pourquoi il faut un accord de la part de l'utilisateur.
 
+### Autres contraintes relatives aux sites web dans le monde:
+
+- Un site web représentant une entreprise doit obligatoirement préciser:
+
+1. Son nom 
+2. Son adresse géographique
+3. Ses coordonnées de contact directes
+4. Son numéro d'entreprise et son numéro de TVA
+5. Les codes de conduite auxquels l'entreprise est éventuellement soumise
+
+
+
 ## Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
