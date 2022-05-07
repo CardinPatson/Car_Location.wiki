@@ -14,11 +14,58 @@
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
 
+
 Classez ces menaces en fonction du risque.]
+
+### Base de données (Rachid): 
+
+- Le port de la DB ne doit pas être exposé à internet: 
+
+- Pas de mots de passes en clair dans le GitHub:
+
+- Buffer overflow:
+
+- Déni de service:  
+
+Surcharger les ressources d’une base de données afin de faire tomber le serveur  
+
+Risque : Extorsion des données, plantage de serveur  
+
+### Backend (Patson):
+
+- Injections SQL:
+
+- Faille XSS: 
+
+Chiffrement des données sensibles (sha-512) 
+
+
+### Frontend (Aymar):
+
+- Injection CSS: 
+
+- XSS: 
+
+- CSRF: 
+
+### Serveur web (Michaël):
+
+- HTTPS: 
+
+- Protection contre le DoS/DDoS: 
 
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+
+### Base de données (Rachid):
+
+### Backend (Patson):
+
+### Frontend (Aymar):
+
+### Serveur web (Michaël): 
+
 
 ## Suivi de la sécurisation
 
@@ -27,6 +74,18 @@ Classez ces menaces en fonction du risque.]
 # Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+
+Voici les outils qui sont/serons utilisé pour valider la sécurisation de notre site:
+
+- Zed Attack Proxy 
+
+- Immuniweb 
+
+- Web cookies Scanner 
+
+- HostedScan 
+
+- https://wapiti-scanner.github.io 
 
 # Cadre légal
 
