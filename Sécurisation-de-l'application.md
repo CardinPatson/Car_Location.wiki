@@ -33,6 +33,11 @@ Classez ces menaces en fonction du risque.]
 ## Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
+Une des contraintes la plus importante en Europe est le RGPD. Le RGPD applique des lois concernants l'utilisation des données privées des utilisateurs d'un site ou d'un service web. Elle a été adoptée en 2016 et est appliquée depuis 2018 dans toutes l'europe et touche également les sites hors-europe avec des clients européens. 
+
+Les principales idées de ce règlement sont:
+
+- 
 
 ## Mise en oeuvre de ces contraintes
 
