@@ -119,6 +119,8 @@ C'est une information qui peut identifier une personne de deux manière:
 
 Certaines données sont sensibles car elles peuvent amener à des préjugés (religion, opinion politique, etc) et c'est pourquoi il faut un accord de la part de l'utilisateur.
 
+https://www.numerama.com/politique/329191-rgpd-tout-savoir-sur-le-reglement-sur-la-protection-des-donnees-si-vous-etes-un-internaute.html#:~:text=Le%20Règlement%20général%20sur%20la%20protection%20des%20données%20(RGPD%20ou,des%20services%20et%20des%20produits.
+
 ### Autres contraintes relatives aux sites web dans le monde:
 
 - Un site web représentant une entreprise doit obligatoirement préciser:
@@ -129,7 +131,7 @@ Certaines données sont sensibles car elles peuvent amener à des préjugés (re
 4. Son numéro d'entreprise et son numéro de TVA
 5. Les codes de conduite auxquels l'entreprise est éventuellement soumise
 
-
+https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-belgique
 
 ## Mise en oeuvre de ces contraintes
 
