@@ -2,10 +2,14 @@
 
 ## Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.]
+
+Nous avons découpé notre site en 4 composantes principales:
+
+1. La base de données
+2. Le backend
+3. Le frontend
+4. Le serveur web
 
 ## Risques
 
