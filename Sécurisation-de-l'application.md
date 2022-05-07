@@ -33,11 +33,28 @@ Classez ces menaces en fonction du risque.]
 ## Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
-Une des contraintes la plus importante en Europe est le RGPD. Le RGPD applique des lois concernants l'utilisation des données privées des utilisateurs d'un site ou d'un service web. Elle a été adoptée en 2016 et est appliquée depuis 2018 dans toutes l'europe et touche également les sites hors-europe avec des clients européens. 
 
-Les principales idées de ce règlement sont:
+### RGPD
 
-- 
+Une des contraintes la plus importante en Europe est le RGPD (Règlement général sur la protection des données). 
+
+Le RGPD applique des lois concernants l'utilisation des données privées des utilisateurs d'un site ou d'un service web. Elle a été adoptée en 2016 et est appliquée depuis 2018 pour tous site européen et touche également les sites hors-europe avec des clients européens. 
+
+Les 3 principales règles sont:
+
+1. Les sites web ne peuvent collecter que les données personnelles utiles à leurs activités professionnelles.
+2. Le client doit être informé que ces dites données sont collectées et il doit être en accord avec ce fait.
+3. Il faut aussi mettre en place une reconaissance d'un droit à l'oubli. Effectivement, l'utilisateur doit pouvoir retirer ses données personnelles des bases de données en cas d'atteinte à la vie privée. 
+
+### Qu'est ce qu'une donnée personnelle ?
+
+C'est une information qui peut identifier une personne de deux manière:
+
+- Directement, comme un nom, une adresse ou un numéro de téléphone.
+
+- Indirectement, comme un produit qui est consommé, un hobby, etc.
+
+Certaines données sont sensibles car elles peuvent amener à des préjugés (religion, opinion politique, etc) et c'est pourquoi il faut un accord de la part de l'utilisateur.
 
 ## Mise en oeuvre de ces contraintes
 
