@@ -141,7 +141,7 @@ La fonctionnalité ajouter les voitures vise normalement l'administrateur qui se
 
 ### Enlever les voitures 
 
-    
+Cette fonctionnalité est seulement accessible si l'utilisateur est un administrateur qui aura la permission de retirer la voiture qui n'est pas disponible.
 
 ## Historique de conception (RACHID)
 
