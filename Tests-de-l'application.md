@@ -2,24 +2,6 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-## Tests unitaires : Bilan
-
-<!---
-Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
---->
-
-### Nombre de test
-
-### Choix des valeur d'input
-
-### Tableaux input/oput utilisés pour la construction des tests
-
-### Couverture des tests
-
-### Lien vers le code des tests en question
-
-## Tests d'intégration : Bilan
-
 <!---
 [A indiquer :
 - le nombre de test,
@@ -167,7 +149,32 @@ describe("POST /api/admins", async () => {
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
 
 
-## Tests end-to-end : Bilan
+## Tests end to end : Bilan
+
+<!---
+Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
+--->
+
+### Nombre de test
+
+
+Nous disposons pour l'instant de 4 tests end to end visant à éprouver les différentes parties de l'interface utilisateur. Les tests sont répertoriés dans le même dossier où se trouve dans le composant à tester suivie de .test à la fin [exemple](https://github.com/CardinPatson/Car_Location/tree/test_front/frontend/src/components/admin).
+
+Pour ce qui est de la technologie on à choisie d'uitliser [React testing library](https://testing-library.com/docs/react-testing-library/intro/) car vu qu'on utilise la bibliothèque react comme technologie en frontend, il est le plus adapté pour tester le plus efficacement nos composants réact en fournissant des tests internes pour certaines parties de l'application qui ne peuvent pas être testé manuellement.
+
+### Choix des valeur d'input
+
+Pour ce qui est des choix des valeurs en input on essaie d'envoyer simuler l'envoie de données qu'on recoit depuis le backend afin de savoir si la construction des composants s'éffectue correctement.
+
+
+
+### Tableaux input/oput utilisés pour la construction des tests
+
+### Couverture des tests
+
+### Lien vers le code des tests en question
+
+## Tests d'intégration : Bilan
 
 <!---
 [A indiquer :
