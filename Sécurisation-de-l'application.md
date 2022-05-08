@@ -54,9 +54,32 @@ Chiffrement des données sensibles (sha-512)
 
 ### Serveur web (Michaël):
 
-- HTTPS: 
+**sécuration des données:**
+<ul>
+<li>
+Nos données vont passer en clair dans les réseaux car elle ne seront pas cryptées (à par le mot de passe qui lui est déjà crypté par le code).
+Cette situation à de grande chance d'arriver, car juste avec wireshark on pourrait voler des données (5/5 en chance).
+</li>
+<li>
+<b>Impact:</b> <br>
+Un vol de données grâce à cette technique aurait un gros impacte sur notre site, car ça toucherai à la vie privée de nos client. Il est donc impératif de mettre en place l'HTTPS pour régler ce problème.
 
-- Protection contre le DoS/DDoS: 
+</li>
+</ul>
+
+**DoS/DDoS:**
+
+<ul>
+<li>
+Le DoS est une pratique très répendue qui conciste à connecter un très grand nombre de fois avec un grand nombre d'appareils sur un même serveur. Cette pratique résulte à un crash du serveur qui ne peut pas recevoir autant de requêtes à la fois.
+Cette situation à des chances d'arriver (3/5 en chance).
+</li>
+<li>
+<b>Impact:</b> <br>
+Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur Web et donc arrêter la diffusion de notre site. Cela aurait un énorme impacte coté responsable du site.
+
+</li>
+</ul>
 
 ## Contre-mesures
 
@@ -70,6 +93,9 @@ Chiffrement des données sensibles (sha-512)
 
 ### Serveur web (Michaël): 
 
+1. Mise en place de l'HTTPS pour crypter les données.
+
+2. Mise en place d'un système qui propose un nombre limité de connections par minute.
 
 ## Suivi de la sécurisation
 
