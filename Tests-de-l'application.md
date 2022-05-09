@@ -12,7 +12,7 @@ Le premier type de test mis en place pour notre application est le test d'intég
 
 - [Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)  Outil très puissant et efficace qui nous permettait de tester nos différentes routes au cours du developpement de l'application. Les tests sur postman sont facile à mettre en place mais la complexité vient lors de l'automatisation du processus. Il est complexe de relier les tests effectués sur postman au outil d'automatisation en ligne.
 
-Un troisième outil qui à aussi été utilisé est [thunder client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) qui utilise la même stratégie de testing de postman mais reste intégré au logiciel vscode.
+Un troisième outil qui a aussi été utilisé est [thunder client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) qui utilise la même stratégie de testing de postman mais reste intégré au logiciel vscode.
 
 ### Tests end to end
 Le second type de test implémenté est le test end to end visant à tester chacun de nos composants côté frontend. La bibliothèque utilisée pour la rédaction de ces tests est [react-testing-library] 
