@@ -30,13 +30,17 @@ Classez ces menaces en fonction du risque.]
 
 ### Base de données (Rachid): 
 
-- Le port de la DB ne doit pas être exposé à internet: 
+-   Le port de la DB ne doit pas être exposé à internet:
+    Rendre la base de données accessible uniquement par l'API.
 
-- Pas de mots de passes en clair dans le GitHub:
+-   Pas de mots de passes en clair dans le GitHub.
+-   Changer les mots de passe par défaut
 
-- Buffer overflow:
+-   DDoS:
+    Une attaque par déni de service distribué, est un type de cyber attaque qui tente de rendre un site Web ou une ressource réseau indisponible en le saturant de trafic malveillant afin de l'empêcher de fonctionner. l'attaquant submerge sa cible avec du trafic Internet indésirable, si bien que le trafic normal ne peut pas atteindre sa destination.
 
-- Déni de service:  
+-   Chiffrer les données
+    Les données de celui-ci seront cryptées de sorte que dans le pire des cas, même si un attaquant met la main sur notre base de données, il ne sera pas en mesure d'exploiter ses données.
 
 Surcharger les ressources d’une base de données afin de faire tomber le serveur  
 
