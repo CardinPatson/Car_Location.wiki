@@ -270,8 +270,56 @@ Test de la route GET `http://localhost:3001/api/orders`
 
 [Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-2d65ad73-1f9a-42a6-9d94-1052c141c9ec)
 
+Bilan des Tests
+
+Pour ce qui est du bilan,  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeur de retour de cette route : 
+- Cas où le filtre est appliqué correctement. 2 cas de filtre ont été appliqué et tous les deux sont passé.
+
+Exemple : 
+```js
+it("Should return orders filter on date", async () => {
+		//Try to insert parameters
+		const shouldFilterOrders = {
+			startDate: "2022-04-30",
+			startTime: "12:00",
+			endDate: "2022-05-10",
+			endTime: "08:00",
+		};
+		const response = await request(server)
+			.get("/api/orders/")
+			.query(shouldFilterOrders);
+		expect(response.status).to.equal(200);
+		expect(response.body.orders).to.deep.include(shouldGetOrders1);
+	});
+```
+- Cas où le filtre est mal appliqué du a un mauvais intervalle : 1 cas de filtre a été appliqué et l'erreur correpondante est retourné.
+exemple : 
+
+```
+it("Should return 404 due to wrong car", async () => {
+		const response = await request(server)
+			.post("/api/orders")
+			.send(shouldNotAddOrders);
+		expect(response.status).to.equal(404);
+		expect(response.body).to.deep.include({
+			message: "Car not found",
+		});
+	});
+```
+
+En tout on a 3 tests pour la route /api/orders avec des paramètres de filtre et les 3 sont passé correctement avec un taux de couverture sur la route pour cette route de 83%. 
+
+Valeur d'input et résultat attendu
+Afin de vérifier la récupération des voitures sur base de la plage horaire, Les tests pour cette partie de l'application sont divisé en 3 parties : 
+
+Les tests destinés à passer : Ceux ci recoivent des valeurs qui sont cohérentes et qui existent dans la base de données et en sortie on doit recevoir non seulement un réponse 200 mais aussi l'ensemble des voitures filtrées sur les valeurs d'input 
+| Input data | Output status | Output data |
+|:--|:--:|:--|
+| startDate: "2022-05-04", <br> startTime: "12:00", <br> endDate: "2022-05-15", <br> endTime: "08:00" | 200 |{ <br> name: "okooo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; <br> { <br> name: "merco", <br> price: 150, <br> brand: "mercedes", <br> model: "1996", <br> color: "rouge", <br> doors: 5, <br> bootSize: 143, <br> type: "sportf", <br> energy: "Essence", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 4, <br> airConditioning: true,description: "belle voiture" <br> };|
+| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> name: "okoo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; |
+
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 | Input data | Output status | Output data |
 |:--|:--:|:--|
-| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> name: "okooo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; |
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
