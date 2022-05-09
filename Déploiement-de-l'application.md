@@ -28,6 +28,11 @@ Voici quelques étapes qui peuvent conduire au déploiement
 
 6. Le déploiement automatique sur firebase est ensuite déclenché grâce au même fichier yml sur la ligne 38 ([firebase-hosting-merge.yml](https://github.com/CardinPatson/Car_Location/blob/master/.github/workflows/firebase-hosting-merge.yml#L38))
 
+Schema procedural:
+
+![deploiement](https://user-images.githubusercontent.com/74672498/167361443-77ad8f72-8314-4b2d-bd03-5ce90d740b3f.png)
+
+
 Les outils qui sont donc principalement utilisés dans ces étapes sont : 
 
 - La fonctionnalité de hosting de firebase mis en place en quelques étapes : 
