@@ -1,23 +1,30 @@
 # Analyse de la sécurité
 
 ## Biens à protéger
-
+<!---
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.]
-
+--->
 Nous avons découpé notre site en 4 composantes principales:
 
-1. La base de données qui fournis les données et c'est ce qui rend notre site dynamique.
+1. La base de données 
+
+C'est elle qui nous permet de stocker les données non seulement des utilisateurs mais aussi de toutes les ressources nécessaires au bon fonctionnement du site web. Elle ne doit pas être accessible d'une quelconque façon depuis l'extérieur et doit donc être le plus sécurisé et le plus confidentiel possible car le site dépend des données qu'elles contient.
+ 
 2. Le backend qui, grâce à l'api , effectue les requêtes vers la base de données.
+
+C'est elle qui est en contact direct avec notre base de données. Une attaque réussite sur le backend causerais beaucoup de dégât et pourra éventuellement donner un accès au ressource de la base de données. Cette partie du site n'est pas visible par les utilisateurs et c'est elle qui va contenir le maximum de vérification possible pour les entrées et sorties des utilisateurs
+
 3. Le frontend qui offre un visuel au client et permet de récupérer les informations qu'il fournit.
+
 4. Le serveur web qui va héberger le site web à proprement dis (back et front).
 
 ## Risques
-
+<!---
 [Pour chaque élément, indiquez : 
   - quelles menaces risquent de l'impacter, 
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
-
+--->
 
 Classez ces menaces en fonction du risque.]
 
