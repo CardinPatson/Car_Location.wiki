@@ -65,14 +65,15 @@ Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui son
 
 ### Frontend (Aymar):
 
-- Injection CSS: 
+#### Injection CSS: 
 * Dans notre site web, vu qu'on peut voir les données et le code CSS utilise sur le site, il peut y avoir injection de code CSS arbitrairement Ce risque peut se produire sur une échelle de 1 à 5 (5/5)
-* Impact
+* Impact:
+L'impact de ce type de vulnérabilité varie en fonction de la charge utile CSS fournie. Cela peut conduire à des scripts intersites ou à une exfiltration de données.<br>
+<b>source</b>: [Lien](https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/11-Client_Side_Testing/05-Testing_for_CSS_Injection) 
 
+#### XSS: 
 
-- XSS: 
-
-- CSRF: 
+#### CSRF: 
 
 ### Serveur web (Michaël):
 
