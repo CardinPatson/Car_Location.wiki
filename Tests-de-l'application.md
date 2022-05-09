@@ -266,14 +266,16 @@ Test de la route GET `http://localhost:3001/api/cars`:
 
 ### Tests effectués
 
-Test de la route GET `http://localhost:3001/api/orders`
+Test de la route GET `http://localhost:3001/api/orders` avec des query.
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-2d65ad73-1f9a-42a6-9d94-1052c141c9ec)
+[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/orders.test.js) pour les test avec mocha et chai
+[Lien]() pour les tests postman
 
 Bilan des Tests
 
-Pour ce qui est du bilan,  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeur de retour de cette route : 
-- Cas où le filtre est appliqué correctement. 2 cas de filtre ont été appliqué et tous les deux sont passé.
+Pour ce qui est du bilan, des tests ont tout d'abord été effectué sur postman puis à l'aide de la bibliothèque mocha et chai afin d'automatiser le processus de tests avec l'outil github action.  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeur de retour de cette route : 
+
+- Cas où le filtre est appliqué correctement: 2 cas de filtre ont été appliqué et tous les deux sont passé.
 
 Exemple : 
 ```js
@@ -295,7 +297,7 @@ it("Should return orders filter on date", async () => {
 - Cas où le filtre est mal appliqué du a un mauvais intervalle : 1 cas de filtre a été appliqué et l'erreur correpondante est retourné.
 exemple : 
 
-```
+```js
 it("Should return 404 due to wrong car", async () => {
 		const response = await request(server)
 			.post("/api/orders")
