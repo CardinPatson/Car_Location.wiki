@@ -37,11 +37,25 @@ Risque : Extorsion des données, plantage de serveur
 
 ### Backend (Patson):
 
-- Injections SQL:
+- Injections flaws ou SQL:
+Etant donnée que nous utilisons comme base de données postgresql nos requêtes depuis le backend vers la base de donnée se font grâce aux language sql. Et donc des injection sql vers notre backend ne sont pas évitable.
 
-- Faille XSS: 
+La probabilté de réussite d'une injection sql vers notre backend est de 1 sur une echelle de 1 à 5. S'il advenait qu'un telle attaque réussissent cela conduirait à une extorsion des données utilisateurs en backend ou bien même un contrôle totale sur le site web
 
-Chiffrement des données sensibles (sha-512) 
+- Broken authentification:
+
+Un mauvaise mise en oeuvre des politiques de sécurité peuvent conduire à un controle totale du site. Elle se produit généralement via: 
+
+Un Attaque Bruteforce : Lorsque l'application autorise les mots de passe faible pour l'utilisateur ou l'administrateur. La probabilité de réusssite d'une telle attaque sur notre site est de 1 sur une echelle de 1 à 5. Se référer au [contre-mesure]() adopté. Car la réussite d'un telle attaque donnera à l'attaquant un accès non autorisé au site. 
+
+Un Détournement de session : Lorsque l'application expose l'id de session ou que cet id de session à une durée de vie illimité. La probabilité de réussite d'un telle attaque sur notre site est de 1.5 sur une echelle de 1 à 5. Se référer au [contre-mesure]() adopté. La réussite d'une telle attaque donnera accès à l'attaquant à la session d'un utilisateur et à ses informations personnelles.
+
+Mauvaise configuration CORS qui autorise l'accès non autorisé à l'API. La probabilité de réussie d'une telle attaque sur notre site est de 2 sur une echelle de 1 à 5 La réussite d'un telle attaque donnera accès à l'attaquant au donnée dans la db.
+
+- Server XSS (Cross Site Scripting)
+
+Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui sont rendus par le navigateur de ceux ci. La réussite d'une telle attaque donnera accès à l'attaquant aux informations personnelles de l'utilsateur en question. La probabilité de réussite d'une telle attaque est de 1.5 sur 5. voir les [contres mesures]() adopté
+
 
 
 ### Frontend (Aymar):
@@ -89,6 +103,25 @@ Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur W
 
 ### Backend (Patson):
 
+- Injection flaws ou sql 
+
+Afin de combler au mieux cette faille on à opter pour un ORM nommé [sequelize](https://sequelize.org/docs/v6/core-concepts/model-querying-basics/) qui nous permet en backend de ne pas directement ecrire du sql mais d'imposer une couche qui sera traduite tout d'abord en language sql avant d'effectuer des requête dans la base de données ce qui nous permet de ne pas directement ecrire du sql et donc assure un protection contre des injections.
+
+Une autre façon de d'assurer un protection contre un telle attaque est une revus approfondie du code pour vérifier si les requêtes sont effectuées vers la db et retourne des messages d'erreur pas trop verbeux.
+
+- Broken authentification:
+
+Un Attaque Bruteforce : Afin de contrer cette attaque, on a une première vérification des mots de passe côté frontend pour voir s'ils répondent aux critères exigés puis une seconde vérification côté backend pour renforcer au mieux et eviter le cas où l'attaquant réussi à passer le premier niveau de vérification
+
+Détournement de session : Afin de contrer cette attaque, un délai d'expiration de session est mis en place grâce au token. Lorsqu'un utilsateur se connecte, il a un token jwt à sa disposition qui représente sa session et ce token hashé à partir d'un phrase à une durée de vie de 24h dans le cas où l'utilisateur se déconnecte, le jeton devient directement invalide
+
+Mauvaise configuration CORS : Par défaut l'accès aux ressources est refuser sauf celles qui sont publiques (les voitures) et donc on essaie au mieux de prendre en compte les erreurs CORS lors du developpement de l'application.
+
+- Server XSS (Cross Site Scripting)
+
+Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs grâce à la bibliothèque [express-validator](https://express-validator.github.io/docs/) afin de n'autoriser qu'une certaine longueur de caractère ou encore de rendre obligatoire certains champs.
+
+[source](https://geekflare.com/fr/web-backend-security-risk/)
 ### Frontend (Aymar):
 
 ### Serveur web (Michaël): 
