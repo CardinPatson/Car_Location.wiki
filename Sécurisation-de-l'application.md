@@ -66,6 +66,9 @@ Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui son
 ### Frontend (Aymar):
 
 - Injection CSS: 
+* Dans notre site web, vu qu'on peut voir les données et le code CSS utilise sur le site, il peut y avoir injection de code CSS arbitrairement Ce risque peut se produire sur une échelle de 1 à 5 (5/5)
+* Impact
+
 
 - XSS: 
 
