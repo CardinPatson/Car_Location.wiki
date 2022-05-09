@@ -39,7 +39,7 @@ configuration:
 
 Ci joint le fichier de configuration pour la base de données: 
 
-````
+```
 # Database administrative login by Unix domain socket
 local   all             postgres                                peer
 # TYPE  DATABASE        USER            ADDRESS                 METHOD
