@@ -2,6 +2,26 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+## Méthodologie globale et Technologie:
+
+### Test intégration
+Le premier type de test mis en place pour notre application est le test d'intégration visant à tester chacune des routes déclencheur de requête de notre application. Pour ce type de test on a utilisé 02 outils : 
+
+- [Mocha/Chai](https://github.com/CardinPatson/Car_Location/tree/master/backend/test) qui nous à permet de rédiger directement des tests depuis notre application afin de l'automatiser via l'outil Github Action.
+[Mocha/Chai](https://mochajs.org/#getting-started) sont des librairies très célèbre utilisé depuis longtemps pour les tests d'application nodejs leurs performance vient du leur facilité de compréhension et la simplicité dans la rédaction des tests les plus complexe. Une de leur puissance est l'automatisation. Les test rédigés avec ces librairies s'adaptent parfaitement au outil qui permettent d'automatiser le testing d'application.
+
+- [Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)  Outil très puissant et efficace qui nous permettait de tester nos différentes routes au cours du developpement de l'application. Les tests sur postman sont facile à mettre en place mais la complexité vient lors de l'automatisation du processus. Il est complexe de relier les tests effectués sur postman au outil d'automatisation en ligne.
+
+Un troisième outil qui à aussi été utilisé est [thunder client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) qui utilise la même stratégie de testing de postman mais reste intégré au logiciel vscode.
+
+### Tests end to end
+Le second type de test implémenté est le test end to end visant à tester chacun de nos composants côté frontend. La bibliothèque utilisée pour la rédaction de ces tests est [react-testing-library] 
+
+Etant donnée que notre frontend est écrit en react, l'outil est directement intégré et nous permet de faire des tests qui ne peuvent pas ce faire manuellement. C'est l'outil le mieux adapté pour tester nos composants réact bien que la rédaction des tests avec celui reste assez complexe car l'application est lié avec la bibliothèque rédux.
+
+Les tests sont effectués directement dans les dossiers où se trouvent nos composants et sont encore en cours de developpement.
+
+ 
 <!---
 [A indiquer :
 - le nombre de test,
@@ -269,11 +289,13 @@ Test de la route GET `http://localhost:3001/api/cars`:
 Test de la route GET `http://localhost:3001/api/orders` avec des query.
 
 [Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/orders.test.js) pour les test avec mocha et chai
-[Lien]() pour les tests postman
+[Lien](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-2d65ad73-1f9a-42a6-9d94-1052c141c9ec) pour les tests postman
 
 Bilan des Tests
 
-Pour ce qui est du bilan, des tests ont tout d'abord été effectué sur postman puis à l'aide de la bibliothèque mocha et chai afin d'automatiser le processus de tests avec l'outil github action.  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeur de retour de cette route : 
+Pour ce qui est du bilan, des tests ont tout d'abord été effectué sur postman puis à l'aide de la bibliothèque mocha et chai afin d'automatiser le processus de tests avec l'outil github action.  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeurs de retour de cette route. Bien évidemment afin de sécuriser au mieux les requêtes des tests supplémentaires peuvent encore être implémentés:
+
+Les différents cas de figure qui ont été testé sont listé ci-dessous : 
 
 - Cas où le filtre est appliqué correctement: 2 cas de filtre ont été appliqué et tous les deux sont passé.
 
@@ -317,8 +339,8 @@ Afin de vérifier la récupération des voitures sur base de la plage horaire, L
 Les tests destinés à passer : Ceux ci recoivent des valeurs qui sont cohérentes et qui existent dans la base de données et en sortie on doit recevoir non seulement un réponse 200 mais aussi l'ensemble des voitures filtrées sur les valeurs d'input 
 | Input data | Output status | Output data |
 |:--|:--:|:--|
-| startDate: "2022-05-04", <br> startTime: "12:00", <br> endDate: "2022-05-15", <br> endTime: "08:00" | 200 |{ <br> name: "okooo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; <br> { <br> name: "merco", <br> price: 150, <br> brand: "mercedes", <br> model: "1996", <br> color: "rouge", <br> doors: 5, <br> bootSize: 143, <br> type: "sportf", <br> energy: "Essence", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 4, <br> airConditioning: true,description: "belle voiture" <br> };|
-| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> name: "okoo", <br> price: 500, <br> brand: "mercedes", <br> model: "1996", <br> color: "okooo", <br> doors: 5, <br> bootSize: 140, <br> type: "okooo", <br> energy: "okooo", <br> isAutomatic: true, <br> isAvailable: true, <br> passengers: 5, <br> airConditioning: true,description: "okooo" <br> }; |
+| startDate: "2022-05-04", <br> startTime: "12:00", <br> endDate: "2022-05-15", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; <br> { <br> id: 2, <br> car_id: 2,<br> user_id: 1, <br> date_order: "2022-0-31T12:00:00.000Z" <br> departure_date: "2022-05-04T13:00:00.000Z", <br> return_date: "2022-05-15T08:00:00.000Z", <br> total_price: 7600, <br> };|
+| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; |
 
 
 [Tableau de valeurs input/output utilisés pour chaque test]
