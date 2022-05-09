@@ -75,7 +75,9 @@ Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui son
 L'impact de ce type de vulnérabilité varie en fonction de la charge utile CSS fournie. Cela peut conduire à des scripts intersites ou à une exfiltration de données.<br>
 <b>source</b>: [Lien](https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/11-Client_Side_Testing/05-Testing_for_CSS_Injection) 
 
-#### XSS: 
+#### XSS: Vu que le XSS est attaque quand le code malveillant dans des sites Web par ailleurs fiables, Ce risque peut se produire sur une échelle de 1 à 5 (4/5)
+* Impact:
+Les comptes d'utilisateurs peuvent être hacké et piraté, les informations d'identification peuvent être volées, des données sensibles peuvent être exfiltrées et, l'accès des ordinateurs clients peut être obtenu.
 
 #### CSRF: 
 
