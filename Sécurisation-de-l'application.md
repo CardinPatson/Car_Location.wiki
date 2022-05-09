@@ -113,6 +113,16 @@ Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur W
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ### Base de données (Rachid):
+-   Le port de la DB ne doit pas être exposé à internet:
+    Rendre la base de données accessible uniquement par l'API.
+
+-   Pas de mots de passes en clair dans le GitHub : Utiliser des fichiers .env pour les garder secrets.
+-   Changer les mots de passe par défaut : Créer un nouvel utilisateur et lui attribuer un mot de passe difficile.
+
+-   DDoS:
+Limiter le nombre de requête.
+
+-   Chiffrer les données
 
 ### Backend (Patson):
 
