@@ -1,357 +1,215 @@
-# Stratégie de testing
-<!---
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
---->
-## Méthodologie globale et Technologie:
+# Analyse de la sécurité
 
-### Test intégration
-Le premier type de test mis en place pour notre application est le test d'intégration visant à tester chacune des routes déclencheur de requête de notre application. Pour ce type de test on a utilisé 02 outils : 
-
-- [Mocha/Chai](https://github.com/CardinPatson/Car_Location/tree/master/backend/test) qui nous à permet de rédiger directement des tests depuis notre application afin de l'automatiser via l'outil Github Action.
-[Mocha/Chai](https://mochajs.org/#getting-started) sont des librairies très célèbre utilisé depuis longtemps pour les tests d'application nodejs leurs performance vient du leur facilité de compréhension et la simplicité dans la rédaction des tests les plus complexe. Une de leur puissance est l'automatisation. Les test rédigés avec ces librairies s'adaptent parfaitement au outil qui permettent d'automatiser le testing d'application.
-
-- [Postman](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)  Outil très puissant et efficace qui nous permettait de tester nos différentes routes au cours du developpement de l'application. Les tests sur postman sont facile à mettre en place mais la complexité vient lors de l'automatisation du processus. Il est complexe de relier les tests effectués sur postman au outil d'automatisation en ligne.
-
-Un troisième outil qui a aussi été utilisé est [thunder client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) qui utilise la même stratégie de testing de postman mais reste intégré au logiciel vscode.
-
-### Tests end to end
-Le second type de test implémenté est le test end to end visant à tester chacun de nos composants côté frontend. La bibliothèque utilisée pour la rédaction de ces tests est [react-testing-library] 
-
-Etant donnée que notre frontend est écrit en react, l'outil est directement intégré et nous permet de faire des tests qui ne peuvent pas ce faire manuellement. C'est l'outil le mieux adapté pour tester nos composants réact bien que la rédaction des tests avec celui reste assez complexe car l'application est lié avec la bibliothèque rédux.
-
-Les tests sont effectués directement dans les dossiers où se trouvent nos composants et sont encore en cours de developpement.
-
- 
-<!---
-[A indiquer :
-- le nombre de test,
-- la méthodologie pour le choix des valeurs d'input,
-- les tableaux input/output utilisés pour construire les tests
-- si possible la couverture des tests concernés.
-- Le lien vers le code des tests en question
-]
-
-Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
-
-### Choix des valeur d'input
-
-### Tableaux input/oput utilisés pour la construction des tests
-
-### Couverture des tests
-
-### Lien vers le code des tests en question
-
---->
-# Présentation des test
-
-## Présentation Test d'intégration
-### Nombre de test
-
-Nous disposons pour l'instant de 22 tests d'intégration pour les différentes routes en backend : `/api/users`, `/api/orders` , `/api/cars`. Les tests sont répertoriés dans le dossier [test](https://github.com/CardinPatson/Car_Location/tree/master/backend/test) qui se trouve dans le dossier backend. 
-
-Les tests s'effectue de la façon suivante:
-
-1. Nous rédigeons tout d'abord les tests a l'aide des modules [Mochajs](https://mochajs.org/), [chai](https://www.chaijs.com/) et [supertest](https://www.npmjs.com/package/supertest). 
-
-Cette [article](https://medium.com/nowports-tech/expressjs-and-sequelize-application-tested-with-mocha-chai-supertest-migrations-and-seeds-d306a8ee4add) de Sebastián Pérez Etchandy nous a servi de base pour la mise en place de ceux-ci.
-
-2. Dans un fichier .yml nous créons un base de données de test à chaque fois que l'on lance la commande `npm run test`, 
-
-Grâce au [seeders](https://github.com/CardinPatson/Car_Location/tree/master/backend/database/seeders/test) on insère des données temporaires à l'intérieur de celle-ci. ces données seront utilisés pour effectuer certains tests qui nécessitent des données au préalale.
-<!---
-Premièrement nous utilisons Postman pour effectuer des tests d'intégration sur les routes du Backend.
-
-Voici l'interface Postman avec les routes que nous testons:
-
-![image](https://user-images.githubusercontent.com/71372371/166101993-6b455c8a-b9e7-4800-8192-7efca7aa5456.png)
-
---->
-
-### Choix des valeurs d'input
-
-Comme repris tout en haut la base de données de test est popularisé bien avant le lancement donc:
-
-1. Nous vérifions les requêtes GET sur base des données que contient déjà la base de données de test mais aussi des données que l'on insère lors des tests
-
-[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/cars.test.js) vers le code dest tests en question
-- Exemple : Pour une requête sur la route `GET /api/cars`
-
-On va s'assurer que notre reponse contient bien l'objet shouldGetCars qui est déjà au préalable dans le db de test
-```js
-const shouldGetCars = {
-	id: 3,
-	name: "okooo",
-	price: 500,
-	brand_id: 2,
-	color: "okooo",
-	doors: 5,
-	boot_size: 140,
-	type: "okooo",
-	energy: "okooo",
-	is_automatic: true,
-	air_conditioning: true,
-	is_available: true,
-	passengers: 5,
-	description: "okooo",
-	number_plate: null,
-	year: null,
-	mileage: null,
-	cars_brands: { id: 2, brand: "mercedes", model: "1996" },
-};
-
-describe("GET /api/cars/images", async () => {
-	it("Should return all cars images", async () => {
-		const response = await request(server).get(`/api/cars/images`);
-		expect(response.status).to.equal(200);
-		expect(response.body).to.deep.include(shouldGetCarsImages);
-	});
-});
-```
-
-2. pour une requête GET qui nécessite des paramètres on s'assure que les paramètres qu'on passe correspond bien à ce que doit recevoir le controlleur qui effectue la requête dans le code.
-
-[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/orders.test.js) vers le code des tests en question
-- Exemple : Un requête de filtre vers la route /api/orders ou la on à choisis des valeurs d'input en fonction de ce que contient déjà la base de données
-
-```js
-describe("GET /api/orders", async () => {
-       it("Should return orders filter on date", async () => {
-		//Try to insert parameters
-		const shouldFilterOrders = {
-			startDate: "2022-04-30",
-			startTime: "12:00",
-			endDate: "2022-05-10",
-			endTime: "08:00",
-		};
-		const response = await request(server)
-			.get("/api/orders/")
-			.query(shouldFilterOrders);
-		expect(response.status).to.equal(200);
-		expect(response.body.orders).to.deep.include(shouldGetOrders1);
-	});
-});
-```
-
-3. Nous vérifions des requêtes POST en envoyant dans le corps de la requête les éléments dont chaque controlleurs à besoin soit pour bien effectué une insertion soit pour retourner une erreur bien précise
-
-[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/admin.test.js) vers le code des tests en question 
-- Exemple : Une requête pour insérer un administrateur dans la base de données sur la route `/api/admins` cette route nécessite non seulement la présence d'un admin dans la db de test mais aussi que l'utilisateur en question soit dans la table des utilisateurs
-
-```js
-describe("POST /api/admins", async () => {
-	it("Should add admin", async () => {
-		const response = await request(server)
-			.post("/api/admins")
-			.send({
-				emailAdmin: "test.toto@gmail.com",
-				emailUser: "test.titi@gmail.com",
-				passwordAdmin: "Toto1234",
-			})
-			.set(
-				"Authorization",
-				`Bearer ${jwt.sign(
-					{ user: "test.toto@gmail.com" },
-					"SHORT_HASH_PHRASE",
-					{
-						expiresIn: "24h",
-					}
-				)}`
-			);
-		expect(response.status).to.equal(200);
-		expect(response.body).to.deep.include({
-			result: "Le nouvel administrateur à bien été enregistré",
-		});
-	});
-});
-```
-
-### les tableaux input/output utilisés pour construire les tests
-
-1. GET /api/cars
-
-| Input data | Output status | Output data |
-|:--|:--:|:--|
-| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1,<br> car_id: 1,<br> user_id: 1,<br> date_order: "2022-04-30T12:00:00.000Z",<br> departure_date: "2022-05-05T13:00:00.000Z",<br> return_date: "2022-05-10T08:00:00.000Z",<br> total_price: 800<br> }; |
-| startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
+## Biens à protéger
 
 <!---
-### Couverture des tests
+[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.]
 --->
-## ## Présentation Test end to end
+
+Nous avons découpé notre site en 4 composantes principales:
+
+1. La base de données
+
+C'est elle qui nous permet de stocker les données non seulement des utilisateurs mais aussi de toutes les ressources nécessaires au bon fonctionnement du site web. Elle ne doit pas être accessible d'une quelconque façon depuis l'extérieur et doit donc être le plus sécurisé et le plus confidentiel possible car le site dépend des données qu'elles contient.
+
+2. Le backend qui, grâce à l'api , effectue les requêtes vers la base de données.
+
+C'est elle qui est en contact direct avec notre base de données. Une attaque réussite sur le backend causerais beaucoup de dégât et pourra éventuellement donner un accès au ressource de la base de données. Cette partie du site n'est pas visible par les utilisateurs et c'est elle qui va contenir le maximum de vérification possible pour les entrées et sorties des utilisateurs
+
+3. Le frontend qui offre un visuel au client et permet de récupérer les informations qu'il fournit.
+
+4. Le serveur web qui va héberger le site web à proprement dis (back et front).
+
+## Risques
 
 <!---
-Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
+[Pour chaque élément, indiquez :
+  - quelles menaces risquent de l'impacter,
+  - avec quelle probabilité
+  - et quel impact de l'attaque qui résulterait de cette menace.
 --->
 
-### Nombre de test
+Classez ces menaces en fonction du risque.]
 
+### Base de données (Rachid):
 
-Nous disposons pour l'instant de 4 tests end to end visant à éprouver les différentes parties de l'interface utilisateur. Les tests sont répertoriés dans le même dossier où se trouve dans le composant à tester suivie de .test à la fin [exemple](https://github.com/CardinPatson/Car_Location/tree/test_front/frontend/src/components/admin).
+-   Le port de la DB ne doit pas être exposé à internet:
+    Rendre la base de données accessible uniquement par l'API.
 
-Pour ce qui est de la technologie on à choisie d'uitliser [React testing library](https://testing-library.com/docs/react-testing-library/intro/) car vu qu'on utilise la bibliothèque react comme technologie en frontend, il est le plus adapté pour tester le plus efficacement nos composants réact en fournissant des tests internes pour certaines parties de l'application qui ne peuvent pas être testé manuellement.
+-   Pas de mots de passes en clair dans le GitHub.
+-   Changer les mots de passe par défaut.
 
-### Choix des valeur d'input
+-   DDoS:
+    Une attaque par déni de service distribué, est un type de cyber attaque qui tente de rendre un site Web ou une ressource réseau indisponible en le saturant de trafic malveillant afin de l'empêcher de fonctionner. l'attaquant submerge sa cible avec du trafic Internet indésirable, si bien que le trafic normal ne peut pas atteindre sa destination.
 
-Pour ce qui est des choix des valeurs en input on essaie d'envoyer simuler l'envoie de données qu'on recoit depuis le backend afin de savoir si la construction des composants s'éffectue correctement.
+-   Chiffrer les données
+    Les données de celui-ci seront cryptées de sorte que dans le pire des cas, même si un attaquant met la main sur notre base de données, il ne sera pas en mesure d'exploiter ses données.
 
+Surcharger les ressources d’une base de données afin de faire tomber le serveur
 
+Risque : Extorsion des données, plantage de serveur
 
-### Tableaux input/oput utilisés pour la construction des tests
+### Backend (Patson):
 
-### Couverture des tests
+-   Injections flaws ou SQL:
+    Etant donnée que nous utilisons comme base de données postgresql nos requêtes depuis le backend vers la base de donnée se font grâce aux language sql. Et donc des injection sql vers notre backend ne sont pas évitable.
 
-### Lien vers le code des tests en question
+La probabilté de réussite d'une injection sql vers notre backend est de 1 sur une echelle de 1 à 5. S'il advenait qu'un telle attaque réussissent cela conduirait à une extorsion des données utilisateurs en backend ou bien même un contrôle totale sur le site web
 
-## Tests d'intégration : Bilan
+-   Broken authentification:
 
-<!---
-[A indiquer :
-- le nombre de test,
-- la méthodologie pour le choix des valeurs d'input,
-- les tableaux input/output utilisés pour construire les tests
-- si possible la couverture des tests concernés.
-- Le lien vers le code des tests en question
-]
+Un mauvaise mise en oeuvre des politiques de sécurité peuvent conduire à un controle totale du site. Elle se produit généralement via:
 
-Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
+Un Attaque Bruteforce : Lorsque l'application autorise les mots de passe faible pour l'utilisateur ou l'administrateur. La probabilité de réusssite d'une telle attaque sur notre site est de 1 sur une echelle de 1 à 5. Se référer au [contre-mesure](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté. Car la réussite d'un telle attaque donnera à l'attaquant un accès non autorisé au site.
 
-### Nombre de test
+Un Détournement de session : Lorsque l'application expose l'id de session ou que cet id de session à une durée de vie illimité. La probabilité de réussite d'un telle attaque sur notre site est de 1.5 sur une echelle de 1 à 5. Se référer au [contre-mesure](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté. La réussite d'une telle attaque donnera accès à l'attaquant à la session d'un utilisateur et à ses informations personnelles.
 
-### Choix des valeur d'input
+Mauvaise configuration CORS qui autorise l'accès non autorisé à l'API. La probabilité de réussie d'une telle attaque sur notre site est de 2 sur une echelle de 1 à 5 La réussite d'un telle attaque donnera accès à l'attaquant au donnée dans la db.
 
-### Tableaux input/oput utilisés pour la construction des tests
+-   Server XSS (Cross Site Scripting)
 
-### Couverture des tests
+Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui sont rendus par le navigateur de ceux ci. La réussite d'une telle attaque donnera accès à l'attaquant aux informations personnelles de l'utilsateur en question. La probabilité de réussite d'une telle attaque est de 1.5 sur 5. voir les [contres mesures](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté
 
-### Lien vers le code des tests en question
+### Frontend (Aymar):
 
---->
+-   Injection CSS:
 
-## Bilan général des tests
+-   XSS:
 
-[Analyse de la qualité de la validation du projet]
+-   CSRF:
 
-# Tests individuels
+### Serveur web (Michaël):
 
-## Michaël - US02 Ajouter des voitures
+**sécuration des données:**
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+<ul>
+<li>
+Nos données vont passer en clair dans les réseaux car elle ne seront pas cryptées (à par le mot de passe qui lui est déjà crypté par le code).
+Cette situation à de grande chance d'arriver, car juste avec wireshark on pourrait voler des données (5/5 en chance).
+</li>
+<li>
+<b>Impact:</b> <br>
+Un vol de données grâce à cette technique aurait un gros impacte sur notre site, car ça toucherai à la vie privée de nos client. Il est donc impératif de mettre en place l'HTTPS pour régler ce problème.
 
-Pour l'API et ses routes, nous avons utilisé Postman pour les tester.
-En testant les différentes routes, j'essaye de couvrir le plus de cas possible.
-La route `http://localhost:3001/api/cars` présente un cas plus particulier car il faut aussi vérifier les données quelle renvoie.
+</li>
+</ul>
 
-[Lien vers le code de test produit par l'étudiant]
+**DoS/DDoS:**
 
-### Tests effectués
+<ul>
+<li>
+Le DoS est une pratique très répendue qui conciste à connecter un très grand nombre de fois avec un grand nombre d'appareils sur un même serveur. Cette pratique résulte à un crash du serveur qui ne peut pas recevoir autant de requêtes à la fois.
+Cette situation à des chances d'arriver (3/5 en chance).
+</li>
+<li>
+<b>Impact:</b> <br>
+Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur Web et donc arrêter la diffusion de notre site. Cela aurait un énorme impacte coté responsable du site.
 
-Test de la route POST `http://localhost:3001/api/cars`:
+</li>
+</ul>
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-e9022720-6a6b-40c7-bc42-d339dd61aaf2)
+## Contre-mesures
 
-Test de la route POST `http://localhost:3001/api/car/1/images`:
+[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-782ed901-e256-4576-8e90-52a75550abed)
+### Base de données (Rachid):
 
-[Tableau de valeurs input/output utilisés pour chaque test]
+### Backend (Patson):
 
-[Tableau de valeurs input/output utilisés pour chaque test]
+-   Injection flaws ou sql
 
-| Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
-| `{ "brand": "Renault", "model": "Clio", "year": "2015", "price": "12000", "description": "Coupe", "color": "Blanc", "seats": "5", "doors": "5", "transmission": "Manuelle", "fuel": "Essence", "mileage": "100", "available": "true", "location": "Paris", "images": [ "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg", "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg" ] }` |      201      | `{ "id": 20 }` |
+Afin de combler au mieux cette faille on à opter pour un ORM nommé [sequelize](https://sequelize.org/docs/v6/core-concepts/model-querying-basics/) qui nous permet en backend de ne pas directement ecrire du sql mais d'imposer une couche qui sera traduite tout d'abord en language sql avant d'effectuer des requête dans la base de données ce qui nous permet de ne pas directement ecrire du sql et donc assure un protection contre des injections.
 
-## Rachid US-01 Afficher les voitures
+Une autre façon de d'assurer un protection contre un telle attaque est une revus approfondie du code pour vérifier si les requêtes sont effectuées vers la db et retourne des messages d'erreur pas trop verbeux.
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+-   Broken authentification:
 
-### Tests effectués
+Un Attaque Bruteforce : Afin de contrer cette attaque, on a une première vérification des mots de passe côté frontend pour voir s'ils répondent aux critères exigés puis une seconde vérification côté backend pour renforcer au mieux et eviter le cas où l'attaquant réussi à passer le premier niveau de vérification
 
-Test de la route GET `http://localhost:3001/api/cars`:
+Détournement de session : Afin de contrer cette attaque, un délai d'expiration de session est mis en place grâce au token. Lorsqu'un utilsateur se connecte, il a un token jwt à sa disposition qui représente sa session et ce token hashé à partir d'un phrase à une durée de vie de 24h dans le cas où l'utilisateur se déconnecte, le jeton devient directement invalide
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)
+Mauvaise configuration CORS : Par défaut l'accès aux ressources est refuser sauf celles qui sont publiques (les voitures) et donc on essaie au mieux de prendre en compte les erreurs CORS lors du developpement de l'application.
 
-[Tableau de valeurs input/output utilisés pour chaque test]
+-   Server XSS (Cross Site Scripting)
 
-| Input data | Output status | Output data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| :--------- | :-----------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| /          |      200      | <code>[ { "id": 2, "name": "RS3_Gris-Nardo", "price": 100, "brand_id": 2, "color": "Gris Nardo", "doors": 5, "boot_size": 143, "type": "Sportive", "energy": "Essence", "is_automatic": true, "air_conditioning": true, "is_available": true, "passengers": 5, "description": "hello", "number_plate": null, "year": null, "mileage": null, "cars_brands": { "id": 2, "brand": "Audi", "model": "RS 3" } }, { "id": 1, "name": "test50", "price": 50, "brand_id": 7, "color": "test50", "doors": 5, "boot_size": 50, "type": "test50", "energy": "test50", "is_automatic": true, "air_conditioning": true, "is_available": true, "passengers": 5, "description": "testsss50", "number_plate": null, "year": null, "mileage": null, "cars_brands": { "id": 7, "brand": "test50", "model": "test50" } } ]</code> |
+Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs grâce à la bibliothèque [express-validator](https://express-validator.github.io/docs/) afin de n'autoriser qu'une certaine longueur de caractère ou encore de rendre obligatoire certains champs.
 
-## Aymar US06 Choisir la marque de la voiture
+[source](https://geekflare.com/fr/web-backend-security-risk/)
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+### Frontend (Aymar):
 
-### Tests effectués
+### Serveur web (Michaël):
 
-[Tableau de valeurs input/output utilisés pour chaque test]
+1. Mise en place de l'HTTPS pour crypter les données.
 
-## Patson US05 Choisir la plage horaire de location
+2. Mise en place d'un système qui propose un nombre limité de connections par minute.
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+## Suivi de la sécurisation
 
-### Tests effectués
+[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
-Test de la route GET `http://localhost:3001/api/orders` avec des query.
+# Validation de la sécurité
 
-[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/orders.test.js) pour les test avec mocha et chai
-[Lien](https://www.postman.com/car-rental-504589/workspace/34b4c5ce-08fe-4f04-8b99-5eae395c27f9/request/19175256-2d65ad73-1f9a-42a6-9d94-1052c141c9ec) pour les tests postman
+[Avez-vous utilisé des outils de vérification de la sécurité de votre application? Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ]
 
-Bilan des Tests
+Voici les outils qui sont/serons utilisé pour valider la sécurisation de notre site:
 
-Pour ce qui est du bilan, des tests ont tout d'abord été effectué sur postman puis à l'aide de la bibliothèque mocha et chai afin d'automatiser le processus de tests avec l'outil github action.  L'ensemble des tests effectués sur la route /api/orders ont été rédigés afin d'éprouver les différents valeurs de retour de cette route. Bien évidemment afin de sécuriser au mieux les requêtes des tests supplémentaires peuvent encore être implémentés:
+-   Zed Attack Proxy
 
-Les différents cas de figure qui ont été testé sont listé ci-dessous : 
+-   Immuniweb
 
-- Cas où le filtre est appliqué correctement: 2 cas de filtre ont été appliqué et tous les deux sont passé.
+-   Web cookies Scanner
 
-Exemple : 
-```js
-it("Should return orders filter on date", async () => {
-		//Try to insert parameters
-		const shouldFilterOrders = {
-			startDate: "2022-04-30",
-			startTime: "12:00",
-			endDate: "2022-05-10",
-			endTime: "08:00",
-		};
-		const response = await request(server)
-			.get("/api/orders/")
-			.query(shouldFilterOrders);
-		expect(response.status).to.equal(200);
-		expect(response.body.orders).to.deep.include(shouldGetOrders1);
-	});
-```
-- Cas où le filtre est mal appliqué du a un mauvais intervalle : 1 cas de filtre a été appliqué et l'erreur correpondante est retourné.
-exemple : 
+-   HostedScan
 
-```js
-it("Should return 404 due to wrong car", async () => {
-		const response = await request(server)
-			.post("/api/orders")
-			.send(shouldNotAddOrders);
-		expect(response.status).to.equal(404);
-		expect(response.body).to.deep.include({
-			message: "Car not found",
-		});
-	});
-```
+-   https://wapiti-scanner.github.io
 
-En tout on a 3 tests pour la route /api/orders avec des paramètres de filtre et les 3 sont passé correctement avec un taux de couverture sur la route pour cette route de 83%. 
+# Cadre légal
 
-Valeur d'input et résultat attendu
-Afin de vérifier la récupération des voitures sur base de la plage horaire, Les tests pour cette partie de l'application sont divisé en 3 parties : 
+## Contraintes légales
 
-Les tests destinés à passer : Ceux ci recoivent des valeurs qui sont cohérentes et qui existent dans la base de données et en sortie on doit recevoir non seulement un réponse 200 mais aussi l'ensemble des voitures filtrées sur les valeurs d'input 
-| Input data | Output status | Output data |
-|:--|:--:|:--|
-| startDate: "2022-05-04", <br> startTime: "12:00", <br> endDate: "2022-05-15", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; <br> { <br> id: 2, <br> car_id: 2,<br> user_id: 1, <br> date_order: "2022-0-31T12:00:00.000Z" <br> departure_date: "2022-05-04T13:00:00.000Z", <br> return_date: "2022-05-15T08:00:00.000Z", <br> total_price: 7600, <br> };|
-| startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; |
+[Présentation des contraintes légales s'appliquant à votre application]
 
+### RGPD
 
-[Tableau de valeurs input/output utilisés pour chaque test]
-| Input data | Output status | Output data |
-|:--|:--:|:--|
-| startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
+Une des contraintes la plus importante en Europe est le RGPD (Règlement général sur la protection des données).
+
+Le RGPD applique des lois concernants l'utilisation des données privées des utilisateurs d'un site ou d'un service web. Elle a été adoptée en 2016 et est appliquée depuis 2018 pour tous site européen et touche également les sites hors-europe avec des clients européens.
+
+Les 3 principales règles sont:
+
+1. Les sites web ne peuvent collecter que les données personnelles utiles à leurs activités professionnelles.
+2. Le client doit être informé que ces dites données sont collectées et il doit être en accord avec ce fait.
+3. Il faut aussi mettre en place une reconaissance d'un droit à l'oubli. Effectivement, l'utilisateur doit pouvoir retirer ses données personnelles des bases de données en cas d'atteinte à la vie privée.
+
+### Qu'est ce qu'une donnée personnelle ?
+
+C'est une information qui peut identifier une personne de deux manière:
+
+-   Directement, comme un nom, une adresse ou un numéro de téléphone.
+
+-   Indirectement, comme un produit qui est consommé, un hobby, etc.
+
+Certaines données sont sensibles car elles peuvent amener à des préjugés (religion, opinion politique, etc) et c'est pourquoi il faut un accord de la part de l'utilisateur.
+
+https://www.numerama.com/politique/329191-rgpd-tout-savoir-sur-le-reglement-sur-la-protection-des-donnees-si-vous-etes-un-internaute.html#:~:text=Le%20Règlement%20général%20sur%20la%20protection%20des%20données%20(RGPD%20ou,des%20services%20et%20des%20produits.
+
+### Autres contraintes relatives aux sites web dans le monde:
+
+Un site web représentant une entreprise doit obligatoirement préciser:
+
+1. Son nom
+2. Son adresse géographique
+3. Ses coordonnées de contact directes
+4. Son numéro d'entreprise et son numéro de TVA
+5. Les codes de conduite auxquels l'entreprise est éventuellement soumise
+
+https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-belgique
+
+## Mise en oeuvre de ces contraintes
+
+[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+
+# Bilan
+
+[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
