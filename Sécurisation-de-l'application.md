@@ -114,7 +114,7 @@ Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur W
 
 ### Base de données (Rachid):
 -   Le port de la DB ne doit pas être exposé à internet:
-    Rendre la base de données accessible uniquement par l'API.
+    La base de données est uniquement accessible par le back-end, donc il faut modifier le fichier de configuration de postgres : `/etc/postgresql/12/main/pg_hba.conf` pour qu'elle écoute uniquement sur l'adresse IP du back-end.
 
 -   Pas de mots de passes en clair dans le GitHub : Utiliser des fichiers .env pour les garder secrets.
 -   Changer les mots de passe par défaut : Créer un nouvel utilisateur et lui attribuer un mot de passe difficile.
