@@ -46,17 +46,15 @@ La probabilté de réussite d'une injection sql vers notre backend est de 1 sur 
 
 Un mauvaise mise en oeuvre des politiques de sécurité peuvent conduire à un controle totale du site. Elle se produit généralement via: 
 
-Un Attaque Bruteforce : Lorsque l'application autorise les mots de passe faible pour l'utilisateur ou l'administrateur. La probabilité de réusssite d'une telle attaque sur notre site est de 1 sur une echelle de 1 à 5. Se référer au [contre-mesure]() adopté. Car la réussite d'un telle attaque donnera à l'attaquant un accès non autorisé au site. 
+Un Attaque Bruteforce : Lorsque l'application autorise les mots de passe faible pour l'utilisateur ou l'administrateur. La probabilité de réusssite d'une telle attaque sur notre site est de 1 sur une echelle de 1 à 5. Se référer au [contre-mesure](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté. Car la réussite d'un telle attaque donnera à l'attaquant un accès non autorisé au site. 
 
-Un Détournement de session : Lorsque l'application expose l'id de session ou que cet id de session à une durée de vie illimité. La probabilité de réussite d'un telle attaque sur notre site est de 1.5 sur une echelle de 1 à 5. Se référer au [contre-mesure]() adopté. La réussite d'une telle attaque donnera accès à l'attaquant à la session d'un utilisateur et à ses informations personnelles.
+Un Détournement de session : Lorsque l'application expose l'id de session ou que cet id de session à une durée de vie illimité. La probabilité de réussite d'un telle attaque sur notre site est de 1.5 sur une echelle de 1 à 5. Se référer au [contre-mesure](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté. La réussite d'une telle attaque donnera accès à l'attaquant à la session d'un utilisateur et à ses informations personnelles.
 
 Mauvaise configuration CORS qui autorise l'accès non autorisé à l'API. La probabilité de réussie d'une telle attaque sur notre site est de 2 sur une echelle de 1 à 5 La réussite d'un telle attaque donnera accès à l'attaquant au donnée dans la db.
 
 - Server XSS (Cross Site Scripting)
 
-Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui sont rendus par le navigateur de ceux ci. La réussite d'une telle attaque donnera accès à l'attaquant aux informations personnelles de l'utilsateur en question. La probabilité de réussite d'une telle attaque est de 1.5 sur 5. voir les [contres mesures]() adopté
-
-
+Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui sont rendus par le navigateur de ceux ci. La réussite d'une telle attaque donnera accès à l'attaquant aux informations personnelles de l'utilsateur en question. La probabilité de réussite d'une telle attaque est de 1.5 sur 5. voir les [contres mesures](https://github.com/CardinPatson/Car_Location/wiki/S%C3%A9curisation-de-l'application#backend-patson-1) adopté
 
 ### Frontend (Aymar):
 
