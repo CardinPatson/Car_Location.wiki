@@ -8,6 +8,47 @@ Comme on peut le voir firebase implémente directement l'https au niveau de notr
 
 L'hébergement du site est gratuit tant que la taille de notre application ne dépasse pas la limite qu'ils imposent. Ils nous garantie ainsi l'accéssibilté peut importe la localisation et implémente des métriques qui nous permet de surveiller le traffic sur notre site. 
 
+# Configuration du serveur
+
+Shéma explicatif de la configuration du serveur
+
+![securisation](https://user-images.githubusercontent.com/74672498/167414248-5b76d699-d6d2-4d7c-bdb9-073566b28177.png)
+
+
+## FrontEnd
+
+Pour la configuration du serveur d'hébergement du frontend il est totalement controlé par le site firebase hosting. 
+
+On transmet juste les fichiers de building ainsi que les images et ressources nécessaires au fonctionnement dans la partie hosting de firebase et à chaque mise à jour il remplace les fichiers de build par les fichiers mis à jour.
+
+![firebase_deploiement](https://user-images.githubusercontent.com/74672498/167405036-419c6786-33cc-4b9d-899e-f54eb713bc1a.png)
+
+## backEnd 
+
+Pour ce qui est de l'hébergement de la partie backend de l'application on utilise un VPS accessible sur une adresse IP. le frontEnd fait appel à la partie backend via l'ip du VPS sur un port spécifique. Le BackEnd contacte la base de données via aussi l'ip du VPS sur le port de postgres
+
+configuration: 
+
+1. Faire un pull de la branche master à chaque mise à jour de l'application (push / pull request)
+
+2. Le serveur est automatiquement mis à jour via nodemon :
+ 
+`nodemon server` 
+
+- Sécurité base de données: Dans la configuration de la base de données, on autorise que l'ip du VPS qui est le seul à pouvoir contacter la base de données via le port postgres.
+
+Ci joint le fichier de configuration pour la base de données: 
+
+````
+# Database administrative login by Unix domain socket
+local   all             postgres                                peer
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+# IPv4 local connections:
+host    all             all             <IP du VPS>          md5
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+```
+ 
 # Technique de déploiement
 <!---
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
