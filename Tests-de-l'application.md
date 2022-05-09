@@ -1,7 +1,7 @@
-# Présentation globale des tests
-
+# Stratégie de testing
+<!---
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
-
+--->
 ## Méthodologie globale et Technologie:
 
 ### Test intégration
@@ -42,6 +42,9 @@ Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction
 ### Lien vers le code des tests en question
 
 --->
+# Présentation des test
+
+## Présentation Test d'intégration
 ### Nombre de test
 
 Nous disposons pour l'instant de 22 tests d'intégration pour les différentes routes en backend : `/api/users`, `/api/orders` , `/api/cars`. Les tests sont répertoriés dans le dossier [test](https://github.com/CardinPatson/Car_Location/tree/master/backend/test) qui se trouve dans le dossier backend. 
@@ -70,6 +73,7 @@ Comme repris tout en haut la base de données de test est popularisé bien avant
 
 1. Nous vérifions les requêtes GET sur base des données que contient déjà la base de données de test mais aussi des données que l'on insère lors des tests
 
+[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/cars.test.js) vers le code dest tests en question
 - Exemple : Pour une requête sur la route `GET /api/cars`
 
 On va s'assurer que notre reponse contient bien l'objet shouldGetCars qui est déjà au préalable dans le db de test
@@ -106,6 +110,7 @@ describe("GET /api/cars/images", async () => {
 
 2. pour une requête GET qui nécessite des paramètres on s'assure que les paramètres qu'on passe correspond bien à ce que doit recevoir le controlleur qui effectue la requête dans le code.
 
+[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/orders.test.js) vers le code des tests en question
 - Exemple : Un requête de filtre vers la route /api/orders ou la on à choisis des valeurs d'input en fonction de ce que contient déjà la base de données
 
 ```js
@@ -129,6 +134,7 @@ describe("GET /api/orders", async () => {
 
 3. Nous vérifions des requêtes POST en envoyant dans le corps de la requête les éléments dont chaque controlleurs à besoin soit pour bien effectué une insertion soit pour retourner une erreur bien précise
 
+[Lien](https://github.com/CardinPatson/Car_Location/blob/master/backend/test/admin.test.js) vers le code des tests en question 
 - Exemple : Une requête pour insérer un administrateur dans la base de données sur la route `/api/admins` cette route nécessite non seulement la présence d'un admin dans la db de test mais aussi que l'utilisateur en question soit dans la table des utilisateurs
 
 ```js
@@ -168,8 +174,10 @@ describe("POST /api/admins", async () => {
 | startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1,<br> car_id: 1,<br> user_id: 1,<br> date_order: "2022-04-30T12:00:00.000Z",<br> departure_date: "2022-05-05T13:00:00.000Z",<br> return_date: "2022-05-10T08:00:00.000Z",<br> total_price: 800<br> }; |
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
 
-
-## Tests end to end : Bilan
+<!---
+### Couverture des tests
+--->
+## ## Présentation Test end to end
 
 <!---
 Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
