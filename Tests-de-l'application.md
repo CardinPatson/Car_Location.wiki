@@ -74,19 +74,24 @@ Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui son
 
 #### Injection CSS
 *  Dans notre site web, vu qu'on peut voir les données et le code CSS utilise sur le site, il se peut 
-avoir de l'injection du code CSS arbitraire. cette risque pourra arrivé sur une échelle de 1 à 5 (5/5) 
+avoir de l'injection du code CSS arbitraire. Ce risque pourra arrivé sur une échelle de 1 à 5 (5/5) 
 
-* Impact : L'impact de ce type de vulnérabilité varie en fonction de la charge utile CSS fournie. Cela peut conduire à des scripts intersites ou à une exfiltration de données.<br>
+* <b>Impact</b>: L'impact de ce type de vulnérabilité varie en fonction de la charge utile CSS fournie. Cela peut conduire à des scripts intersites ou à une exfiltration de données.<br>
 <b>source</b>: [Lien](https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/11-Client_Side_Testing/05-Testing_for_CSS_Injection) 
 
 
 #### XSS (Cross Site Scripting)
-* c'est un site de faille de securité qui va permettre d'injecter des modifications dans une page web qui peuvent provoquer  
+* c'est un site de faille de sécurité qui va permettre d'injecter des modifications dans une page web qui peuvent provoquer des actions sur les navigateurs web . Ce risque peut se produire sur une échelle de 1 à 5 (4/5)
 
 
-#### CSRF:
-L'attaquant va envoyer à l'utilisateur authentifié une requête HTTP qui est falsifiée qui va pointé sur une  action interne du site, afin que l'utilisateur puis entrer ses données personnel que l'attaquant va récupère. L'utilisateur devient alors complice de l'attaque sans même de rendre comptes.
- 
+* <b>Impact</b><br> 
+Les attaques XSS peuvent prendre le contrôle du compte de nos clients et voler des informations personnelles telles que des mots de passe, des numéros de compte bancaire , les données d'indentification personnel etc.
+#### CSRF (Cross-Site Request Forgery)
+* L'attaquant va envoyer à l'utilisateur authentifié une requête HTTP qui est falsifiée qui va pointé sur une  action interne du site, afin que l'utilisateur  entre ses données personnels que l'attaquant va récupérer. L'utilisateur devient alors complice de l'attaque sans même se rendre comptes. Ce risque pourra arriver sur une échelle de 1 à 5 (3/5)
+
+* <b>Impact</b><br>
+ Il peut entrainer des relations client endommager, transfert de fonds non autoriser, des vols de donné des utilisateurs et aussi des cookies de session volés.
+
 ### Serveur web (Michaël):
 
 **sécuration des données:**
