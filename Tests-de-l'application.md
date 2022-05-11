@@ -72,12 +72,21 @@ Lorsqu'un attaquant envoie du code malveillant à plusieurs utilisateurs qui son
 
 ### Frontend (Aymar):
 
--   Injection CSS:
+#### Injection CSS
+*  Dans notre site web, vu qu'on peut voir les données et le code CSS utilise sur le site, il se peut 
+avoir de l'injection du code CSS arbitraire. cette risque pourra arrivé sur une échelle de 1 à 5 (5/5) 
 
--   XSS:
+* Impact : L'impact de ce type de vulnérabilité varie en fonction de la charge utile CSS fournie. Cela peut conduire à des scripts intersites ou à une exfiltration de données.<br>
+<b>source</b>: [Lien](https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/11-Client_Side_Testing/05-Testing_for_CSS_Injection) 
 
--   CSRF:
 
+#### XSS (Cross Site Scripting)
+* c'est un site de faille de securité qui va permettre d'injecter des modifications dans une page web qui peuvent provoquer  
+
+
+#### CSRF:
+L'attaquant va envoyer à l'utilisateur authentifié une requête HTTP qui est falsifiée qui va pointé sur une  action interne du site, afin que l'utilisateur puis entrer ses données personnel que l'attaquant va récupère. L'utilisateur devient alors complice de l'attaque sans même de rendre comptes.
+ 
 ### Serveur web (Michaël):
 
 **sécuration des données:**
