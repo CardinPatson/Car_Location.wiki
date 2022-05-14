@@ -177,7 +177,7 @@ describe("POST /api/admins", async () => {
 <!---
 ### Couverture des tests
 --->
-## ## Présentation Test end to end
+## Présentation Test end to end
 
 <!---
 Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
@@ -192,13 +192,76 @@ Pour ce qui est de la technologie on à choisie d'uitliser [React testing librar
 
 ### Choix des valeur d'input
 
-Pour ce qui est des choix des valeurs en input on essaie d'envoyer simuler l'envoie de données qu'on recoit depuis le backend afin de savoir si la construction des composants s'éffectue correctement.
+Pour ce qui est des choix des valeurs en input on essaie de simuler l'envoie de données qu'on reçoit normalement depuis le backend afin de savoir si la construction des composants s'éffectue correctement.
 
+Pour celà on harcode les valeurs nécessaires à la construction des composants dès le départ. Par exemple pour la construction d'un composant voiture on aura besoin des informations d'une voiture précise. En temps normale ces valeurs nous sont fournie par la base de données mais lors de l'éxecution des tests, comme on a pas accès à la db on fournira les informations d'une voiture afin de construire directement le composant
+
+Exemple : 
+```js
+const state = {cars: [
+			{
+				air_conditioning: true,
+				boot_size: 143,
+				brand_id: 2,
+				cars_brands: { brand: "Audi", id: 2, model: "RS 3" },
+				color: "Gris Nardo",
+				description: "hello",
+				doors: 5,
+				energy: "Essence",
+				id: 2,
+				is_automatic: true,
+				is_available: true,
+				mileage: null,
+				name: "RS3_Gris-Nardo",
+				number_plate: null,
+				passengers: 5,
+				price: 100,
+				type: "Sportive",
+				year: null,
+			},
+		],}
+const rootReducer = combineReducers({
+	carState: carReducer,
+	userState: userReducer,
+});
+const store = configureStore({ reducer: rootReducer, preloadedState }); // Celui qui va fournir les valeurs dont les composants react  ont besoin
+```
+Et pour tester le composant voiture, c'est lui qu'on passera en input suivi des valeurs qu'on à harcoder pour vérifier que le composant voiture à bien été construit avec les informations de la voiture passé au préalable.
 
 
 ### Tableaux input/oput utilisés pour la construction des tests
 
+Dans ces tests on vérifie bien si la construction d'un composant réact s'est bien effectué en passant un composant en input et en vérifiant si quelques éléments se trouve bien à l'intérieur ce composant.
+
+1. COMPOSANT cars
+
+Dans ce composant on vérifie juste si les valeurs qui se trouve dans le composant voiture est bel et bien à l'intérieur
+
+Exemple
+```js
+test("Get Cars", async () => {
+    render(
+		<Router location={history.location} navigator={history}>
+			<Cars />
+		</Router>,
+		{ carProperty }
+	);
+    expect(await screen.findByText("Voitures disponibles")).toBeTruthy();
+    expect(await screen.findAllByText("Type")).toBeTruthy();
+    expect(await screen.findAllByText("Places")).toBeTruthy();
+```
+
+| Input data | Expected Data |  Output data |
+|:--|:--:|:--|
+| `<Cars />` | "Voitures disponible",   |"Voiture disponible" |
+| `<Cars />`  | "/cars" | "/cars" |
+| `<Cars />`  | "Type", |"Type" |
+| `<AddCars />` | "Ajouter une voiture" |"Ajouter une voiture" |
+| `<AddCars />` | "Nom" |"Nom" |
+
 ### Couverture des tests
+
+Le taux de couverture pour chaque composant `<Cars />`
 
 ### Lien vers le code des tests en question
 
