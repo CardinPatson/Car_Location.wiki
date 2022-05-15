@@ -151,7 +151,7 @@ Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs g
 [source](https://geekflare.com/fr/web-backend-security-risk/)
 
 ### Frontend (Aymar):
-
+* Protéger le code avec l'OWASP(Open Web Application Security Project)
 ### Serveur web (Michaël):
 
 1. Mise en place de l'HTTPS pour crypter les données.
