@@ -259,6 +259,13 @@ https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-bel
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
+1. Mise en place d'une section conditions d'utilisation et les contraintes légales.
+
+Dans notre site web nous ajoutons un footer contenant les informations de la société ainsi que les conditions d'utilisation et les contraintes légales.
+Également, lorsqu'une personne crée un compte elle doit accepter ces conditions et nous lui proposerons un lien clicable vers celles-ci.
+
+On doit également pouvoir supprimmer les données d'un client à sa demande. Nous prévoyons donc de mettre en place une page permettant à l'administrateur de supprimmer toutes les données en relation avec un des clients. 
+
 # Bilan
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
