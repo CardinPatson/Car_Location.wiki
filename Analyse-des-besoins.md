@@ -26,13 +26,14 @@ Au cours des réunions avec le client, nous avons discuté des Users Stories les
 
 ### 2. Compte-rendu des contacts avec le client
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-| 13/02 | User Stories et priorités |  Validation des US et triés selon la priorité du client|
-| 27/02 | Demonstration maquettes | Le client les a apprécié mais a demander quelques changements|
-| 26/03 | Demonstration de l'avancement | Le client est satisfait du résultat actuels mais souhaite que les vidéo soit pris en compte pour l'ajout d'une voiture |
-| 04/04 | Reformulation page connexion | Le client n'est pas assez satisfait du visuel de notre page de connexion/inscription, il souhaite une refonte de celui-ci |
-| 13/04 | User Stories et priorités |  Validation des US et triés selon la priorité du client|
+| Date | Heure | Eléments discutés | Feedback du client |
+|:--:|:------:|:--:|:--:|
+| 13/02 | 13 -> 14h | User Stories et priorités | Au début de la réunion, nous avons commencé par montré au client les US construite à partir du cahier des charge. Ensuite, il nous a fait part de son avis concernant celle-ci ; En globalité elle étais bonne pour lui sauf la US "Afficher voiture" qui ne correspondait pas à ses attente. Les informations des voitures n'étais centralisé dans une seule page mais deux car il fallait cliquer sur les le nom de chaque voiture pour voir ses images. Le client n'as pas appréciés cette approche.|
+| 27/02 | 14 -> 14h43 | Demonstration maquettes | En globalité, le client était satisfait des maquettes proposées mais il a quand même emit des critiques concernant une page qu'il n'a pas aimée ; la page d'accueil car elle était fortement vide, en effet, il souhaiterait y indiquer les informations sur sa société et un résumé sur le fonctionnement du site. Cependant il a beaucoup apprécié la couleur ainsi que le design général du site. |
+| 26/03 | 15 -> 16h | Demonstration de l'avancement | Nous avons présenté la page d'accueil, la page d'ajout de voiture et la page contenant la liste des voitures ainsi que les filtres. Pour la page d'accueil Il souhaite qu'ont intégre un courrousel à la page d'accueil ainsi qu'un accordéon. Et pour la page ajouter des voiture, il souhaite qu'on accepte le type de fichier `png`. |
+| 04/04 | 12 -> 12h50 | Reformulation page connexion | Pour cette réunion, nous avons présenté au client toute la partie connexion/inscription du site. Celui-ci n'étant pas satisfait de la page connexion car il trouve que les champs ne sont pas assez aérés et que la visibilité n'est pas accrue. |
+| 13/04 | 10h30 -> 11h15 | Connexion avec Google | Durant cette réunion le client nous a demandé d'intégrer le système d'authentification "Se connecter avec Google" car selon lui, la plupart des clients ne veulent pas passer beaucoup de temps sur des formulaires et cela facilitera donc l'accès à certaines fonctionnalités comme la possibilité de réserver une voiture. |
+| 15/05 | 16h30 -> 17h20| Présentation du produit en fin de dévelopement | Le client est extrénement satisfait du résultat proposé par l'équipe de développement RAMP SRL 😄 Car nous sommes encore étudiants, il a même dit qu'il ferait appel à nous si nos tarifs sont attractifs pour l'évolution de son site. |
 
 
 
