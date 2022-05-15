@@ -6,6 +6,14 @@
 
 * Visiteur: Personne physique qui visite le site sans avoir fournis ses informations personnelles et qui ne peut donc pas louer de voiture. Cependant il a quand même accès à la liste et aux informations sur les différentes voitures.
 
+Personna:
+
+Chaabi Abdelhak, à 23 ans et est mécanitien. Il veut pouvoir gérer son site et le maintenir à jour. Il souhaite donc pouvoir ajouter des voitures avec tous leurs détails et pouvoir également en retirer. Cette personne souhaite donc avoir des droits d'administrateur.
+
+Hakyzimana Aymar Davy à 25 ans et est étudiant. Il est en train d'étudier son permi et parcour notre site web à la recherche d'une voiture qu'il pourrait utiliser cet été après l'obtention du permis. Aymar ne possède pas de compte et parcour simplement la liste des voitures en utilisant les filtres pour trouver celle qui lui convient le mieux.
+
+Jonathan Noël à le permis et cherche à louer une voiture pour aller à la mer du nord ce week-end. Il a donc créé un compte et loué la voiture de ses rêves.
+
 # User Stories
 Pour nous, une US est considérée terminée lorsqu'elle est valide ce qui est dans la description de celle-ci, lorsqu'elle est développée, fonctionnel, que les tests-unitaires passent.
 
