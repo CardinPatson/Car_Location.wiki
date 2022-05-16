@@ -174,15 +174,20 @@ describe("POST /api/admins", async () => {
 | startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1,<br> car_id: 1,<br> user_id: 1,<br> date_order: "2022-04-30T12:00:00.000Z",<br> departure_date: "2022-05-05T13:00:00.000Z",<br> return_date: "2022-05-10T08:00:00.000Z",<br> total_price: 800<br> }; |
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
 
-<!---
+
 ### Couverture des tests
---->
+
+Le taux de couverture des tests peut être visualisé sur le schema ci dessous:
+
+![coverage intégration](https://user-images.githubusercontent.com/74672498/168529009-198fe09b-1cb5-41b4-a529-639a9f6ef819.png)
+
+On peut apercevoir que la majorité des fonction qui tourne en backend on bien été testé
 ## Présentation Test end to end
 
 <!---
 Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction)
 --->
-
+## Test end to end
 ### Nombre de test
 
 
@@ -261,11 +266,29 @@ test("Get Cars", async () => {
 
 ### Couverture des tests
 
-Le taux de couverture pour chaque composant `<Cars />`
+Le taux de couverture des tests peut être visualisé via le schema ci dessous:
+
+La majeur partie des fichiers nécessitant des tests ont été correctement testé comme les fichiers cars.js et order.js qui contiennent toute la logique de l'application à l'arrivé de l'utilisateur.
+
+![coverage front](https://user-images.githubusercontent.com/74672498/168530770-b9f4faff-3d14-4f0e-b375-25a2dc1a0297.png)
 
 ### Lien vers le code des tests en question
 
-## Tests d'intégration : Bilan
+Vous pouvez retrouver les quelques tests end to end en cliquant sur ce [lien](https://github.com/CardinPatson/Car_Location/tree/master/frontend/src/components/test)
+
+## Tests unitaires
+
+### Nombre de tests
+
+Quelques test unitaires ont bien été implémenté. ces tests visent à assurer le bon fonctionnement de l'application rédux en frontend
+
+Vous pouvez retrouver ces tests via ce [lien](https://github.com/CardinPatson/Car_Location/blob/master/frontend/src/components/test/car/car.test.js#L67)
+
+Les réducteurs sont ceux là qui vont permettre de gérer les données qu'on recoit depuis le backend en frontend donc il est nécessaire de s'assurer qu'ils fonctionnent correctement afin de ne pas avoir des incohérences dans les données reçues depuis le backend.
+
+Pour le taux de couverture de ces tests vous pouvez vous apercevoir les fichiers carReducer et userReducer qui ont contiennent les fonctions testées
+
+![coverage reducer](https://user-images.githubusercontent.com/74672498/168531967-997cf95e-bdc5-4282-bc0c-8fc49e678524.png)
 
 <!---
 [A indiquer :
