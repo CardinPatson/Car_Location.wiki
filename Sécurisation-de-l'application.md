@@ -81,7 +81,7 @@ avoir de l'injection du code CSS arbitraire. Ce risque pourra arrivé sur une é
 
 
 #### XSS (Cross Site Scripting)
-* c'est un site de faille de sécurité qui va permettre d'injecter des modifications dans une page web qui peuvent provoquer des actions sur les navigateurs web . Ce risque peut se produire sur une échelle de 1 à 5 (4/5)
+* c'est un faille de sécurité qui va permettre d'injecter des modifications dans une page web qui peuvent provoquer des actions sur les navigateurs web . Ce risque peut se produire sur une échelle de 1 à 5 (4/5)
 
 
 * <b>Impact</b><br> 
