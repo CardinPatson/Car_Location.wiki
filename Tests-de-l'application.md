@@ -435,9 +435,10 @@ Les tests destinés à passer : Ceux ci recoivent des valeurs qui sont cohérent
 |:--|:--:|:--|
 | startDate: "2022-05-04", <br> startTime: "12:00", <br> endDate: "2022-05-15", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; <br> { <br> id: 2, <br> car_id: 2,<br> user_id: 1, <br> date_order: "2022-0-31T12:00:00.000Z" <br> departure_date: "2022-05-04T13:00:00.000Z", <br> return_date: "2022-05-15T08:00:00.000Z", <br> total_price: 7600, <br> };|
 | startDate: "2022-04-30", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 200 |{ <br> id: 1, <br> car_id: 1,<br> user_id: 1, <br> date_order: "2022-04-30T12:00:00.000Z" <br> departure_date: "2022-05-05T13:00:00.000Z", <br> return_date: "2022-05-10T08:00:00.000Z", <br> total_price: 800, <br> }; |
-
-
-[Tableau de valeurs input/output utilisés pour chaque test]
-| Input data | Output status | Output data |
-|:--|:--:|:--|
 | startDate: "", <br> startTime: "12:00", <br> endDate: "2022-05-10", <br> endTime: "08:00" | 500 | { message: "Internal server error", } |
+
+Pour ce qui est des fichiers qui ont été testé on a les fichiers carsSlot.js et car.js
+![coverage cars](https://user-images.githubusercontent.com/74672498/168532375-0454260a-20ec-4db8-8efd-20282724d2e0.png)
+
+on peut bien apercevoir que le taux de couverture pour ces fichiers montre qu'ils ont été correctement testé.
+
