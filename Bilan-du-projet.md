@@ -2,7 +2,9 @@
 <!---
 [Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
 --->
-Dans l'ensemeble les différentes phase du projets ont été réalisé même si toutes les US ne sont pas encore terminer mais les US individuels sont en phase de finition. Chacune des phases du projet de l'analyse jusqu'au déploiement a été correctement menée et le client était surpris de l'avancé du projet à ce stade, voir qu'il à déjà quelques fonctionnalités qui sont directement utilisable.
+Dans l'ensemeble les différentes phase du projets ont été réalisé même si toutes les US ne sont pas encore terminé les US individuels sont en phase de finition. Chacune des phases du projet de l'analyse jusqu'au déploiement a été correctement menée même si dès fois les instructions n'était pas totalement claire pour certaine phase. 
+
+Le client était surpris de l'état d'avancement du projet à ce stade, voir qu'il à déjà quelques fonctionnalités qui sont directement utilisable lui à permis d'envisager de monter un site qui lui permet de pratiquer ses affaires.
 
 ## Points fort du projet
 <!---
@@ -10,7 +12,7 @@ Dans l'ensemeble les différentes phase du projets ont été réalisé même si 
 --->
 ## Réalisation particulièrement qualitative
 
-1. L'utilisation de l'orm sequelize qui rajoute un couche d'abstraction entre les requêtes sql et nous protègent contre des injections
+1. L'utilisation de l'ORM sequelize qui rajoute un couche d'abstraction entre les requêtes sql et nous protègent contre des injections
 2. L'authentification via oAuth
 3. Système de paiement via l'API stripe
 4. Gestion des réservations des voitures
