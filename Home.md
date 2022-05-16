@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 :-: | :-: | :-: | :-: 
-Abderrachid BELLAALI | [@Rachiid007](https://github.com/Rachiid007) | [Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1) | [Lien US]()
-Patson TIAKO | [@CardinPatson ](https://github.com/CardinPatson)| [Choisir la plage horaire de location](https://github.com/CardinPatson/Car_Location/issues/4) | [Lien US]()
-Aymar HAKIZIMANA | [@HaAymar](https://github.com/HaAymar) | [Choisir la marque de la voiture](https://github.com/CardinPatson/Car_Location/issues/12) | [Lien US]()
-Michaël POURBAIX | [@Pourbaix](https://github.com/Pourbaix) | [Ajouter des voitures](https://github.com/CardinPatson/Car_Location/issues/2) | [Lien US]() 
+Abderrachid BELLAALI | [@Rachiid007](https://github.com/Rachiid007) | [Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1) | [Lien US](https://github.com/CardinPatson/Car_Location/issues/1)
+Patson TIAKO | [@CardinPatson ](https://github.com/CardinPatson)| [Choisir la plage horaire de location](https://github.com/CardinPatson/Car_Location/issues/4) | [Lien US](https://github.com/CardinPatson)
+Aymar HAKIZIMANA | [@HaAymar](https://github.com/HaAymar) | [Choisir la marque de la voiture](https://github.com/CardinPatson/Car_Location/issues/12) | [Lien US](https://github.com/CardinPatson/Car_Location/issues/12)
+Michaël POURBAIX | [@Pourbaix](https://github.com/Pourbaix) | [Ajouter des voitures](https://github.com/CardinPatson/Car_Location/issues/2) | [Lien US](https://github.com/CardinPatson/Car_Location/issues/2) 
 
 
 ## Description du projet
