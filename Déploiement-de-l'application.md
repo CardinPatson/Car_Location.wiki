@@ -23,17 +23,19 @@ On transmet juste les fichiers de building ainsi que les images et ressources n�
 
 ![firebase_deploiement](https://user-images.githubusercontent.com/74672498/167405036-419c6786-33cc-4b9d-899e-f54eb713bc1a.png)
 
-## backEnd 
+## BackEnd 
 
-Pour ce qui est de l'hébergement de la partie backend de l'application on utilise un VPS accessible sur une adresse IP. le frontEnd fait appel à la partie backend via l'ip du VPS sur un port spécifique. Le BackEnd contacte la base de données via aussi l'ip du VPS sur le port de postgres
+Pour ce qui est de l'hébergement de la partie backend de l'application on utilise un VPS accessible sur une adresse IP. le frontEnd fait appel à la partie backend via l'ip du VPS accessible en public sur un port spécifique. Le BackEnd contacte la base de données via l'ip du VPS sur le port de la base de donnée protégé bien sûr par un firewall.
 
 configuration: 
 
-1. Faire un pull de la branche master à chaque mise à jour de l'application (push / pull request)
+1. Faire un pull automatique de la branche master à chaque mise à jour de l'application (push / pull request)
 
 2. Le serveur est automatiquement mis à jour via nodemon :
  
-`nodemon server` 
+````
+nodemon server
+``` 
 
 - Sécurité base de données: Dans la configuration de la base de données, on autorise que l'ip du VPS qui est le seul à pouvoir contacter la base de données via le port postgres.
 
