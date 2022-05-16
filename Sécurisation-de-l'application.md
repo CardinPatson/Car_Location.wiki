@@ -186,7 +186,8 @@ Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs g
 [source](https://geekflare.com/fr/web-backend-security-risk/)
 
 ### Frontend (Aymar):
-* Protéger le code avec l'OWASP(Open Web Application Security Project)
+* Test unitaire :  Premièrement on a prévu des tests unitaire dans le côté Frontend, ces tests vont nous permettre à la fois de fiabiliser notre site et de décomplexifier la base de code
+* Protéger le code avec l'OWASP(Open Web Application Security Project): fondation qui sert à prévenir les attaques sur le web
 * Filtrer le code avec le Node JS : On a essayé d’adopter des bonnes pratiques de filtrage des données lorsqu’un utilisateur est amené à saisir une quelconque donnée
  
 ### Serveur web (Michaël):
