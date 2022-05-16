@@ -187,6 +187,7 @@ Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs g
 
 ### Frontend (Aymar):
 * Protéger le code avec l'OWASP(Open Web Application Security Project)
+* Filtre avec le Node JS : On a essayé d’adopter des bonnes pratiques de filtrage des données lorsqu’un utilisateur est amené à saisir une quelconque donnée
 ### Serveur web (Michaël):
 
 1. Mise en place de l'HTTPS pour crypter les données.
