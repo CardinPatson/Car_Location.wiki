@@ -12,7 +12,7 @@ L'hébergement du site est gratuit tant que la taille de notre application ne d�
 
 Shéma explicatif de la configuration du serveur
 
-![securisation](https://user-images.githubusercontent.com/74672498/167414248-5b76d699-d6d2-4d7c-bdb9-073566b28177.png)
+![securisation](https://github.com/CardinPatson/Car_Location/blob/master/docs/securisation.png)
 
 
 ## FrontEnd
