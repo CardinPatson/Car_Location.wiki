@@ -14,6 +14,10 @@ Shéma explicatif de la configuration du serveur
 
 ![securisation](https://github.com/CardinPatson/Car_Location/blob/master/docs/securisation.png)
 
+### Justification du choix:
+
+Nous avons choisis firebase car nous l'utilisions déjà et ce'st une solution qui nous offre de la sécurisation ainsi qu'un accès aux ressources plus rapide.
+
 
 ## FrontEnd
 
