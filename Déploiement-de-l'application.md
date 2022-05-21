@@ -25,30 +25,55 @@ On transmet juste les fichiers de building ainsi que les images et ressources n�
 
 ## BackEnd 
 
-Pour ce qui est de l'hébergement de la partie backend de l'application on utilise un VPS accessible sur une adresse IP. le frontEnd fait appel à la partie backend via l'ip du VPS accessible en public sur un port spécifique. Le BackEnd contacte la base de données via l'ip du VPS sur le port de la base de donnée protégé bien sûr par un firewall.
+En ce qui concerne l'hébergement du back-end, nous utilisons un VPS accessible via une adresse IP publique. Notre frontend fait appel au backend via l'adresse IP publique du VPS sur le port 3001.
+Le serveur NodeJS et la base de données Postgresql ont été configurés en utilisant des conteneurs Docker, rendant plus facile leur transport et leur maintenance.
+
+De plus, nous avons mis en place un réseau Docker entre ces deux conteneurs.Mais nous avons publié (rendre disponible un port via l'extérieur du conteneur) uniquement le port du serveur Node Js (3001) et non le port de base de données (5432) dans le but de la protéger d'éventuelles attaques.
 
 configuration: 
 
-1. Faire un pull automatique de la branche master à chaque mise à jour de l'application (push / pull request)
+1. Faire un `git pull` automatique de la branche `master` à chaque mise à jour de l'application (push / pull request).
 
-2. Le serveur est automatiquement mis à jour via nodemon :
- 
-````
-nodemon server
-``` 
+2. Le serveur est automatiquement mis à jour via nodemon.
 
-- Sécurité base de données: Dans la configuration de la base de données, on autorise que l'ip du VPS qui est le seul à pouvoir contacter la base de données via le port postgres.
+Voiçi le fichier `docker-compose.yml` qui met en commun notre serveur **NodeJS** et notre base de données **PostgreSQL** :
+```docker-compose
+version: "3"
 
-Ci joint le fichier de configuration pour la base de données: 
+services:
+    db:
+        image: postgres:14.3
+        restart: always
+        volumes:
+            - /var/lib/postgresql/data
+        environment:
+            - POSTGRES_USER=${DB_USERNAME}
+            - POSTGRES_PASSWORD=${DB_PASSWORD}
+        networks:
+            my_network:
+                ipv4_address: 192.168.0.2
 
-```
-# Database administrative login by Unix domain socket
-local   all             postgres                                peer
-# TYPE  DATABASE        USER            ADDRESS                 METHOD
-# IPv4 local connections:
-host    all             all             <IP du VPS>          md5
-# IPv6 local connections:
-host    all             all             ::1/128                 md5
+    api:
+        build: ./
+        restart: always
+        depends_on:
+            - db
+        ports:
+            - ${APP_PORT}:3001
+        command: npm start
+        volumes:
+            - .:/app/
+            - /app/node_modules
+        networks:
+            my_network:
+                ipv4_address: 192.168.0.3
+
+networks:
+    my_network:
+        ipam:
+            driver: default
+            config:
+                - subnet: 192.168.0.0/29
 ```
  
 # Technique de déploiement
