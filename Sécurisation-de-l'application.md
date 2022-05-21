@@ -130,24 +130,13 @@ Une attaque DoS ou DDoS pourait complètement mettre à l'arrêt notre serveur W
 
 ### Accessible que par le back-end
 
-Nous avons modifié le fichier de configuration `/etc/postgresql/10/main/pg_hba.conf` pour n'autoriser que l'adresse IP dans laquelle le back-end est stocké car personne d'autre que le back-end n'est supposé y avoir accès.
-
-
-```
-# Database administrative login by Unix domain socket
-local   all             postgres                                peer
-# TYPE  DATABASE        USER            ADDRESS                 METHOD
-# IPv4 local connections:
-host    all             all             <IP du VPS>             md5
-# IPv6 local connections:
-host    all             all             ::1/128                 md5
-```
+On a créé un réseau Docker seulement entre le conteneur du backend et la base de données. En outre, nous avons seulement publié le port de serveur NodeJS et non le port de base de données.
 
 ### Pas de mot de passe en claire
-Utiliser un fichier d'environnement `.env` avec les identifiants de celle-ci.
+Puisque notre GitHub est en publique, nous avons utilisé un fichier d'environnement `. env` plutôt que de mettre les informations confidentielles que nous utilisons en publique.
 
 ### DDos
-Installer et demarrer le service fail2ban
+Étant données que le port de la base de données n'est pas exposé sur la toile, nous devons pas nous attendre à recevoir des attaques de type dénis de service sur celle-ci. Mais pour renforcer la sécurité, nous avons installé et activé l'application fail2ban sur le VPS pour empêcher les tentatives de connexion répétées.
 
 Il bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
 Il ralentit les attaques par force brute, de même que les attaques par déni de service et est également capable de bloquer les attaques distribuées.
