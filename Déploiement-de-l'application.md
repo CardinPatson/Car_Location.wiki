@@ -18,6 +18,7 @@ Shéma explicatif de la configuration du serveur
 
 Nous avons choisis firebase car nous l'utilisions déjà et ce'st une solution qui nous offre de la sécurisation ainsi qu'un accès aux ressources plus rapide.
 
+Le client ne nous à pas posé de contraintes pour l'hébergement, nous avons donc choisis d'utiliser un VPS du cours d'admin. Cela nous a aussi permit d'appliquer les choses apprise dans ce cours dans le cours de dev web.
 
 ## FrontEnd
 
