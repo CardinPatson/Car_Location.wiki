@@ -49,6 +49,8 @@ Comme gestionnaire de tâche github project à particulièrement contribuer à l
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
+## Points forts du groupe:
+
 
 # Bilans individuels
 
