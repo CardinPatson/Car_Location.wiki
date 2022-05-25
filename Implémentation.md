@@ -186,14 +186,14 @@ ajouter le nombre d'images qu'il souhaite pour cette voiture.'
 ### Points forts:
 
 - La plupart des fonctionnalités demandées sont présentes
-- Ajout d'un pop-up afin d'informer l'administrateur que la voiture à bien été ajoutée
+- Ajout d'un pop-up afin d'informer l'administrateur que la voiture à bien été ajoutée (retour utilisateur)
 - Possibilité d'ajouter plusieurs images pour la voiture et d'en retirer
-
+- Vérification des valeurs des champs avant l'envoi du formulaire
 
 ### Pistes d'amélioration:
 
 - Quelques réglages CSS avec le pop-up
-- Pas encore d'ajout de vidéo possible
+- Possibilité d'ajouter des vidéos
 
 
 ## Abderrachid BELLAALI:  [US01 - Afficher les voitures](https://github.com/CardinPatson/Car_Location/issues/1)
