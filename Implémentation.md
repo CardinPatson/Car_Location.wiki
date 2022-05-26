@@ -130,7 +130,7 @@ Un niveau d'imbrication de 4 espaces configuré grâce à l'extension [prettier]
 
 ## Historique des fonctionnalités (AYMAR)
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]<br>
 Dans notre projet, nous avons suivi les diverses étapes pour la réalisation de notre site qui sont les suivantes:
 
 ### MVP 
