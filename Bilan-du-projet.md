@@ -29,6 +29,13 @@ Dans l'ensemble, il y'a eu une très bonne collaboration au sein du groupe de la
 
 Git a été un outil exceptionnel pour la collaboration au cours de ce projet. On a appris à utiliser git de façon efficace pour participer dans un projet collaboratif. Au départ, il n'était pas évident de prendre en main toutes les fonctionnalités offertes, mais plus on avancait, plus le projet prenait de l'empleur et plus la nécessité d'utiliser des options avancées de git se faisait ressentir. Alors on a utilisé ces options, et au plus on avancait au plus on apprennait à les utiliser efficacement.
 
+Voici certaines fonctionnalités qui nous on été très utile:
+
+1. L'utilisation des branches était très utile pour le développement de certaines fonctionnalité,
+2. L'utilisation des rebases interractif pour changer la date des commits et pouvoir en faire après la date limite (c'est une blague 😃),
+3. Les commandes de base comme git pull, add, commit, merge ...
+4. Les pull requests qui nous on permit de travailler sur des grosses fonctionnalités dans des branches.
+
 ## Bilan de l'utilisation du gestionnaire de tâches
 
 Comme gestionnaire de tâche, on a utilisé github project.  Ce dernier a particulièrement contribué à la répartition des tâches au sein du groupe. Malgré un manque de rigueur au départ, on a donc compris l'importance de son utilisation si on veut faire face à un projet de cette envergure. GithubProject nous a permis entre autres d'avoir un support visuel de l'état d'avancement du projet mais aussi de voir à chaque fois ce qu'il nous restait à faire et si nous étions productifs ou pas.
