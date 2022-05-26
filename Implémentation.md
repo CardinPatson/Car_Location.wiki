@@ -139,14 +139,12 @@ Pour le MVP, nous avons utilisé le site [mockplus](https://app.mockplus.com/app
 Nous avons commencé à réaliser les maquettes pour tous les US avant de nous lancer dans le développement.
 
 ### SRINT1 : US1 Affichage voitures
-
 Dans notre onglet "Accueil" l'utilisateur ou visiteur de notre site peut voir tout les informations concernant notre site ainsi que son utilisation
 #### Durée: 2 semaines
 
 Il a été implémenté et testé
  
 ### SPRINT2 : US2 Ajouter les voitures
-
 La fonctionnalité ajouter les voitures vise normalement l'administrateur qui sera à lui d'ajouter la voiture dans sa base de donnée. La fonctionnalité a déjà été implémenter sous forme où l'administrateur peut ajouter une voiture avec sa marque et son modèle
 #### Durée: 2 semaines
 
@@ -154,16 +152,18 @@ Il a été implémenté et testé
 
 
 ### SPRINT3 : US4 Enlever les voitures
-
 Cette fonctionnalité est seulement accessible si l'utilisateur est un administrateur qui aura la permission de retirer la voiture qui n'est pas disponible.
 #### Durée : 2 semaines
 
 Il a été implémenté et testé
 
 ### SPRINT4 : US5 Choisir la plage horaire de la location
+Lors de l’arrivé de l’utilisateur( inscris ou non inscris) sur la page d'accueil du site, il aura un formulaire avec des champs pour la date et l'heure de début de réservation ainsi que pour la date et l'heure de fin de réservation. Après complétion de ce formulaire, l'utilisateur est redirigé vers la page /cars ou il aura la liste des voitures triée en fonction des dates entré.
+
 #### Durée : 3 semaines
 
 ### SPRINT5 : US6 Choisir la marque de la voiture
+À l'arrivée de l'utilisateur dans l'onglet « Voitures »,il rencontrera un formulaire qui contient différents champs dont la marque et le modèle qui lui permettront de choisir sa marque qu'il souhaite louer.
 #### Durée : 2 semaines
 
 ## Historique de conception (RACHID)
