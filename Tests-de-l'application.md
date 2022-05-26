@@ -659,11 +659,52 @@ describe("GET /api/cars/images", async () => {
 });
 ```
 
+### Tests unitaires 
+
+On va tester la fonction qui rend la page cars:
+
+```
+test("Get Cars", async () => {
+	const history = createMemoryHistory();
+	history.push("/cars");
+
+	render(
+		<Router location={history.location} navigator={history}>
+			<Cars />
+		</Router>
+	);
+
+	const clickHandler = jest.fn((evt) => {
+		// Create a simulated click event function
+		evt.preventDefault();
+		evt.stopPropagation();
+		history.push("/carDetails");
+	});
+
+	//Bind the simulated click event function to the button
+	screen.getByText("Détails").onclick = (evt) => clickHandler(evt);
+
+	//Expect on page
+	expect(await screen.findByText("Voitures disponibles")).toBeTruthy();
+	expect(await screen.findAllByText("Type")).toBeTruthy();
+	expect(await screen.findAllByText("Places")).toBeTruthy();
+	act(() => {
+		userEvent.click(screen.getByRole("button", { name: "Détails" }));
+	});
+	expect(clickHandler).toHaveBeenCalled(); //Assert that the click envent is called
+	expect(history.location.pathname).toBe("/carDetails");
+});
+```
+
 [Tableau de valeurs input/output utilisés pour chaque test]
+
+*Pour la route GET /api/cars:*
 
 | Input data | Output status | Output data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | :--------- | :-----------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | /          |      200      | <code>[ { "id": 2, "name": "RS3_Gris-Nardo", "price": 100, "brand_id": 2, "color": "Gris Nardo", "doors": 5, "boot_size": 143, "type": "Sportive", "energy": "Essence", "is_automatic": true, "air_conditioning": true, "is_available": true, "passengers": 5, "description": "hello", "number_plate": null, "year": null, "mileage": null, "cars_brands": { "id": 2, "brand": "Audi", "model": "RS 3" } }, { "id": 1, "name": "test50", "price": 50, "brand_id": 7, "color": "test50", "doors": 5, "boot_size": 50, "type": "test50", "energy": "test50", "is_automatic": true, "air_conditioning": true, "is_available": true, "passengers": 5, "description": "testsss50", "number_plate": null, "year": null, "mileage": null, "cars_brands": { "id": 7, "brand": "test50", "model": "test50" } } ]</code> |
+
+*Pour la route GET /api/cars/images*
 
 ## Aymar US06 Choisir la marque de la voiture
 
