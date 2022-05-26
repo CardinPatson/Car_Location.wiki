@@ -33,12 +33,18 @@ Voici certaines fonctionnalités qui nous on été très utile:
 
 1. L'utilisation des branches était très utile pour le développement de certaines fonctionnalité,
 2. L'utilisation des rebases interractif pour changer la date des commits et pouvoir en faire après la date limite (c'est une blague 😃),
-3. Les commandes de base comme git pull, add, commit, merge ...
+3. Les commandes de base comme git pull, add, commit, merge, git stash ...
 4. Les pull requests qui nous on permit de travailler sur des grosses fonctionnalités dans des branches.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
 Comme gestionnaire de tâche, on a utilisé github project.  Ce dernier a particulièrement contribué à la répartition des tâches au sein du groupe. Malgré un manque de rigueur au départ, on a donc compris l'importance de son utilisation si on veut faire face à un projet de cette envergure. GithubProject nous a permis entre autres d'avoir un support visuel de l'état d'avancement du projet mais aussi de voir à chaque fois ce qu'il nous restait à faire et si nous étions productifs ou pas.
+
+Voici certaines fonctionnalités de GitHubProject qui nous on été très utile:
+
+1. Possibilité de tagger les issues pour les attribuées à des membres du groupe.
+2. Pouvoir classer les issues selon leurs état d'avancement (to do, done, to test, etc)
+3. Visualiser l'atat d'avancement global du projet.
 
 # Temps consacré au projet 
 
