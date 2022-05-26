@@ -131,17 +131,40 @@ Un niveau d'imbrication de 4 espaces configuré grâce à l'extension [prettier]
 ## Historique des fonctionnalités (AYMAR)
 
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
-### Affichage voitures
+Dans notre projet, nous avons suivi les diverses étapes pour la réalisation de notre site qui sont les suivantes:
+
+### MVP 
+
+Pour le MVP, nous avons utilisé le site [mockplus](https://app.mockplus.com/app/8EQ8O6TDRmz/rp) (qui est un outil de création collaborative, prototype ...). Ce site nous a servi pour la réalisation de notre maquette et trouver également la conception de la façon dont nous espérons voir notre site.
+Nous avons commencé à réaliser les maquettes pour tous les US avant de nous lancer dans le développement.
+
+### SRINT1 : US1 Affichage voitures
 
 Dans notre onglet "Accueil" l'utilisateur ou visiteur de notre site peut voir tout les informations concernant notre site ainsi que son utilisation
+Durée: 2 semaines
 
-### Ajouter les voitures 
+Il a été implémenté et testé
+ 
+#### SPRINT2 : US2 Ajouter les voitures
 
 La fonctionnalité ajouter les voitures vise normalement l'administrateur qui sera à lui d'ajouter la voiture dans sa base de donnée. La fonctionnalité a déjà été implémenter sous forme où l'administrateur peut ajouter une voiture avec sa marque et son modèle
+Durée: 2 semaines
 
-### Enlever les voitures 
+Il a été implémenté et testé
+
+
+#### SPRINT3 : US4 Enlever les voitures
 
 Cette fonctionnalité est seulement accessible si l'utilisateur est un administrateur qui aura la permission de retirer la voiture qui n'est pas disponible.
+Durée : 2 semaines
+
+Il a été implémenté et testé
+
+#### SPRINT4 : US5 Choisir la plage horaire de la location
+Durée : 3 semaines
+
+#### SPRINT5 : US6 Choisir la marque de la voiture
+Durée : 2 semaines
 
 ## Historique de conception (RACHID)
 
