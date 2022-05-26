@@ -85,3 +85,15 @@ En plus, nous avons eu la chance de travailler avec une personne qui avait déj�
 Ce projet m'a également beaucoup enrichi au niveau de mes connaissances sur le développement web.
 
 Je tiens à faire une dédicace à HAKIZIMANA Aymar Davy pour sa participation au projet et sa capacité à motiver les troupes.
+
+## Cardin Patson
+
+Pour moi ce projet a été un dépassement de soi dans la mesure où je cherchais constamment à intégrer au maximum tout ce que j'apprenais dans celui-ci, Ce qui me permettait dans un premier temps d'apprendre encore d'avantage mais également de collaborer en équipe.
+
+J'ai eu la chance dans ce projet de travailler avec une équipe motivée ce qui me permettait de faire encore plus mais également d'apprendre à transmettre ce que j'apprenais et d'améliorer la façon dont je structurais mes idées.
+
+Pour ce qui est de l'organisation, j'ai pu constater une nette amélioration notament dans la façon d'utiliser les outils d'organisation afin de gérer plus efficacement son temps et la façon de travailler. J'ai pu apprendre comment se déroule un projet en équipe, les différentes phases à respecter.
+J'ai pu ainsi améliorer mes compétences rédactionnelles, découvrant que le mode du developpement n'est pas juste de la programmation, mais aussi des rapports, des aspects de sécurité à prendre en compte, et surtout un travail d'équipe.
+
+
+
