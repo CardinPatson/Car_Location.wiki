@@ -145,7 +145,7 @@ Durée: 2 semaines
 
 Il a été implémenté et testé
  
-#### SPRINT2 : US2 Ajouter les voitures
+### SPRINT2 : US2 Ajouter les voitures
 
 La fonctionnalité ajouter les voitures vise normalement l'administrateur qui sera à lui d'ajouter la voiture dans sa base de donnée. La fonctionnalité a déjà été implémenter sous forme où l'administrateur peut ajouter une voiture avec sa marque et son modèle
 Durée: 2 semaines
@@ -153,17 +153,17 @@ Durée: 2 semaines
 Il a été implémenté et testé
 
 
-#### SPRINT3 : US4 Enlever les voitures
+### SPRINT3 : US4 Enlever les voitures
 
 Cette fonctionnalité est seulement accessible si l'utilisateur est un administrateur qui aura la permission de retirer la voiture qui n'est pas disponible.
 Durée : 2 semaines
 
 Il a été implémenté et testé
 
-#### SPRINT4 : US5 Choisir la plage horaire de la location
+### SPRINT4 : US5 Choisir la plage horaire de la location
 Durée : 3 semaines
 
-#### SPRINT5 : US6 Choisir la marque de la voiture
+### SPRINT5 : US6 Choisir la marque de la voiture
 Durée : 2 semaines
 
 ## Historique de conception (RACHID)
