@@ -444,6 +444,25 @@ Dans le frontend cette fois ci, on peut trouver des tests unitaires sur redux.
 
 Ceux-ci se trouvent dans le dossier `frontend/src/components/test`.
 
+Voici les test effectués : 
+
+```
+test("should return the car state", () => {
+	expect(carReducer(undefined, addCarsInfo(carProperty))).toEqual({
+		cars: carProperty,
+		images: [],
+		filterCars: [],
+	});
+});
+test("should return the image state", () => {
+	expect(carReducer(undefined, addCarsImagesInfo(imageProperty))).toEqual({
+		cars: [],
+		images: imageProperty,
+		filterCars: [],
+	});
+});
+```
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
 | Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
