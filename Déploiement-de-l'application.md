@@ -16,7 +16,7 @@ Shéma explicatif de la configuration du serveur
 
 ### Justification du choix:
 
-Nous avons choisis firebase car nous l'utilisions déjà (pour l'authentification des utilisateurs avec google) et c'est une solution qui nous offre de la sécurisation ainsi qu'un accès aux ressources plus rapide. De plus, il supporte par défaut l'https ce qui ajoute un gros plus point de vue sécurité.
+On a choisi firebase parce qu'on s'en servait déjà pour authentifier les utilisateurs avec Google. En outre, il nous offre la sécurité grâce au protocole HTTPS qui est implémenté par défaut et un accès plus rapide aux ressources.
 
 Le client ne nous à pas posé de contraintes pour l'hébergement, nous avons donc choisis d'utiliser un VPS du cours d'admin. Cela nous a aussi permit d'appliquer les choses apprise dans ce cours dans le cours de dev web.
 
