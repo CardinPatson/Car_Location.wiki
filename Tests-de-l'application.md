@@ -466,10 +466,12 @@ test("should return the image state", () => {
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
+*Pour la route /api/cars :*
+
 | Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
 | `{ "brand": "Renault", "model": "Clio", "year": "2015", "price": "12000", "description": "Coupe", "color": "Blanc", "seats": "5", "doors": "5", "transmission": "Manuelle", "fuel": "Essence", "mileage": "100", "available": "true", "location": "Paris", "images": [ "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg", "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg" ] }` |      201      | `{ "id": 20 }` |
-|Valeur qui ne respecte pas les tests définis dans la us | 500 | // |
+|Valeur(s) qui ne respecte(nt) pas les tests définis dans la us et dans le code | 500 | //Pas de retour// |
 
 ## Rachid US-01 Afficher les voitures
 
