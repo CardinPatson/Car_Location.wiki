@@ -23,15 +23,15 @@ Le client était surpris de l'état d'avancement du projet à ce stade, voir qu'
 --->
 ## Bilan de l'organisation du groupe
 
-Dans l'ensemble on dirait qu'il y'a eu une bonne collaboration au sein du groupe avec les seances hebdomadaire qui nous ont permettait de bien avancer dans le projet. Par contre pour ce qui est de la gestion du temps le projet en lui même demandait énormement de temps, donc il n'était pas toujours evident de retracer tout le temps que chacun consacrait au projet. L'utilisation des outils comme clockify nous a fortement aidé et on peut estimer que c'est un outil à toujours avoir près de soi si on veut travailler de façon productive
+Dans l'ensemble, il y'a eu une très bonne collaboration au sein du groupe de la part de chaque membre. Nous avons organisé des séances hebdomadaires qui nous ont permises de bien avancer dans le projet et de compléter le wiki. Par contre pour ce qui est de la gestion du temps, le projet en lui-même était très gourmand à ce niveau là. Donc il n'était pas toujours évident de retracer ce que chacun consacrait au projet. L'utilisation des outils comme clockify nous a fortement aidés et on peut dire que c'est un outil à toujours avoir près de soi si on veut travailler de façon productive.
 
 ## Bilan de l'utilisation de Git
 
-Git est un outil exceptionnel de collaboration au cours de ce projet on a appris à utiliser git de façon efficace pour participer dans un projet collaboratif. Au départ il n'était pas évident de prendre en main toutes les fonctionnalités qu'elles ofrent mais plus on avancait, plus le projet prenait de l'empleur et plus la nécessité d'utiliser des options avancées de git se faisait ressentir, Alors on a essayé ces options et au plus on avancait au plus on comprenait comment l'utiliser efficacement.
+Git a été un outil exceptionnel pour la collaboration au cours de ce projet. On a appris à utiliser git de façon efficace pour participer dans un projet collaboratif. Au départ, il n'était pas évident de prendre en main toutes les fonctionnalités offertes, mais plus on avancait, plus le projet prenait de l'empleur et plus la nécessité d'utiliser des options avancées de git se faisait ressentir. Alors on a utilisé ces options, et au plus on avancait au plus on apprennait à les utiliser efficacement.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-Comme gestionnaire de tâche github project à particulièrement contribuer à la répartition des tâches au sein du groupe. Malgré qu'il n'était pas toujours suivi à la lettre au départ, Plutard on a compris l'importance de son utilisation si on veut terminer un projet de cet envergure. Il nous permettait entre autre d'avoir non seulement un support visuel de l'état d'avancement du projet mais aussi à chaque fois de voir se qu'il nous reste à faire, si nous somme productif ou pas.
+Comme gestionnaire de tâche, on a utilisé github project.  Ce dernier a particulièrement contribué à la répartition des tâches au sein du groupe. Malgré un manque de rigueur au départ, on a donc compris l'importance de son utilisation si on veut faire face à un projet de cette envergure. GithubProject nous a permis entre autres d'avoir un support visuel de l'état d'avancement du projet mais aussi de voir à chaque fois ce qu'il nous restait à faire et si nous étions productifs ou pas.
 
 # Temps consacré au projet 
 
