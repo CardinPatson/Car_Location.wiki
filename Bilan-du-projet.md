@@ -98,4 +98,6 @@ J'ai pu ainsi améliorer mes compétences rédactionnelles, découvrant que le m
 ## Abderrachid BELLAALI
 Pour ma part, je trouve le projet très intéressant puisqu'il met en pratique plusieurs aspects théoriques vus lors de la formation. Notatement la gestion d'un projet informatique et le développement de celui-ci. Grâce à celui-ci, j'ai pu améliorer mes connaissances en Javascript et ma façon résoudre les problèmes. Je suis également enchanté d'avoir mené à bien ce projet avec cette magnifique équipe 😃 ! 
 
-
+## HAKIZIMANA Aymar Davy
+Le projet pour moi a été une excellente expérience de connaître l'utilisation d'autres technologies que je n'avais jamais utilisé (en frontend et backend) et améliorer l'aspect de l'apprentissage personnel et du travail d'équipe.
+J'ai amélioré la façon dont je codais et fier de travailler avec un groupe excellent de projet même si je me suis un peu perdu mais j'ai fini par me retrouver.
