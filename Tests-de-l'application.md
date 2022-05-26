@@ -600,6 +600,27 @@ const imageProperty = {
 };
 ```
 
+Ainsi qu'un test pour la fonction qui rend la page addCars:
+
+```js
+test("Get Legend", async () => {
+	const history = createMemoryHistory();
+	history.push("/cars");
+	render(
+		<Router location={history.location} navigator={history}>
+			<AddCars />
+		</Router>
+	);
+	// const linkElement = screen.getAllByText("Ajouter une voiture");
+	// expect(linkElement).toBeInTheDocument();
+	expect(await screen.findByText("Ajouter une voiture")).toBeTruthy();
+	expect(await screen.findByText("Nom")).toBeTruthy();
+	expect(await screen.findByText("Marque")).toBeTruthy();
+	expect(await screen.findByText("Modèle")).toBeTruthy();
+	// expect(await screen.findAllByRole("button")).toBeDisabled();
+});
+```
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
 *Pour la route /api/cars :*
@@ -663,7 +684,7 @@ describe("GET /api/cars/images", async () => {
 
 On va tester la fonction qui rend la page cars:
 
-```
+```js
 test("Get Cars", async () => {
 	const history = createMemoryHistory();
 	history.push("/cars");
