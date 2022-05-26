@@ -79,10 +79,10 @@ Les bilans individuels sont à soumettre sur le devoir correspondant sur le Mood
 
 Personnelement, j'ai beaucoup aprécier se travaille pour plusieurs raisons:
 
-Tous d'abord, nous avions une très bonne équipe, ce que je n'ai pas souvent expérimenté. 
-C'est tellement plus agréable de travailler avec des gens sur la même longueur d'onde que de travailler dans des groupes pourris, ou il faut pousser tous le monde à travailler (Dieu sait que j'en ai eu).
-En plus, nous avons eu la chance de travailler avec une personne qui avait déjà fais de la progra avec framework et API.
+Tout d'abord, nous avions une très bonne équipe, ce que je n'ai pas souvent expérimenté. 
+C'est tellement plus agréable de travailler avec des gens sur la même longueur d'onde que de travailler dans des groupes pourris, où il faut pousser tous le monde à travailler (Dieu sait que j'en ai eu).
+En plus, nous avons eu la chance de travailler avec une personne qui avait déjà fait de la progra avec framework et API.
 
-Ce projet m'a également beaucoup enrichit au niveau de mes connaissances sur le développement web.
+Ce projet m'a également beaucoup enrichi au niveau de mes connaissances sur le développement web.
 
 Je tiens à faire une dédicace à HAKIZIMANA Aymar Davy pour sa participation au projet et sa capacité à motiver les troupes.
