@@ -446,7 +446,7 @@ Ceux-ci se trouvent dans le dossier `frontend/src/components/test`.
 
 Voici les test effectués : 
 
-```
+```js
 test("should return the car state", () => {
 	expect(carReducer(undefined, addCarsInfo(carProperty))).toEqual({
 		cars: carProperty,
@@ -454,6 +454,7 @@ test("should return the car state", () => {
 		filterCars: [],
 	});
 });
+
 test("should return the image state", () => {
 	expect(carReducer(undefined, addCarsImagesInfo(imageProperty))).toEqual({
 		cars: [],
@@ -468,6 +469,7 @@ test("should return the image state", () => {
 | Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
 | `{ "brand": "Renault", "model": "Clio", "year": "2015", "price": "12000", "description": "Coupe", "color": "Blanc", "seats": "5", "doors": "5", "transmission": "Manuelle", "fuel": "Essence", "mileage": "100", "available": "true", "location": "Paris", "images": [ "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg", "https://www.renault.fr/medias/sys_master/root/h1b/h1c/h00/1089724681849/renault-clio-2015-blanc-1-1.jpg" ] }` |      201      | `{ "id": 20 }` |
+|Valeur qui ne respecte pas les tests définis dans la us | 500 | // |
 
 ## Rachid US-01 Afficher les voitures
 
