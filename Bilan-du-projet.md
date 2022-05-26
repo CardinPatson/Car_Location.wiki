@@ -75,8 +75,7 @@ De plus chacun de nous avait le sens des responsabilités et donc on ne devait p
 
 Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
 
-Pourbaix Michaël:
-
+## Pourbaix Michaël:
 
 Personnelement, j'ai beaucoup aprécier se travaille pour plusieurs raisons:
 
