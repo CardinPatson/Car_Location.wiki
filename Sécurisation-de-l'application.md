@@ -176,13 +176,21 @@ Afin de contrer cette attaque, nous validons d'abord les entrées utilisateurs g
 
 ### Frontend (Aymar):
 * Protéger le code avec l'OWASP(Open Web Application Security Project): fondation qui sert à prévenir les attaques sur le web
-* Filtrer le code avec le Node JS : On a essayé d’adopter des bonnes pratiques de filtrage des données lorsqu’un utilisateur est amené à saisir une donnée quelconque
+* Filtrer le code avec le Node JS : On a essayé d’adopter des bonnes pratiques de filtrage des données lorsqu’un utilisateur est amené à saisir une donnée quelconque!
  
 ### Serveur web (Michaël):
 
-1. Mise en place de l'HTTPS pour crypter les données.
+1. Mise en place de l'HTTPS:
 
-2. Mise en place d'un système qui propose un nombre limité de connections par minute.
+L'HTTPS apporte un énorme avantage:
+
+IL fournit un certificat SSL pour crypter les données du client comme les login et les mots de passe.
+
+
+2. Mise en place d'un système qui propose un nombre limité de connections par minute:
+
+Un système comme fail2ban peut être extrêmement efficace contre les attaques DoS ou DDoS. En effet, le principe est assez simple;
+Quand un appareil essaye de se connecter beaucoup de fois en très peu de temps sans succès, son ip est bannie pendant une certaine durée.
 
 ## Suivi de la sécurisation
 
