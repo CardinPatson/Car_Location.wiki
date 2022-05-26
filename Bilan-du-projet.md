@@ -16,6 +16,8 @@ Le client était surpris de l'état d'avancement du projet à ce stade, voir qu'
 2. L'authentification via oAuth
 3. Système de paiement via l'API stripe
 4. Gestion des réservations des voitures
+5. Utilisation de Docker Compose et de Dockerfiles pour mettre en place la db et le backend sur un VPS.
+6. Utilisation de Firebase pour la connexion client vaec google et pour héberger la partie frontend du site.
 
 # Collaboration
 <!---
@@ -42,8 +44,8 @@ Comme gestionnaire de tâche, on a utilisé github project.  Ce dernier a partic
 
 Voici certaines fonctionnalités de GitHubProject qui nous on été très utile:
 
-1. Possibilité de tagger les issues pour les attribuées à des membres du groupe.
-2. Pouvoir classer les issues selon leurs état d'avancement (to do, done, to test, etc)
+1. Possibilité de tagger les issues pour les attribuer à des membres du groupe.
+2. Pouvoir classer les issues selon leur état d'avancement (to do, done, to test, etc)
 3. Visualiser l'atat d'avancement global du projet.
 
 # Temps consacré au projet 
