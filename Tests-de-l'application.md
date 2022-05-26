@@ -621,6 +621,30 @@ test("Get Legend", async () => {
 });
 ```
 
+### Tests end-to-end:
+
+```js
+describe("TodoList", () => {
+	it("renders the AddCars page", () => {
+		const history = createMemoryHistory();
+		history.push("/add-cars");
+		mount(
+			<Provider store={store}>
+				<Router location={history.location} navigator={history}>
+					<AddCars />
+				</Router>
+			</Provider>,
+			{ wrapper: MemoryRouter }
+		);
+		cy.contains(/Nom/i).should("be.visible");
+		cy.contains(/Marque/i).should("be.visible");
+		cy.contains(/Modèle/i).should("be.visible");
+		cy.contains(/Ajouter une voiture/i).should("be.visible");
+	});
+});
+
+```
+
 [Tableau de valeurs input/output utilisés pour chaque test]
 
 *Pour la route /api/cars :*
@@ -716,6 +740,28 @@ test("Get Cars", async () => {
 	expect(history.location.pathname).toBe("/carDetails");
 });
 ```
+### Tests end-to-end:
+
+```js
+describe("TodoList", () => {
+	it("renders the Home page", () => {
+		const history = createMemoryHistory();
+		history.push("/cars");
+		mount(
+			<Provider store={store}>
+				<Router location={history.location} navigator={history}>
+					<Cars />
+				</Router>
+			</Provider>,
+			{ wrapper: MemoryRouter }
+		);
+		cy.contains(/Audi RS 3/i).should("be.visible");
+		cy.contains(/Type/i).should("be.visible");
+		cy.contains(/Marque et modèle/i).should("be.visible");
+	});
+});
+```
+
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
@@ -873,6 +919,30 @@ Les différents cas de figure qui ont été testé sont listé ci-dessous :
     et tous les deux sont passé.
 
 Exemple :
+### tests end-to-end:
+
+```js
+describe("TodoList", () => {
+	it("renders the Home page", () => {
+		const history = createMemoryHistory();
+		history.push("/cars");
+		mount(
+			<Provider store={store}>
+				<Router location={history.location} navigator={history}>
+					<Cars />
+				</Router>
+			</Provider>,
+			{ wrapper: MemoryRouter }
+		);
+		cy.contains(/Audi RS 3/i).should("be.visible");
+		cy.contains(/Type/i).should("be.visible");
+		cy.contains(/Marque et modèle/i).should("be.visible");
+	});
+});
+```
+
+### tests unitaire:
+
 
 ```js
 it("Should return orders filter on date", async () => {
