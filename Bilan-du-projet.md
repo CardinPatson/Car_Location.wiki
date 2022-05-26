@@ -54,13 +54,12 @@ Voici certaines fonctionnalités de GitHubProject qui nous on été très utile:
 
 | Type de tâche |   Aymar | Michael | Rachid |  Patson |
 |---------------|------------|------------|----|-----|
-| Apprentissage |      10h   | 5 h       |    | |
-| Rédaction US  |      0h   | 15 h       |    ||
-| Implem US     |      0h   | 40 h       |    ||
-| Tâche techn.  |      0h    | 35 h       |    ||
-| Wiki          |      0h   | 25h    |    ||
-| ...           |      ...   | ...        |    ||
-| **Total**     |  ⛔ **10h** ⛔ 🥇  |**130h** |    ||
+| Apprentissage |      15h   | 10 h       |  15h  | 15h |
+| Rédaction US  |      15h   | 15 h       |   20h | 15h |
+| Implem US     |      25h   | 45 h       |  45h  | 55h |
+| Tâche techn.  |      35h    | 35 h       |  30h  | 40h |
+| Wiki          |      30h   | 25h    |  15h  | 20h |
+| **Total**     |  **120h**  |**125h** |  **125**  |**145h**|
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
