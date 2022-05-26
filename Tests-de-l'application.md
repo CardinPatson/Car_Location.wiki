@@ -482,25 +482,9 @@ le code de test produit par l'étudiant]
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
-| Input data    |     Status data        |  Output data          |
-| :------------ | :--------------------: | :-------------------- |
-| { <br>
-  "newName": "test50",<br>	
-  "newPrice": 50,<br>
-  "newBrand": "test50",<br>
-  "newModel": "test50",<br>
-  "newColor": "test50",<br>
-  "newDoors": 5,<br>
-  "newBootSize": 50,<br>
-  "newType": "test50",<br>
-  "newEnergy": "test50",<br>
-  "newIsAutomatic": true,<br>
-  "newIsAvailable": true,<br>
-  "newPassengers": 5,<br>
-  "newAirConditioning": true,<br>
-  "newDescription": "testsss50"<br>
-}  |  |  |
- 
+| Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
+| `  "newName": "test50","newPrice": 50,"newBrand": "test50","newModel": "test50", "newColor": "test50","newDoors": 5,"newBootSize": 50,"newType": "test50","newEnergy": "test50","newIsAutomatic": true,"newIsAvailable": true,"newPassengers": 5,"newAirConditioning": true,</code>"newDescription": "testsss50"` |
 
 ## Patson US05 Choisir la plage horaire de location
 
