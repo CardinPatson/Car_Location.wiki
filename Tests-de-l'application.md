@@ -727,19 +727,34 @@ test("Get Cars", async () => {
 
 *Pour la route GET /api/cars/images*
 
-## Aymar US06 Choisir la marque de la voiture
+## Aymar US07 Enlever les voitures
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] [Lien vers
 le code de test produit par l'étudiant]
 
-### Tests effectués
+### Tests d'integration
+
+Quant aux tests, nous avons d'abord utilisé postman pour exécuter les requêtes de tests d'API.
+Par la suite, nous avons effectué les tests dans le dossier backend qui se trouve dans le fichier « backend/test/car.test.js ».
 
 [Tableau de valeurs input/output utilisés pour chaque test]
+Test de route pour les modifications avec PUT ```http://localhost:3001/api/cars```:
 
 | Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
 | `  "newName": "test50","newPrice": 50,"newBrand": "test50","newModel": "test50", "newColor": "test50","newDoors": 5,"newBootSize": 50,"newType": "test50","newEnergy": "test50","newIsAutomatic": true,"newIsAvailable": true,"newPassengers": 5,"newAirConditioning": true,</cod"newDescription": "testsss50"` | 200 OK | `{   "data": 1   }` |
 
+Test de route avec la suppression de la voiture avec son ID avec DELETE ```http://localhost:3001/api/cars/1```:
+
+| Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
+| /1 | 200 | OK |
+
+Test de route avec la suppression de la voiture avec l'ID qui n'est pas dans la base de donnée DELETE ```http://localhost:3001/api/cars/120```:
+
+| Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-----------: | -------------- |
+| /120 | 404  | not found |
 ## Patson US05 Choisir la plage horaire de location
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] [Lien vers
