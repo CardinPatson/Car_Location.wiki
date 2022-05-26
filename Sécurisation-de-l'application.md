@@ -271,4 +271,4 @@ On doit également pouvoir supprimmer les données d'un client à sa demande. No
 
 # Bilan
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+Selon nous, la sécurisation mise en place est bien car nous avons un certificat HTTPS pour notre site, nous avons également restein l'accès à notre base de données car uniquement le backend pourrait la contacter et non le reste. Par ailleurs, nous nous protégeons contre les attaques DDoS grâce à l'outil `fail2ban`.
