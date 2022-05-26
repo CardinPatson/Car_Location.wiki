@@ -614,11 +614,50 @@ const imageProperty = {
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] [Lien vers
 le code de test produit par l'étudiant]
 
-### Tests effectués
+### Tests d'intégration:
 
-Test de la route GET `http://localhost:3001/api/cars`:
+Les tests d'intégration sont disponibles dans le fichier /backend/test.
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-62eed173-f8c1-4759-abae-c8765af2375c)
+Premièrement, on va tester la route api/cars en GET (qui permet de récupérer la liste des voitures disponibles) comme suit:
+
+```js
+describe("GET /api/cars", async () => {
+	//CAS OU ON RECUPERE TOUTES LES VOITURES
+	it("Should return all cars", async () => {
+		const response = await request(server).get("/api/cars/");
+		expect(response.status).to.equal(200);
+		expect(response.redirect).to.equal(false);
+		expect(response.body).to.deep.include(shouldGetCars);
+
+		for (let i = 0; i < response.body.length; i++) {
+			let object = response.body[i];
+			expect(object["name"]).not.be.undefined;
+			expect(object["price"]).not.be.undefined;
+			expect(object["brand_id"]).not.be.undefined;
+			expect(object["is_automatic"]).not.be.undefined;
+			expect(object["Aymar"]).to.be.undefined;
+		}
+	});
+});
+```
+
+On test aussi la route api/cars/images en GET également. C'est cette route qui permet de récupérer les images correspondant à une voiture:
+
+```js
+describe("GET /api/cars/images", async () => {
+	//CAS OU ON RECUPERE TOUTES LES IMAGES DES VOITURES
+	it("Should return all cars images", async () => {
+		const response = await request(server).get(`/api/cars/images`);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include(shouldGetCarsImages);
+	});
+	it("Should fail to return all cars images", async () => {
+		const response = await request(server).get(`/api/cars/images`);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include(shouldGetCarsImages);
+	});
+});
+```
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
