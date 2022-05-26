@@ -58,6 +58,8 @@ Comme gestionnaire de tâche, on a utilisé github project.  Ce dernier a partic
 
 ## Points forts du groupe:
 
+Les points forts de ce projet sont nombreux; il y eut une très bonne entente au sein du groupe, chacun avait envie d’apprendre et de comprendre le fonctionnement d’une application d'une telle ampleur. La communication était également très bien développée et nous savions tous exactement quoi faire. En ce qui concerne les réunions, nous en avons tenu une tous les samedis, mais grâce à une certaine souplesse, nous avons pu les faires d'autres jours également.
+De plus chacun de nous avait le sens des responsabilités et donc on ne devait pas courir derrière un membre pour la réalisation d’une tâche. M. Patson avait déjà créé une application web auparavant, et il avait donc une certaine expérience dont il a pu nous faire part, et nous l'en remercions beaucoup.
 
 # Bilans individuels
 
