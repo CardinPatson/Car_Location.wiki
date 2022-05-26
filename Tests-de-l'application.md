@@ -800,6 +800,31 @@ describe("PUT /api/cars", async () => {
 });
 
 ```
+Test END TO END modifyDetails:
+```js
+describe("TodoList", () => {
+	it("renders the Home page", () => {
+		const history = createBrowserHistory();
+		history.push("/modifyDetails", {
+			from: {
+				key: preloadedState.carState.cars[0].id,
+				car: preloadedState.carState.cars[0],
+				images: carsImages[preloadedState.carState.cars[0].id],
+			},
+		});
+		mount(
+			<Provider store={store}>
+				<Router location={history.location} navigator={history}>
+					<ModifyDetails />
+				</Router>
+			</Provider>
+		);
+		cy.contains(/Marque/i).should("be.visible");
+		cy.contains(/Prix/i).should("be.visible");
+	});
+});
+
+```
 
 [Tableau de valeurs input/output utilisés pour chaque test]<br>
 Test de route pour les modifications avec PUT ```http://localhost:3001/api/cars```:
