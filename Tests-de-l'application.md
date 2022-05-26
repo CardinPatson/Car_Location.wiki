@@ -431,24 +431,18 @@ Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 
-Pour l'API et ses routes, nous avons utilisé Postman pour les tester. En testant
-les différentes routes, j'essaye de couvrir le plus de cas possible. La route
-`http://localhost:3001/api/cars` présente un cas plus particulier car il faut
-aussi vérifier les données quelle renvoie.
+### Test d'intégration:
 
-[Lien vers le code de test produit par l'étudiant]
+Pour l'API et ses routes, nous avons effectué des tests dans le backend. Ces derniers sont trouvable dans le dossier /backend/test.
+Dans le fichier `car.test.js`, on va tester toutes les routes utilisées en rapport avec les voitures. Pour cette US, on va s'intéresser à la route 
+`/api/cars` en POST.
+On va alors tester que l'ajout d'images fonctionne bien et que le status de réponse est correcte.
 
-### Tests effectués
+### Test unitaire:
 
-Test de la route POST `http://localhost:3001/api/cars`:
+Dans le frontend cette fois ci, on peut trouver des tests unitaires sur redux. 
 
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-e9022720-6a6b-40c7-bc42-d339dd61aaf2)
-
-Test de la route POST `http://localhost:3001/api/car/1/images`:
-
-[Lien du test sur Postman](https://www.postman.com/car-rental-504589/workspace/car-location/request/19175256-782ed901-e256-4576-8e90-52a75550abed)
-
-[Tableau de valeurs input/output utilisés pour chaque test]
+Ceux-ci se trouvent dans le dossier `frontend/src/components/test`.
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
