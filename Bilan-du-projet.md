@@ -54,11 +54,11 @@ Voici certaines fonctionnalités de GitHubProject qui nous on été très utile:
 
 | Type de tâche |   Aymar | Michael | Rachid |  Patson |
 |---------------|------------|------------|----|-----|
-| Apprentissage |      15h   | 10 h       |  15h  | 15h |
-| Rédaction US  |      15h   | 15 h       |   20h | 15h |
-| Implem US     |      25h   | 45 h       |  45h  | 55h |
-| Tâche techn.  |      35h    | 35 h       |  30h  | 40h |
-| Wiki          |      30h   | 25h    |  15h  | 20h |
+| Apprentissage |      15h   | 10 h       |  50h  | 15h |
+| Rédaction US  |      15h   | 15 h       |   10h | 15h |
+| Implem US     |      25h   | 45 h       |  35h  | 55h |
+| Tâche techn.  |      35h    | 35 h       |  25h  | 40h |
+| Wiki          |      30h   | 25h    |  10h  | 20h |
 | **Total**     |  **120h**  |**125h** |  **125**  |**145h**|
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
@@ -95,5 +95,7 @@ J'ai eu la chance dans ce projet de travailler avec une équipe motivée ce qui 
 Pour ce qui est de l'organisation, j'ai pu constater une nette amélioration notament dans la façon d'utiliser les outils d'organisation afin de gérer plus efficacement son temps et la façon de travailler. J'ai pu apprendre comment se déroule un projet en équipe, les différentes phases à respecter.
 J'ai pu ainsi améliorer mes compétences rédactionnelles, découvrant que le mode du developpement n'est pas juste de la programmation, mais aussi des rapports, des aspects de sécurité à prendre en compte, et surtout un travail d'équipe.
 
+## Abderrachid BELLAALI
+Pour ma part, je trouve le projet très intéressant puisqu'il met en pratique plusieurs aspects théoriques vus lors de la formation. Notatement la gestion d'un projet informatique et le développement de celui-ci. Grâce à celui-ci, j'ai pu améliorer mes connaissances en Javascript et ma façon résoudre les problèmes. Je suis également enchanté d'avoir mené à bien ce projet avec cette magnifique équipe 😃 ! 
 
 
