@@ -727,7 +727,7 @@ test("Get Cars", async () => {
 
 *Pour la route GET /api/cars/images*
 
-## Aymar US07 Enlever les voitures
+## Aymar US04 Enlever les voitures
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] [Lien vers
 le code de test produit par l'étudiant]
@@ -737,7 +737,71 @@ le code de test produit par l'étudiant]
 Quant aux tests, nous avons d'abord utilisé postman pour exécuter les requêtes de tests d'API.
 Par la suite, nous avons effectué les tests dans le dossier backend qui se trouve dans le fichier « backend/test/car.test.js ».
 
-[Tableau de valeurs input/output utilisés pour chaque test]
+Test pour la route d'enlever les voitures 
+```js
+
+describe("DELETE /api/cars", async () => {
+	//CAS OU ON SUPPRIME UNE VOITURE
+	it("Should fail to delete cars due to wrong param", async () => {
+		const response = await request(server).delete(`/api/cars`);
+		expect(response.status).to.equal(404);
+	});
+	it("Should delete cars", async () => {
+		const response = await request(server).delete(`/api/cars/3`);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include({ data: 1 });
+	});
+});
+```
+Test pour la route de modifier les détails de la voiture:
+```js
+describe("PUT /api/cars", async () => {
+	//CAS OU ON MODIFIE LES INFOS DUNE VOITURE
+	const shouldModifyCars = {
+		newName: "RS3 Gris",
+		newPrice: 500,
+		newBrand: "mercedes",
+		newModel: "1996",
+		newColor: "rouge",
+		newDoors: 5,
+		newBootSize: 140,
+		newType: "SUV",
+		newEnergy: "Diesel",
+		newIsAutomatic: true,
+		newAirConditioning: true,
+		newIsAvailable: true,
+		newPassengers: 5,
+		newDescription: "RS3 est une belle voiture",
+	};
+	it("should fail to modify cars due to wrong param", async () => {
+		const response = await request(server)
+			.put(`/api/cars`)
+			.send(shouldModifyCars);
+
+		expect(response.status).to.equal(404);
+	});
+	it("should fail to modify cars due to wrong id car", async () => {
+		const response = await request(server)
+			.put(`/api/cars/999`)
+			.send(shouldModifyCars);
+		expect(response.status).to.equal(404);
+	});
+	it("Should successfull modify cars", async () => {
+		const response = await request(server)
+			.put(`/api/cars/3`)
+			.send(shouldModifyCars);
+		expect(response.status).to.equal(200);
+		expect(response.status).to.equal(200);
+		expect(response.body).to.deep.include({
+			message: "Car updated",
+			modiffCars: [1],
+		});
+	});
+});
+
+```
+
+[Tableau de valeurs input/output utilisés pour chaque test]<br>
 Test de route pour les modifications avec PUT ```http://localhost:3001/api/cars```:
 
 | Input data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output status | Output data    |
