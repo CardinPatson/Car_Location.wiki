@@ -246,6 +246,8 @@ Un site web représentant une entreprise doit obligatoirement préciser:
 
 https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-belgique
 
+Au niveau des cookies, on doit préciser tous ceux qui sont collecté et indiquer leurs utilitée. Seule les cookies qui ont été validé par le client sont autorisé à être récolté.
+
 ## Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
@@ -255,7 +257,9 @@ https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-bel
 Dans notre site web nous ajoutons un footer contenant les informations de la société ainsi que les conditions d'utilisation et les contraintes légales.
 Également, lorsqu'une personne crée un compte elle doit accepter ces conditions et nous lui proposerons un lien clicable vers celles-ci.
 
-On doit également pouvoir supprimmer les données d'un client à sa demande. Nous prévoyons donc de mettre en place une page permettant à l'administrateur de supprimmer toutes les données en relation avec un des clients. 
+2. Possibilité de supression des données d'un client.
+
+On doit également pouvoir supprimmer les données d'un client à sa demande. Nous prévoyons donc de mettre en place une page permettant à l'administrateur de supprimmer toutes les données en relation avec un des clients du site. 
 
 # Bilan
 
