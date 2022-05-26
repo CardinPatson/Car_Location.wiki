@@ -52,17 +52,19 @@ Voici certaines fonctionnalités de GitHubProject qui nous on été très utile:
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche |   Aymar | Michael | RAchid |  Patson |
+| Type de tâche |   Aymar | Michael | Rachid |  Patson |
 |---------------|------------|------------|----|-----|
-| Apprentissage |      25h   | 35 h       |    | |
-| Rédaction US  |      15h   | 10 h       |    ||
-| Implem US     |      50h   | 20 h       |    ||
-| Tâche techn.  |      3h    | 30 h       |    ||
-| Wiki          |      10h   | 5h         |    ||
+| Apprentissage |      10h   | 5 h       |    | |
+| Rédaction US  |      0h   | 15 h       |    ||
+| Implem US     |      0h   | 40 h       |    ||
+| Tâche techn.  |      0h    | 35 h       |    ||
+| Wiki          |      0h   | 25h    |    ||
 | ...           |      ...   | ...        |    ||
-| **Total**     |   **125h** |**130h**    |    ||
+| **Total**     |  ⛔ **10h** ⛔ 🥇  |**130h** |    ||
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
+
+Oui, nous avons respecté le temps alloué, mais nous trouvons néanmoins qu'il est impossible de sortir quelque chose de  potable en travaillant 10h par semaine sur le projet. 
 
 ## Points forts du groupe:
 
