@@ -431,20 +431,121 @@ Pour vérifier le bon fonctionnement d'une partie précise du logiciel (fonction
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 
-### Test d'intégration:
+### Tests d'intégration:
 
 Pour l'API et ses routes, nous avons effectué des tests dans le backend. Ces derniers sont trouvable dans le dossier /backend/test.
 Dans le fichier `car.test.js`, on va tester toutes les routes utilisées en rapport avec les voitures. Pour cette US, on va s'intéresser à la route 
 `/api/cars` en POST.
 On va alors tester que l'ajout d'images fonctionne bien et que le status de réponse est correcte.
 
-### Test unitaire:
+Voici les tests effectués:
+
+```js
+// POST !!!
+
+/**
+ * Ajoute une nouvelle voiture
+ *
+ * @param {Object} req Objet de requete
+ * @param {Object} res Objet de réponse
+ * @returns {Object} JSON object
+ */
+const addCar = async (req, res) => {
+	const {
+		name,
+		price,
+		brand,
+		model,
+		color,
+		doors,
+		bootSize,
+		type,
+		energy,
+		isAutomatic,
+		isAvailable,
+		passengers,
+		airConditioning,
+		description,
+	} = req.body;
+	const errors = validationResult(req);
+	if (!errors.isEmpty()) {
+		return res.status(422).json({
+			message: "Invalid data",
+			errors: errors.array(),
+		});
+	}
+
+	try {
+		//Vérifier si la marque et le modèle existe
+		const data = await cars_brands.findOrCreate({
+			where: { brand: brand, model: model },
+			attributes: ["id"],
+		});
+
+		const data2 = await cars.create({
+			name: name,
+			price: price,
+			brand_id: data[0].id, // send for addCar !
+			color: color,
+			doors: doors,
+			boot_size: bootSize,
+			type: type,
+			energy: energy,
+			is_automatic: isAutomatic,
+			air_conditioning: airConditioning,
+			is_available: isAvailable,
+			passengers: passengers,
+			description: description,
+		});
+		return res.status(201).json({ id: data2.dataValues.id });
+	} catch (error) {
+		return res.status(500).json({
+			message: "Internal server error test",
+		});
+	}
+};
+
+/**
+ * Ajoute les images d'une voiture
+ *
+ * @param {Object} req Objet de requête
+ * @param {Object} res Objet de réponse
+ * @returns {Object} JSON object
+ */
+const addCarImages = async (req, res, next) => {
+	try {
+		const car_id = req.params.id;
+
+		//Construire le chemin vers l'image
+		const url_prev = `${req.protocol}://${req.get("host")}`;
+
+		//Construire une table avec les idcars et les chemins des images
+		const values = req.files.map((x) => {
+			return `${url_prev}/images/${x.filename}`;
+		});
+
+		const data = await images.create({
+			car_id: car_id,
+			file_names: values,
+		});
+
+		return res.status(201).json({ data });
+	} catch (error) {
+		return res.status(500).json({
+			message: "Internal server error",
+		});
+	}
+};
+
+```
+
+### Tests unitaires:
 
 Dans le frontend cette fois ci, on peut trouver des tests unitaires sur redux. 
 
 Ceux-ci se trouvent dans le dossier `frontend/src/components/test`.
 
-Voici les test effectués : 
+Voici les tests effectués : 
 
 ```js
 test("should return the car state", () => {
@@ -462,6 +563,41 @@ test("should return the image state", () => {
 		filterCars: [],
 	});
 });
+```
+
+Avec les paramètres suivants:
+
+```js
+const carProperty = {
+	air_conditioning: true,
+	boot_size: 143,
+	brand_id: 2,
+	cars_brands: { brand: "Audi", id: 2, model: "RS 3" },
+	color: "Gris Nardo",
+	description: "hello",
+	doors: 5,
+	energy: "Essence",
+	id: 2,
+	is_automatic: true,
+	is_available: true,
+	mileage: null,
+	name: "RS3_Gris-Nardo",
+	number_plate: null,
+	passengers: 5,
+	price: 100,
+	type: "Sportive",
+	year: null,
+};
+
+const imageProperty = {
+	car_id: 2,
+	file_names: [
+		"http://localhost:3001/images/tyler-clemmensen-d1Jum1vVLew-unsplash.jpg1651331740235.jpg",
+		"http://localhost:3001/images/kevin-bhagat-3cLpiv8h5so-unsplash.jpg1651331740244.jpg",
+	],
+	length: 2,
+	id: 1,
+};
 ```
 
 [Tableau de valeurs input/output utilisés pour chaque test]
