@@ -482,6 +482,26 @@ le code de test produit par l'étudiant]
 
 [Tableau de valeurs input/output utilisés pour chaque test]
 
+| Input data    |     Status data        |  Output data          |
+| :------------ | :--------------------: | :-------------------- |
+| { <br>
+  "newName": "test50",<br>	
+  "newPrice": 50,<br>
+  "newBrand": "test50",<br>
+  "newModel": "test50",<br>
+  "newColor": "test50",<br>
+  "newDoors": 5,<br>
+  "newBootSize": 50,<br>
+  "newType": "test50",<br>
+  "newEnergy": "test50",<br>
+  "newIsAutomatic": true,<br>
+  "newIsAvailable": true,<br>
+  "newPassengers": 5,<br>
+  "newAirConditioning": true,<br>
+  "newDescription": "testsss50"<br>
+}  |  |  |
+ 
+
 ## Patson US05 Choisir la plage horaire de location
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] [Lien vers
